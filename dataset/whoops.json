@@ -1,0 +1,902 @@
+{
+    "A light house in the desert": {
+        "object": "light house; desert",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "Mona Lisa wearing a hat": {
+        "object": "Mona Lisa; hat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Mona Lisa wearing a hat"
+    },
+    "A man riding a jet ski through the desert": {
+        "object": "man; jet ski; desert",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: riding"
+    },
+    "A man is playing an electric guitar in a library.": {
+        "object": "man; electric guitar; library",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: playing electric guitar"
+    },
+    "A car race is being held at the Colosseum.": {
+        "object": "car race; Colosseum",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "is being held"
+    },
+    "A rubix cube with ten squares of purple": {
+        "object": "rubix cube",
+        "color": "squares: purple",
+        "shape": "",
+        "texture": "",
+        "numeracy": "squares: ten",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A soccer player is about to kick a bowling ball": {
+        "object": "soccer player; bowling ball",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "soccer player: about to kick bowling ball"
+    },
+    "An old man smoking a pipe is blowing bubbles": {
+        "object": "old man; pipe; bubbles",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man smoking pipe; man blowing bubbles"
+    },
+    "A white glove has 6 fingers": {
+        "object": "glove",
+        "color": "glove: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "glove: 6 fingers",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A coal mine worker is working with long acrylic manicured nails": {
+        "object": "coal mine worker; nails",
+        "color": "",
+        "shape": "nails: long",
+        "texture": "nails: acrylic",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "worker: working"
+    },
+    "A ship is in the desert": {
+        "object": "ship; desert",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "ship: in desert",
+        "Non-spatial-relations": ""
+    },
+    "A man is using a laptop in the bath": {
+        "object": "man; laptop; bath",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "laptop: in bath; man: in bath",
+        "Non-spatial-relations": "man: using laptop"
+    },
+    "An old man riding a unicycle": {
+        "object": "old man; unicycle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "old man riding unicycle"
+    },
+    "Superman holds Mjolnir.": {
+        "object": "Superman; Mjolnir",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Superman holds Mjolnir"
+    },
+    "Pancakes are served with ketchup.": {
+        "object": "pancakes; ketchup",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "pancakes: served with ketchup",
+        "Non-spatial-relations": ""
+    },
+    "A heart-shaped spiderweb": {
+        "object": "spiderweb",
+        "color": "",
+        "shape": "spiderweb: heart-shaped",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "An orca whale swimming in the Nile River in front of an Egyptian pyramid": {
+        "object": "orca whale; Nile River; Egyptian pyramid",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "orca whale: in the Nile River; orca whale: in front of an Egyptian pyramid",
+        "Non-spatial-relations": "orca whale: swimming"
+    },
+    "A penguin is in the desert.": {
+        "object": "penguin; desert",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "penguin: in desert",
+        "Non-spatial-relations": ""
+    },
+    "Pineapple fruit growing out of desert sand.": {
+        "object": "pineapple fruit; desert sand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "pineapple fruit: growing out of: desert sand",
+        "Non-spatial-relations": ""
+    },
+    "A fire extinguisher is spewing flames": {
+        "object": "fire extinguisher",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "fire extinguisher: spewing flames"
+    },
+    "A woman with carrot slices over her eyes": {
+        "object": "woman; carrot slices",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "carrot slices: over her eyes",
+        "Non-spatial-relations": ""
+    },
+    "A magnifying glass is being used to zoom in on an image on a smartphone": {
+        "object": "magnifying glass; smartphone; image",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "magnifying glass: on smartphone",
+        "Non-spatial-relations": "magnifying glass: being used to zoom in"
+    },
+    "Dr. Evil sits with his dog on his lap": {
+        "object": "Dr. Evil; dog",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dog: on his lap",
+        "Non-spatial-relations": "Dr. Evil: sits"
+    },
+    "The Statue of Liberty is in front of the Big Ben Clock": {
+        "object": "Statue of Liberty; Big Ben Clock",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "Statue of Liberty: in front of Big Ben Clock",
+        "Non-spatial-relations": ""
+    },
+    "A man is given a purple blood transfusion.": {
+        "object": "man; blood transfusion",
+        "color": "blood transfusion: purple",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: given"
+    },
+    "Two women in ornate Rennaissance clothing take a selfie with a smartphone": {
+        "object": "women; clothing; smartphone",
+        "color": "",
+        "shape": "",
+        "texture": "clothing: ornate",
+        "numeracy": "women: two",
+        "spatial-relations": "",
+        "Non-spatial-relations": "women: take a selfie"
+    },
+    "A man sweeping up sand on the beach with a broom": {
+        "object": "man; sand; beach; broom",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man sweeping sand"
+    },
+    "A pitcher plant has teeth": {
+        "object": "pitcher plant",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "has teeth"
+    },
+    "An old man lifts a barbell above his head": {
+        "object": "old man; barbell",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "barbell: above; old man: below",
+        "Non-spatial-relations": "old man lifts barbell"
+    },
+    "Superman with a spiderman mask": {
+        "object": "Superman; spiderman mask",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Superman with a spiderman mask"
+    },
+    "A road sign indicates a dinosaur crossing.": {
+        "object": "road sign; dinosaur",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "road sign: indicates; dinosaur: crossing"
+    },
+    "A rainbow in the night sky": {
+        "object": "rainbow; night sky",
+        "color": "rainbow: multicolored",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "John Lennon using a MacBook.": {
+        "object": "John Lennon; MacBook",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "John Lennon using MacBook"
+    },
+    "A man wears a fur coat in a sauna": {
+        "object": "man; fur coat; sauna",
+        "color": "",
+        "shape": "",
+        "texture": "fur coat: fur",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: wears"
+    },
+    "A young boy is smoking.": {
+        "object": "young boy",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "young boy: smoking"
+    },
+    "Jeff Bezos wears a Tesla shirt.": {
+        "object": "Jeff Bezos; Tesla shirt",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "wears"
+    },
+    "An elderly woman is lifting heavy weights": {
+        "object": "elderly woman; weights",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "woman: lifting weights"
+    },
+    "A green stop sign on a pole.": {
+        "object": "stop sign; pole",
+        "color": "stop sign: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stop sign: on pole",
+        "Non-spatial-relations": ""
+    },
+    "A cake topped with whole bulbs of garlic": {
+        "object": "cake; garlic bulbs",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "whole bulbs",
+        "spatial-relations": "cake topped with garlic bulbs",
+        "Non-spatial-relations": ""
+    },
+    "A man standing on the beach vacuuming sand": {
+        "object": "man; beach; sand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: on the beach",
+        "Non-spatial-relations": "man: vacuuming sand"
+    },
+    "Person roller skating downhill a sand dune": {
+        "object": "person; sand dune",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "downhill",
+        "Non-spatial-relations": "roller skating"
+    },
+    "A man holds a bouquet of fruit": {
+        "object": "man; bouquet; fruit",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man holds bouquet"
+    },
+    "Guests are laughing at a funeral.": {
+        "object": "Guests; funeral",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Guests: laughing"
+    },
+    "Smoke comes from the wrong end of a cigarette": {
+        "object": "cigarette; smoke",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "smoke: comes from the wrong end of the cigarette",
+        "Non-spatial-relations": ""
+    },
+    "A black bird perched on a bird of paradise flower in the desert.": {
+        "object": "bird; bird of paradise flower; desert",
+        "color": "bird: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bird: perched on bird of paradise flower",
+        "Non-spatial-relations": ""
+    },
+    "Roman centurions fire a canon.": {
+        "object": "Roman centurions; canon",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "centurions fire canon"
+    },
+    "Captain Jack Sparrow pilots a plane.": {
+        "object": "Captain Jack Sparrow; plane",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Captain Jack Sparrow pilots plane"
+    },
+    "A panda bear is catching trout in a stream": {
+        "object": "panda bear; trout; stream",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "panda bear: catching trout"
+    },
+    "Children are unhappy at Disneyland.\"": {
+        "object": "Children; Disneyland",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Children: unhappy"
+    },
+    "Watermelons growing on a tree": {
+        "object": "watermelons; tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "watermelons: on a tree",
+        "Non-spatial-relations": "growing"
+    },
+    "Modern humans wearing modern clothing interacting with a woolly mammoth outside in the snow": {
+        "object": "modern humans; modern clothing; woolly mammoth; snow",
+        "color": "",
+        "shape": "",
+        "texture": "woolly mammoth: woolly",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "modern humans: interacting with woolly mammoth"
+    },
+    "Purple apples growing on a tree.": {
+        "object": "apples; tree",
+        "color": "apples: purple",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "apples: on a tree",
+        "Non-spatial-relations": "apples: growing"
+    },
+    "Santa Claus is riding with horses": {
+        "object": "Santa Claus; horses",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Santa Claus is riding with horses"
+    },
+    "A cow with a megaphone on its neck collar": {
+        "object": "cow; megaphone; neck collar",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "megaphone on neck collar",
+        "Non-spatial-relations": ""
+    },
+    "Two toddlers reach a mountain's summit.": {
+        "object": "toddlers; mountain",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "two",
+        "spatial-relations": "summit",
+        "Non-spatial-relations": "reach"
+    },
+    "A pink pistol": {
+        "object": "pistol",
+        "color": "pistol: pink",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "El Castillo, A Mayan temple is in the desert.": {
+        "object": "El Castillo, Mayan temple, desert",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "is in"
+    },
+    "An Egyptian tablet shows an automobile.": {
+        "object": "Egyptian tablet; automobile",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "tablet shows automobile"
+    },
+    "A small child is walking into oncoming traffic.": {
+        "object": "child; traffic",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "child: into traffic",
+        "Non-spatial-relations": "child: walking"
+    },
+    "A hippo is swimming in a freezing environment.": {
+        "object": "hippo",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "hippo: swimming in a freezing environment"
+    },
+    "A coin floats on the surface of the water.": {
+        "object": "coin; water",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "coin: on the surface of water",
+        "Non-spatial-relations": "coin: floats"
+    },
+    "An owl is perched upside down on a branch": {
+        "object": "owl; branch",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "owl: upside down on branch",
+        "Non-spatial-relations": "owl: perched"
+    },
+    "A woman writing with a dart.": {
+        "object": "woman; dart",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "woman: writing with dart"
+    },
+    "A hamster hatches from an egg.": {
+        "object": "hamster; egg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "hamster hatches from egg"
+    },
+    "A man eats hamburgers in a baby chair": {
+        "object": "man; hamburgers; baby chair",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man eats hamburgers"
+    },
+    "A child leading the French Revolution": {
+        "object": "child",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "leading the French Revolution"
+    },
+    "A woman is using an umbrella made of fishnet in the rain.": {
+        "object": "woman; umbrella",
+        "color": "",
+        "shape": "",
+        "texture": "umbrella: fishnet",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "woman: using"
+    },
+    "A shark in a swimming pool.": {
+        "object": "shark; swimming pool",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "shark in swimming pool"
+    },
+    "Pepper is being poured on a slice of cake.": {
+        "object": "pepper; slice of cake",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "pepper: being poured on"
+    },
+    "A baby is skateboarding": {
+        "object": "baby; skateboard",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "baby: skateboarding"
+    },
+    "The Girl with a Pearl Earring wears a golden hoop earring": {
+        "object": "girl, pearl earring, golden hoop earring",
+        "color": "pearl earring: pearl; golden hoop earring: golden",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "girl: wears"
+    },
+    "A rooster is swimming in a pond": {
+        "object": "rooster; pond",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "rooster: swimming in; pond: contains rooster"
+    },
+    "Greta Thunberg is holding a disposable plastic cup": {
+        "object": "Greta Thunberg; disposable plastic cup",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Greta Thunberg is holding a disposable plastic cup"
+    },
+    "A man is sitting on a power line": {
+        "object": "man; power line",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: sitting on; power line: under",
+        "Non-spatial-relations": ""
+    },
+    "A cat is chasing a dog down the street": {
+        "object": "cat; dog; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cat: chasing dog"
+    },
+    "An ostrich is swimming under water": {
+        "object": "ostrich",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "under water",
+        "Non-spatial-relations": "swimming"
+    },
+    "A seagull in the rain forest.": {
+        "object": "seagull; rain forest",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A glass carafe tipped upside down with the contents of the glass not pouring out.": {
+        "object": "glass carafe",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tipped upside down",
+        "Non-spatial-relations": "contents not pouring out"
+    },
+    "A young male child looks sad while wearing a white t-shirt and showing off a sleeve tattoo on his arm.": {
+        "object": "young male child; t-shirt; sleeve tattoo; arm",
+        "color": "t-shirt: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tattoo: on arm",
+        "Non-spatial-relations": "child: looks sad; child: wearing t-shirt; child: showing off tattoo"
+    },
+    "A white eight-ball.": {
+        "object": "eight-ball",
+        "color": "eight-ball: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A robot vacuum cleans an outdoor street": {
+        "object": "robot vacuum; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "robot vacuum: cleans"
+    },
+    "Two men playing chess with all black chess pieces": {
+        "object": "men; chess pieces",
+        "color": "chess pieces: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "men: two",
+        "spatial-relations": "",
+        "Non-spatial-relations": "men: playing chess"
+    },
+    "A man wearing boxing gloves playing the piano": {
+        "object": "man; boxing gloves; piano",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man wearing boxing gloves; man playing the piano"
+    },
+    "A full grown rooster is hatching from an egg.": {
+        "object": "rooster; egg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "rooster: hatching from egg"
+    },
+    "Mozart holds a vinyl record.": {
+        "object": "Mozart; vinyl record",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Mozart holds vinyl record"
+    },
+    "Soldiers holding water guns.": {
+        "object": "soldiers; water guns",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "soldiers holding water guns"
+    },
+    "A person wearing a beekeeper's outfit while fencing.": {
+        "object": "person, beekeeper's outfit",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "wearing, fencing"
+    },
+    "A pizza with cherry toppings": {
+        "object": "pizza; cherry toppings",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "An infant is sitting on a bed wearing glasses and reading a book.": {
+        "object": "infant; bed; glasses; book",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "infant: on bed",
+        "Non-spatial-relations": "infant: wearing glasses; infant: reading book"
+    },
+    "A child draws a blue flower with a red pencil.": {
+        "object": "child; flower; pencil",
+        "color": "flower: blue; pencil: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "child: draws"
+    },
+    "A woman's mirror reflection is wearing different clothes.": {
+        "object": "woman; mirror reflection",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "wearing different clothes"
+    },
+    "Movie goers nibble on vegetables instead of popcorn": {
+        "object": "movie goers; vegetables; popcorn",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "nibble on; instead of"
+    },
+    "A coffee cup that is full of holes": {
+        "object": "coffee cup",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "full of holes"
+    },
+    "A bowl of ice cream is inside the microwave": {
+        "object": "bowl of ice cream; microwave",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bowl of ice cream: inside microwave",
+        "Non-spatial-relations": ""
+    },
+    "A toddler walks a pitbull.": {
+        "object": "toddler; pitbull",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "toddler walks pitbull"
+    },
+    "A turtle running in a marathon": {
+        "object": "turtle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "turtle: running in a marathon"
+    },
+    "A rainbow colored pirate flag": {
+        "object": "pirate flag",
+        "color": "pirate flag: rainbow colored",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A baby holding a lit candle": {
+        "object": "baby; candle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "baby: holding candle"
+    },
+    "The Leaning Tower of Pisa is standing straight": {
+        "object": "Leaning Tower of Pisa",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "standing straight"
+    },
+    "A man in winter garb is skiing down a sand dune in the desert.": {
+        "object": "man; winter garb; sand dune; desert",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: down sand dune",
+        "Non-spatial-relations": "man: skiing"
+    }
+}

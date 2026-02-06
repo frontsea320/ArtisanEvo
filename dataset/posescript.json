@@ -1,0 +1,902 @@
+{
+    "subject is squatting, torso is leaning to the left, left arm is holding up subject, right arm is straight forward, head is leaning left looking forward": {
+        "object": "subject, torso, left arm, right arm, head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "torso: leaning to the left; left arm: holding up subject; right arm: straight forward; head: leaning left",
+        "Non-spatial-relations": "head: looking forward"
+    },
+    "Standing on the right leg with the left leg on the right knee cap with the arms up a right angle.": {
+        "object": "leg; knee cap; arms",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: on right knee cap; arms: up",
+        "Non-spatial-relations": "standing on right leg"
+    },
+    "legs spread apart left arm is raised and elbow is being used to cover face right arm is behind and also bent at arm": {
+        "object": "legs; left arm; elbow; face; right arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: spread apart; left arm: raised; elbow: covering face; right arm: behind",
+        "Non-spatial-relations": "elbow: being used to cover face; right arm: bent"
+    },
+    "Someone is sitting down with crossed legs and hands reaching down with their right hand level with their right knee": {
+        "object": "someone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right hand level with right knee",
+        "Non-spatial-relations": "sitting down with crossed legs; hands reaching down"
+    },
+    "right leg is bent back out to the side, left arm comes down across body, right arm is up, head is looking slightly to the right": {
+        "object": "right leg; left arm; right arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: bent back out to the side; left arm: comes down across body; right arm: up; head: looking slightly to the right",
+        "Non-spatial-relations": ""
+    },
+    "left leg is straight down, right leg is straight back, torso leaning forward, arms are down in front out to the sides": {
+        "object": "left leg; right leg; torso; arms",
+        "color": "",
+        "shape": "left leg: straight; right leg: straight",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: down; right leg: back; torso: forward; arms: down in front out to the sides",
+        "Non-spatial-relations": ""
+    },
+    "legs are a little more than shoulder length apart, buttocks almost sitting, right arm down on side, left arm out and up, head slightly looking right": {
+        "object": "legs; buttocks; right arm; left arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: more than shoulder length apart; buttocks: almost sitting; right arm: down on side; left arm: out and up; head: slightly looking right",
+        "Non-spatial-relations": ""
+    },
+    "This person is crouched with knees supporting the pose. One arm is held towards the ground and the other arm is held close the face. The head is pointed upwards.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arm: towards the ground; arm: close to the face; head: upwards",
+        "Non-spatial-relations": "person: crouched"
+    },
+    "left leg straight, right leg bent back, right arm angled down and back, left arm bent forward, head slightly left and down": {
+        "object": "left leg; right leg; right arm; left arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: straight; right leg: bent back; right arm: angled down and back; left arm: bent forward; head: slightly left and down",
+        "Non-spatial-relations": ""
+    },
+    "The person's left foot is on the ground. The right leg is kicked out an extended straight in front of them. Both arms are bent at the elbow and stacked on top of each other in front of the body.": {
+        "object": "person, left foot, right leg, arms, elbow, body",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left foot: on the ground; right leg: in front of them; arms: stacked on top of each other; arms: in front of the body",
+        "Non-spatial-relations": "right leg: kicked out; arms: bent"
+    },
+    "subject is laying down, arms are bent forward, hands right in front of face, head angled down": {
+        "object": "subject, arms, hands, face, head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hands: right in front of face; head: angled down",
+        "Non-spatial-relations": "subject: laying down; arms: bent forward"
+    },
+    "subject is balancing on left leg, right leg is straight out front, the left arm is angled to the back, the right arm is straight out to the side, head slightly tilted back": {
+        "object": "subject",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: balancing; right leg: straight out front; left arm: angled to the back; right arm: straight out to the side; head: slightly tilted back",
+        "Non-spatial-relations": ""
+    },
+    "left leg crosses over right, right arm above head and bent a little, left arm down and bent at mid chest level": {
+        "object": "left leg; right leg; right arm; left arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: crosses over right; right arm: above head; left arm: down and bent at mid chest level",
+        "Non-spatial-relations": "right arm: bent a little"
+    },
+    "standing on left leg right leg up and knee bent with foot just above knee level of left leg left arm up and forearm bent across eyes like blocking": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: above knee level of left leg; left arm: up; forearm: across eyes",
+        "Non-spatial-relations": "standing on left leg; right leg: up and knee bent; forearm: bent like blocking"
+    },
+    "The person is standing with their legs widely apart and both arms reaching to the left and back. The head is turned slightly to the right so that it is in line with the right shoulder.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: widely apart; arms: reaching to the left and back; head: turned slightly to the right; head: in line with the right shoulder",
+        "Non-spatial-relations": "standing"
+    },
+    "The person in on their right foot with the left leg lifted behind them unbent. The torso leans forward. The left arm is slightly forward. The right arm is bent and out to the right.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right foot; left leg behind; torso forward; left arm forward; right arm out to the right",
+        "Non-spatial-relations": "left leg unbent; right arm bent"
+    },
+    "Someone is sitting on their buttocks on ground. Both arms are bent back some to side. The legs are both bent and feet pointed up. Face is pointed forward.": {
+        "object": "someone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both arms; both legs",
+        "spatial-relations": "sitting on ground; arms bent back to side; feet pointed up; face pointed forward",
+        "Non-spatial-relations": ""
+    },
+    "legs apart and bent at knee left arm bent at elbow and hand touching face right arm also bent and hand near forehead": {
+        "object": "legs; left arm; right arm; hand; hand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hand touching face; hand near forehead",
+        "Non-spatial-relations": "legs apart; bent at knee; left arm bent at elbow; right arm bent"
+    },
+    "left leg is bent forward, right leg is angled straight back, torso is leaning forward, right arm is reaching straight forward, left arm is straight back, head is facing forward": {
+        "object": "left leg; right leg; torso; right arm; left arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: bent forward; right leg: angled straight back; torso: leaning forward; right arm: reaching straight forward; left arm: straight back; head: facing forward",
+        "Non-spatial-relations": ""
+    },
+    "The person is balancing on left leg and their left arm is raised in air and slightly bent. Their right leg is extended out some. The right arm is flared out to side.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: balancing; left arm: raised in air; right leg: extended out; right arm: flared out to side",
+        "Non-spatial-relations": "left arm: slightly bent"
+    },
+    "The person is in a wide stance squat. The right hand is resting on the person's left side. The left hand is resting below the right hand on the left side of the hip. The head is facing right.": {
+        "object": "person; hand; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right hand: on left side; left hand: below right hand on left side of hip; head: facing right",
+        "Non-spatial-relations": "person: in wide stance squat"
+    },
+    "standing on left leg right leg up and knee bent a little foot is at chest level left arm is across chest and bent at elbow right arm is facing back": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: standing; right leg: up; foot: at chest level; left arm: across chest; right arm: facing back",
+        "Non-spatial-relations": "knee: bent; elbow: bent"
+    },
+    "Someone is facing forward. Their arms are loosely by their sides. The left leg is bent at the knee where their left ankle is parallel to the right inner thigh.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: by sides; left ankle: parallel to right inner thigh",
+        "Non-spatial-relations": "left leg: bent at the knee"
+    },
+    "The person is standing with their legs apart. The head is slightly raised, the right arm is folded across the torso and the left arm is projected forward halfway.": {
+        "object": "person; legs; head; right arm; torso; left arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: apart; head: slightly raised; right arm: across torso; left arm: forward halfway",
+        "Non-spatial-relations": "right arm: folded"
+    },
+    "Someone is in an overly stride stance. Left leg is really far in front flat footed. Right arm is bent and facing down and left arm is back and straight. They are leaning to the right.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: far in front; right arm: facing down; left arm: back",
+        "Non-spatial-relations": "stance: stride; leaning: right"
+    },
+    "subject is squatting, arms are down and bent up at the elbows, head is forward": {
+        "object": "subject; arms; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: down; head: forward",
+        "Non-spatial-relations": "subject: squatting; arms: bent up at the elbows"
+    },
+    "legs spread far apart left arm down and arm bent across left thigh right arm up at shoulder level": {
+        "object": "legs; left arm; right arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left arm: down; arm: bent across left thigh; right arm: up at shoulder level",
+        "Non-spatial-relations": "legs: spread far apart"
+    },
+    "The person is doing a sit-up on the floor. They are sitting on the floor with their left hand propped up against their face, and their left leg is bent inwards.": {
+        "object": "person; floor; hand; face; leg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: on the floor; hand: against face; leg: bent inwards",
+        "Non-spatial-relations": "person: doing a sit-up"
+    },
+    "The person is leaning forward with the feet spread apart. The right arm is fully extended behind the torso, while the left arm is bent in front. The crook of the left elbow is near the jaw.": {
+        "object": "person; feet; right arm; torso; left arm; left elbow; jaw",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: behind torso; left arm: in front; crook of left elbow: near jaw",
+        "Non-spatial-relations": "person: leaning forward; feet: spread apart; right arm: fully extended; left arm: bent"
+    },
+    "The person has their left arm angled diagonally downwards and their right arm held roughly level with their shoulder, while their head leans to the left. The left leg is crossed in front of the other.": {
+        "object": "person; arm; head; leg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left arm: angled diagonally downwards; right arm: level with shoulder; head: leans to the left; left leg: crossed in front of the other",
+        "Non-spatial-relations": ""
+    },
+    "The person appears to be stepping forward with the left foot in front while reaching up into the right with the right arm. The left arm is reaching back behind them.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left foot: in front; right arm: up; left arm: back behind",
+        "Non-spatial-relations": "person: stepping forward"
+    },
+    "crouched down with left foot and hands close left leg and elbow touch": {
+        "object": "foot; hands; leg; elbow",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hands: close to left leg; elbow: touch left leg",
+        "Non-spatial-relations": "crouched down"
+    },
+    "left leg is slightly up off the ground bent at the knee, right arm is out forward bent up at the elbow, left arm is angled down to the front, head is forward slightly looking up": {
+        "object": "left leg; right arm; left arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: up off the ground; right arm: out forward; left arm: angled down to the front; head: forward",
+        "Non-spatial-relations": "left leg: bent at the knee; right arm: bent up at the elbow; head: slightly looking up"
+    },
+    "on both knees with arms to the side": {
+        "object": "knees; arms",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: to the side",
+        "Non-spatial-relations": "knees: on both"
+    },
+    "left leg is bent forward, the right leg is bent straight back, the right shoulder is dropped forward, torso is forward, both arms are angled down and back, the head is slightly tilted to the right": {
+        "object": "left leg; right leg; right shoulder; torso; arms; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: forward; right leg: straight back; right shoulder: forward; torso: forward; arms: down and back; head: to the right",
+        "Non-spatial-relations": "left leg: bent; right leg: bent; right shoulder: dropped; head: tilted"
+    },
+    "Someone is stretching, bent double forward, the head between the arms, and the arms relaxed with hands touching at the feet. The knees are slightly bent. The legs are close but not joined.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "head between arms; hands touching feet; legs close",
+        "Non-spatial-relations": "stretching; bent double forward; arms relaxed; knees slightly bent"
+    },
+    "The person is leaned to their left with their left arm crossed over their body and their left hand at the level of their right knee.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left arm crossed over body; left hand at the level of right knee",
+        "Non-spatial-relations": "leaned to their left"
+    },
+    "The person is kicking their right leg behind them and is touching their left ear with their left hand.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: behind; left hand: touching left ear",
+        "Non-spatial-relations": "person: kicking"
+    },
+    "The person is laying back with their weight rested on both elbows. Their left leg is bent at the knee and their head is up.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both elbows",
+        "spatial-relations": "back; on both elbows; left leg bent at the knee; head up",
+        "Non-spatial-relations": "laying; weight rested"
+    },
+    "legs apart right arm up and elbow bent with hand near face left arm down to the side and slightly bent at elbow": {
+        "object": "legs; right arm; elbow; hand; face; left arm",
+        "color": null,
+        "shape": null,
+        "texture": null,
+        "numeracy": null,
+        "spatial-relations": "right arm: up; hand: near face; left arm: down to the side",
+        "Non-spatial-relations": "elbow: bent; left arm: slightly bent at elbow"
+    },
+    "subject is laying on back, legs are wide open to the sides": {
+        "object": "subject",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: wide open to the sides",
+        "Non-spatial-relations": "subject: laying on back"
+    },
+    "The pose is that of a person running. The head is faced up, the hands are folded into the body with the left arm under the right arm which is stretched outward.": {
+        "object": "person; head; hands; left arm; right arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "head: up; left arm: under right arm; right arm: stretched outward",
+        "Non-spatial-relations": "pose: running; hands: folded into the body"
+    },
+    "body is leaning left almost parallel to the ground, the left arm is bent straight down, the right arm is bent forward across the torso": {
+        "object": "body; left arm; right arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "body: leaning left almost parallel to the ground; left arm: bent straight down; right arm: bent forward across the torso",
+        "Non-spatial-relations": ""
+    },
+    "knees are bent forward, right leg up off the ground and further forward, right arm down to side, head is forward, left arm is bent out and up on the side": {
+        "object": "knees; right leg; right arm; head; left arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: up off the ground; right arm: down to side; head: forward; left arm: out and up on the side",
+        "Non-spatial-relations": "knees: bent forward; right leg: further forward; left arm: bent"
+    },
+    "knees bent and right arm up and away with hand well above head level left arm bent at elbow and hand is near chest": {
+        "object": "knees; right arm; hand; head; left arm; elbow; chest",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: up and away; hand: above head level; left arm: bent at elbow; hand: near chest",
+        "Non-spatial-relations": "knees: bent"
+    },
+    "legs spread right arm in throwing position with arm by the side and forearm just below head level also left arm down and arm bent with hand on stomach": {
+        "object": "legs; right arm; forearm; left arm; hand; stomach",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "forearm: just below head level; left arm: down; hand: on stomach",
+        "Non-spatial-relations": "right arm: in throwing position; arm: by the side; arm: bent"
+    },
+    "knees are bent forward, torso is leaning forward, buttocks pushed out, right arm down on side, left arm bent forward from the elbow, head slightly looking left": {
+        "object": "knees; torso; buttocks; right arm; left arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: down on side; head: slightly looking left",
+        "Non-spatial-relations": "knees: bent forward; torso: leaning forward; buttocks: pushed out; left arm: bent forward from the elbow"
+    },
+    "on right leg bent just a little left leg bent and facing behind right arm up and over head left arm out to the side a and a little behind legs far apart": {
+        "object": "right leg; left leg; right arm; left arm; legs",
+        "color": null,
+        "shape": null,
+        "texture": null,
+        "numeracy": null,
+        "spatial-relations": "right leg: bent just a little; left leg: bent and facing behind; right arm: up and over head; left arm: out to the side and a little behind; legs: far apart",
+        "Non-spatial-relations": null
+    },
+    "The poser appears to be hanging from an overhead chin-up bar. The poser has both knees parallel with the floor.": {
+        "object": "poser; chin-up bar",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "poser: hanging from chin-up bar; knees: parallel with the floor",
+        "Non-spatial-relations": ""
+    },
+    "The person is leaning forward with their torso while standing on their left leg which is directly down and their right leg bent back behind them. Both arms are forward and hands facing down.": {
+        "object": "person; torso; left leg; right leg; arms; hands",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: directly down; right leg: bent back behind; arms: forward; hands: facing down",
+        "Non-spatial-relations": "person: leaning forward"
+    },
+    "The person is standing with legs crossed. The right leg is crossed in front of the left. Both arms are sticking out on each side. The right arm is higher than the left one.": {
+        "object": "person; legs; arms",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: in front of left leg; arms: on each side; right arm: higher than left arm",
+        "Non-spatial-relations": "person: standing; legs: crossed; arms: sticking out"
+    },
+    "left and right arm bent at elbow with hands almost resting on sides just below chest head tilted to right": {
+        "object": "arms; hands; chest; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: bent at elbow; hands: almost resting on sides just below chest; head: tilted to right",
+        "Non-spatial-relations": ""
+    },
+    "The person is grabbing the back of their head while leaning backwards as though they are getting ready to throw a large stone.": {
+        "object": "person; stone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "back of their head",
+        "Non-spatial-relations": "grabbing; leaning backwards; getting ready to throw"
+    },
+    "laying on stomach in crawling position both arms in front and weight is on elbows": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: in front; weight: on elbows",
+        "Non-spatial-relations": "laying: on stomach; position: crawling"
+    },
+    "The person is laying on their back with their legs in the air like they pedaling a bicycle. Their head is curled up like they are about to do a sit-up and their arms are bent at the elbows.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: in the air; head: curled up",
+        "Non-spatial-relations": "legs: pedaling a bicycle; head: about to do a sit-up; arms: bent at the elbows"
+    },
+    "The position is almost that of the bridge backwards. The feet are off the ground and the weight of the body seems to be shifted to the arms, which are slightly bent. The head looks at the hands.": {
+        "object": "body, arms, feet, head, hands",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "feet: off the ground; weight: shifted to arms; head: looks at hands",
+        "Non-spatial-relations": "arms: slightly bent"
+    },
+    "face forward and right arm raised above head left arm down to the side left knee bent right leg straight": {
+        "object": "face; right arm; left arm; left knee; right leg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: above head; left arm: down to the side; left knee: bent; right leg: straight",
+        "Non-spatial-relations": "face: forward"
+    },
+    "buttocks is pressed back, torso is leaning forward, arms are down to the sides and bent straight forward at the elbows, the headed is slightly tilted back": {
+        "object": "buttocks, torso, arms, elbows, head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "buttocks: back; torso: forward; arms: down to the sides; elbows: forward; head: back",
+        "Non-spatial-relations": "arms: bent; head: tilted"
+    },
+    "both arms straight out in front of figure like a zombie head tilted down towards feet": {
+        "object": "arms; figure; head; feet",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both",
+        "spatial-relations": "arms: straight out in front of figure; head: tilted down towards feet",
+        "Non-spatial-relations": "arms: like a zombie"
+    },
+    "Someone is in a throwing pose with one feet off the ground and one forward and the other back. The head is tilted toward the right.": {
+        "object": "someone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "one feet",
+        "spatial-relations": "one forward and the other back; head tilted toward the right",
+        "Non-spatial-relations": "in a throwing pose"
+    },
+    "The person has their right arm straight out to their side and their left arm is across their chest.": {
+        "object": "person, right arm, left arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: straight out to side; left arm: across chest",
+        "Non-spatial-relations": ""
+    },
+    "left leg behind and right leg in front left arm down and right arm to the side with elbow bent to the side": {
+        "object": "left leg; right leg; left arm; right arm; elbow",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: behind; right leg: in front; left arm: down; right arm: to the side; elbow: bent to the side",
+        "Non-spatial-relations": ""
+    },
+    "left leg is straight down, right leg is bent forward off the ground, right arm is bent up in front, left arm is angled up, head is slightly down": {
+        "object": "left leg; right leg; right arm; left arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: off the ground; right arm: in front; head: down",
+        "Non-spatial-relations": "left leg: straight; right leg: bent; right arm: bent; left arm: angled"
+    },
+    "right and left legs both bent at knee and body hunched over as if crouching both arms out in front and bent with wrists also bent as in a martial arts pose": {
+        "object": "legs; body; arms; wrists",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: out in front",
+        "Non-spatial-relations": "legs: bent at knee; body: hunched over; arms: bent; wrists: bent; pose: martial arts"
+    },
+    "The person is leaning toward the right with their right arm up and left arm bent. Their right fingers are touching the bottom of their right cheek.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm up; left arm bent; right fingers touching bottom of right cheek",
+        "Non-spatial-relations": "leaning toward the right"
+    },
+    "right arm pointing behind almost straight back left arm straight in front and crosses a little over chest face looking upward": {
+        "object": "right arm; left arm; face",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: pointing behind; left arm: straight in front; left arm: crosses a little over chest; face: looking upward",
+        "Non-spatial-relations": ""
+    },
+    "subject is balancing on right leg, almost laying down, left foot straight forward, arms down, head forward": {
+        "object": "subject",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg; left foot; arms down; head forward",
+        "Non-spatial-relations": "balancing; laying down"
+    },
+    "The person is sitting on the floor. The hands are raised. The head is facing upward. The legs are stretched forward. There is a little space between the feet.": {
+        "object": "person, hands, head, legs, feet",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "feet: little space",
+        "spatial-relations": "person: sitting on the floor; head: facing upward; legs: stretched forward; space: between the feet",
+        "Non-spatial-relations": "hands: raised"
+    },
+    "Sit on the floor with legs forward and bent at the knees. The left leg is bent more. Look straight up. Your arms are spread behind the back, pointing down but with the palms facing forward.": {
+        "object": "legs; arms; palms",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: forward; left leg: bent more; arms: spread behind the back; palms: facing forward",
+        "Non-spatial-relations": "sit on the floor; look straight up"
+    },
+    "right leg is angled out to the side, arms are out and bent back in, hands on each side of head, face looking right": {
+        "object": "leg; arms; hands; face",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: angled out to the side; arms: bent back in; hands: on each side of head; face: looking right",
+        "Non-spatial-relations": ""
+    },
+    "The person is balancing on right leg with left leg sticking out. The right arm is semi straight but left arm is bent and hand cupped up. His torso is upright and head looking up and to left.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: balancing; left leg: sticking out; right arm: semi straight; left arm: bent; hand: cupped up; head: looking up and to left",
+        "Non-spatial-relations": "torso: upright"
+    },
+    "When both hands are about waist high on the right side of his body. Both knees are bent he appears to be leaning forward slightly and he's looking straight ahead.": {
+        "object": "hands; knees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both; both",
+        "spatial-relations": "hands: waist high on the right side of his body; knees: bent; body: leaning forward slightly; eyes: looking straight ahead",
+        "Non-spatial-relations": ""
+    },
+    "legs very far apart standing straight with left arm to the side and right arm raised up and straight with head also looking up": {
+        "object": "legs; left arm; right arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: very far apart; left arm: to the side; right arm: raised up and straight; head: looking up",
+        "Non-spatial-relations": "standing straight"
+    },
+    "The person is leaning forward with their arms outstretched behind them, unbent, with their hands roughly level with their neck. Their head is facing straight forward.": {
+        "object": "person; arms; hands; head; neck",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: outstretched behind; hands: level with neck; head: facing forward",
+        "Non-spatial-relations": "person: leaning forward"
+    },
+    "The person is bent at the waist so that their entire body forms of be both feet are on the ground both arms are stretched over the head and reaching forward to the ground.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both feet; both arms",
+        "spatial-relations": "feet on the ground; arms over the head; arms reaching forward to the ground",
+        "Non-spatial-relations": "bent at the waist"
+    },
+    "standing on right leg left leg out straight with foot at waist level left arm down across chest with hand near top of right thigh": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: standing; left leg: out straight; foot: at waist level; left arm: down across chest; hand: near top of right thigh",
+        "Non-spatial-relations": ""
+    },
+    "Someone is in walking position. Their left leg is back with toe pointed down and right leg forward. Their left arm is bent and pointed forward and right arm straight back.": {
+        "object": "someone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: back; right leg: forward; left arm: forward; right arm: back",
+        "Non-spatial-relations": "left leg: toe pointed down; left arm: bent"
+    },
+    "legs are slightly more than shoulder length apart, the torso is leaning forward slightly, the head is tilted to the right, both arms are rounded down in front of the body hands almost touching": {
+        "object": "legs; torso; head; arms; hands",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: slightly more than shoulder length apart; torso: leaning forward slightly; head: tilted to the right; arms: rounded down in front of the body; hands: almost touching",
+        "Non-spatial-relations": ""
+    },
+    "right arm is straight down, left arm is straight up, head looking up, right shoulder is dropped": {
+        "object": "right arm; left arm; head; right shoulder",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm: straight down; left arm: straight up; head: looking up; right shoulder: dropped",
+        "Non-spatial-relations": ""
+    },
+    "The poser appears to be hitting a straight right. And as the poser is mid swing they have the rear leg uncocked from the ground.": {
+        "object": "poser; rear leg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "mid swing; uncocked from the ground",
+        "Non-spatial-relations": "hitting a straight right"
+    },
+    "knees together feet apart right arm up straight above head left arm down by side and bent  toward the back": {
+        "object": "knees; feet; right arm; head; left arm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "knees together; feet apart; right arm up straight above head; left arm down by side and bent toward the back",
+        "Non-spatial-relations": ""
+    },
+    "legs are touching straight down to the feet, the back is slightly leaning forward, arms down to the sides, head is forward slightly tilted to the left": {
+        "object": "legs, feet, back, arms, head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "legs: touching straight down to the feet; back: slightly leaning forward; arms: down to the sides; head: forward slightly tilted to the left",
+        "Non-spatial-relations": ""
+    },
+    "Standing up right, left leg bent with toes pointing to your back and both arms stretch out like you are flying, but keep arms straight": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg bent; toes pointing to back; arms stretch out",
+        "Non-spatial-relations": "standing up right; arms like flying; keep arms straight"
+    },
+    "Left leg is lifted behind body with knee bent and left arm up extended out at face level. The right arm is lifted up to chin level and the head is looking upwards.": {
+        "object": "left leg; left arm; right arm; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg: behind body; left arm: at face level; right arm: at chin level; head: upwards",
+        "Non-spatial-relations": "left leg: lifted; left arm: extended; right arm: lifted; head: looking"
+    },
+    "The person stands on both feet with their torso bent to the left. Both arms are extended away from the body, and both elbows are bent at 90 degree angles.": {
+        "object": "person; feet; torso; arms; elbows",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both feet; both arms; both elbows; 90 degree angles",
+        "spatial-relations": "torso: bent to the left; arms: extended away from the body; elbows: bent at 90 degree angles",
+        "Non-spatial-relations": "person: stands"
+    },
+    "subject is leaning forward to the right, arms are raised above the head bent straight up at elbows, right knee is bent, left leg is angled back, head is angled down": {
+        "object": "subject, arms, right knee, left leg, head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: above the head; right knee: bent; left leg: angled back; head: angled down",
+        "Non-spatial-relations": "subject: leaning forward to the right; arms: bent straight up at elbows"
+    },
+    "The human is sitting down with their knees curled in towards their torso. The arms of the human are held far outwards towards the ground, the human is looking straight down at their waist.": {
+        "object": "human",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "knees: curled in towards torso; arms: held far outwards towards ground; human: looking straight down at waist",
+        "Non-spatial-relations": "sitting"
+    },
+    "The person has their right leg lifted to just below waist level and the right knee bent and their weight is on their left leg. Their head is turned to the right and their gaze is downward.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: lifted to just below waist level; right knee: bent; weight: on left leg; head: turned to the right; gaze: downward",
+        "Non-spatial-relations": ""
+    },
+    "You are standing on your right leg, your left leg is lifted, your knee is above your waist, you are turned towards the left, leaning back, and your right arm is bent, reaching in front of your chest.": {
+        "object": "leg; knee; waist; arm; chest",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right leg: standing; left leg: lifted; knee: above waist; turned: towards left; right arm: bent; right arm: in front of chest",
+        "Non-spatial-relations": "leaning: back"
+    },
+    "He's balancing on his left leg with his right knee up and his right hand at his right ankle. His left arm appears to be going backwards. He is looking straight ahead into the left.": {
+        "object": "He",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left leg; right knee up; right hand at right ankle; left arm backwards; looking straight ahead into the left",
+        "Non-spatial-relations": "balancing"
+    },
+    "The figure is reaching its left arm forward with its right arm stretched back behind its back and both legs pushed together with the right resting on top of the left.": {
+        "object": "figure; arm; arm; leg; leg",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left arm: forward; right arm: back behind back; right leg: on top of left leg",
+        "Non-spatial-relations": "figure: reaching; legs: pushed together"
+    },
+    "Down on one thigh with the leg up and arms on the back.": {
+        "object": "thigh; leg; arms",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "thigh: down; leg: up; arms: on the back",
+        "Non-spatial-relations": ""
+    },
+    "knees are bent, subject leaning back to the left, arms are bent forward, hands in front of the face": {
+        "object": "knees; subject; arms; hands; face",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "knees: bent; subject: leaning back to the left; arms: bent forward; hands: in front of the face",
+        "Non-spatial-relations": ""
+    },
+    "Someone is leaning forward and have their right arm bent inwards 90 degrees with their left arm behind them. They are hunched over and looking to their right.": {
+        "object": "someone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "right arm bent inwards 90 degrees; left arm behind them; looking to their right",
+        "Non-spatial-relations": "leaning forward; hunched over"
+    },
+    "toys are pointed to the ground, knees bent forward, torso is straight up, head is looking forward, arms are bent down to the sides, right arm is slightly further back than the left": {
+        "object": "toys, knees, torso, head, arms",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "arms: bent down to the sides; right arm: slightly further back than the left",
+        "Non-spatial-relations": "toys: pointed to the ground; knees: bent forward; torso: straight up; head: looking forward"
+    },
+    "left arm hangs down with hand near knee right arm is up and bent with hand near chest": {
+        "object": "left arm; right arm; hand; knee; chest",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left arm: hangs down; hand: near knee; right arm: up and bent; hand: near chest",
+        "Non-spatial-relations": ""
+    },
+    "The person is balancing on their left foot and right leg bent forward. Both arms are loosely up by their head about same distance out.": {
+        "object": "person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "left foot; right leg bent forward; arms up by head",
+        "Non-spatial-relations": "balancing"
+    },
+    "Both arms are head level on the right side of the head but not touching. The head is looking to the right and the feet are apart with the left foot in front and the right foot in back.": {
+        "object": "arms, head, feet",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "both arms",
+        "spatial-relations": "arms: head level on the right side of the head; head: looking to the right; feet: apart; left foot: in front; right foot: in back",
+        "Non-spatial-relations": "arms: not touching"
+    },
+    "subject is squatting, torso is leaning forward, hands are touching head": {
+        "object": "subject; torso; hands; head",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hands: touching head",
+        "Non-spatial-relations": "subject: squatting; torso: leaning forward"
+    },
+    "subject is almost in a push up position but the hips are twisted to the right, the head is looking to the right, arms are straight down, hands on the ground": {
+        "object": "subject, hips, head, arms, hands",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hips: twisted to the right; head: looking to the right; arms: straight down; hands: on the ground",
+        "Non-spatial-relations": "subject: almost in a push up position"
+    }
+}

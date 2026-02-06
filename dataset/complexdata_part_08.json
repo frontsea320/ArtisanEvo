@@ -1,0 +1,902 @@
+{
+  "Three glossy red spherical apples in front of a matte blue rectangular cookbook on the left of a tall green smooth ceramic cylindrical mug on top of a light brown wooden rectangular table": {
+    "object": "apples, cookbook, mug, table",
+    "color": "apples: red; cookbook: blue; mug: green; table: light brown",
+    "shape": "apples: spherical; cookbook: rectangular; mug: cylindrical; table: rectangular",
+    "texture": "apples: glossy; cookbook: matte; mug: smooth ceramic; table: wooden grain",
+    "numeracy": "Three apples",
+    "spatial-relations": "apples in front of the cookbook; apples on the left of the mug; all on top of the table",
+    "Non-spatial-relations": "indoor kitchen scene, realistic lighting"
+  },
+  "Five rough gray cubic stones behind a smooth white classical human-shaped marble statue next to a small bright yellow rectangular bench near a calm dark blue oval pond": {
+    "object": "stones, statue, bench, pond",
+    "color": "stones: gray; statue: white; bench: bright yellow; pond: dark blue",
+    "shape": "stones: cubic; statue: human-shaped; bench: rectangular; pond: oval",
+    "texture": "stones: rough; statue: smooth marble; bench: painted wood; pond: glossy water surface",
+    "numeracy": "Five stones",
+    "spatial-relations": "stones behind the statue; statue next to the bench; scene near the pond",
+    "Non-spatial-relations": "overcast park, wide-angle composition"
+  },
+  "Two iridescent purple triangular crystals in front of a towering black rough basalt obelisk on the right of a silver polished armored cylindrical-helmeted knight standing on top of a mossy dark green circular stone altar with glowing runes": {
+    "object": "crystals, obelisk, knight, altar",
+    "color": "crystals: purple; obelisk: black; knight: silver; altar: dark green",
+    "shape": "crystals: triangular; obelisk: obelisk-shaped; knight: human-shaped; altar: circular",
+    "texture": "crystals: iridescent; obelisk: rough basalt; knight: polished armor; altar: mossy stone",
+    "numeracy": "Two crystals",
+    "spatial-relations": "crystals in front of the obelisk; obelisk on the right of the knight; knight on top of the altar",
+    "Non-spatial-relations": "fantasy scene with glowing runes"
+  },
+  "Four matte black rectangular monitors behind a small orange smooth cylindrical pencil holder on the left of a gray mesh ergonomic chair on top of a glossy white L-shaped desk": {
+    "object": "monitors, pencil holder, chair, desk",
+    "color": "monitors: black; pencil holder: orange; chair: gray; desk: white",
+    "shape": "monitors: rectangular; pencil holder: cylindrical; chair: ergonomic angular; desk: L-shaped",
+    "texture": "monitors: matte; pencil holder: smooth plastic; chair: mesh fabric; desk: glossy laminate",
+    "numeracy": "Four monitors",
+    "spatial-relations": "monitors behind the pencil holder; setup on the left of the chair; all on top of the desk",
+    "Non-spatial-relations": "office interior, clean minimalist style"
+  },
+  "Seven shiny chrome spherical street bollards in front of a long red rectangular double-decker bus next to a tall blue reflective glass skyscraper on top of a wet dark cobblestone street": {
+    "object": "bollards, bus, skyscraper, street",
+    "color": "bollards: chrome; bus: red; skyscraper: blue; street: dark gray",
+    "shape": "bollards: spherical-topped cylinders; bus: rectangular; skyscraper: rectangular; street: cobblestone pattern",
+    "texture": "bollards: shiny metal; bus: painted; skyscraper: reflective glass; street: wet cobblestone",
+    "numeracy": "Seven bollards",
+    "spatial-relations": "bollards in front of the bus; bus next to the skyscraper; all on top of the street",
+    "Non-spatial-relations": "night city scene with neon reflections"
+  },
+  "One fluffy white arctic fox hidden behind a dark green bush on the left of a frozen pale blue winding stream on top of a powdery snowbank": {
+    "object": "arctic fox, bush, stream, snowbank",
+    "color": "arctic fox: white; bush: dark green; stream: pale blue; snowbank: white",
+    "shape": "arctic fox: quadruped; bush: rounded; stream: winding; snowbank: mound",
+    "texture": "arctic fox: fluffy fur; bush: leafy; stream: icy; snowbank: powdery snow",
+    "numeracy": "One arctic fox",
+    "spatial-relations": "fox hidden behind the bush; bush on the left of the stream; fox on top of the snowbank",
+    "Non-spatial-relations": "quiet winter tundra, naturalistic wildlife"
+  },
+  "Six worn brown leather-bound rectangular books in front of a large teal spherical globe on the right of a vintage brass angular lamp on top of a rich oak wooden shelf": {
+    "object": "books, globe, lamp, shelf",
+    "color": "books: brown; globe: teal; lamp: brass; shelf: oak brown",
+    "shape": "books: rectangular; globe: spherical; lamp: angular; shelf: rectangular",
+    "texture": "books: worn leather; globe: smooth; lamp: metallic; shelf: wooden grain",
+    "numeracy": "Six books",
+    "spatial-relations": "books in front of the globe; globe on the right of the lamp; all on top of the shelf",
+    "Non-spatial-relations": "cozy library ambiance, warm lighting"
+  },
+  "Eight glowing cyan hexagonal panels behind a matte red cylindrical engine pod near a white angular control console on top of a dark metallic grated floor": {
+    "object": "panels, engine pod, control console, floor",
+    "color": "panels: cyan; engine pod: red; control console: white; floor: dark metallic",
+    "shape": "panels: hexagonal; engine pod: cylindrical; control console: angular; floor: flat grated",
+    "texture": "panels: glowing; engine pod: matte; control console: smooth; floor: grated metal",
+    "numeracy": "Eight panels",
+    "spatial-relations": "panels behind the engine pod; engine pod near the control console; all on top of the floor",
+    "Non-spatial-relations": "sci-fi spaceship bay, cinematic lighting"
+  },
+  "Two delicate pink porcelain teacups on the left of a wide green oval platter in front of a striped navy blue triangular pavilion on top of a cream linen-covered rectangular table": {
+    "object": "teacups, platter, pavilion, table",
+    "color": "teacups: pink; platter: green; pavilion: navy blue; table: cream",
+    "shape": "teacups: round; platter: oval; pavilion: triangular; table: rectangular",
+    "texture": "teacups: smooth porcelain; platter: glazed; pavilion: striped fabric; table: linen-covered",
+    "numeracy": "Two teacups",
+    "spatial-relations": "teacups on the left of the platter; platter in front of the pavilion; all on top of the table",
+    "Non-spatial-relations": "garden tea party, soft afternoon light"
+  },
+  "Five polished bronze spherical helmets next to a tall beige rectangular pedestal behind a transparent clear glass rectangular case on the right of a deep red velvet rope barrier": {
+    "object": "helmets, pedestal, glass case, rope barrier",
+    "color": "helmets: bronze; pedestal: beige; glass case: transparent clear; rope barrier: deep red",
+    "shape": "helmets: spherical; pedestal: rectangular; glass case: rectangular; rope barrier: linear",
+    "texture": "helmets: polished metal; pedestal: smooth stone; glass case: glass; rope barrier: velvet",
+    "numeracy": "Five helmets",
+    "spatial-relations": "helmets next to the pedestal; helmets behind the glass case; case on the right of the rope",
+    "Non-spatial-relations": "museum exhibit, studio lighting"
+  },
+  "Two glossy red spherical apples in front of a matte blue rectangular book on the left of a small green smooth cylindrical cup on top of a dark brown wooden grainy rectangular table": {
+    "object": "apples, book, cup, table",
+    "color": "apples: red; book: blue; cup: green; table: dark brown",
+    "shape": "apples: spherical; book: rectangular; cup: cylindrical; table: rectangular",
+    "texture": "apples: glossy; book: matte; cup: smooth; table: wooden grainy",
+    "numeracy": "Two apples",
+    "spatial-relations": "3D: apples in front of the book; 2D: book on the left of the cup; 2D: all items on top of the table",
+    "Non-spatial-relations": "still life composition, soft studio lighting"
+  },
+  "Four dusty yellow triangular road cones behind a shiny silver cylindrical fire hydrant on the right of a long green wooden slatted rectangular bench near a wide rectangular rough gray asphalt road": {
+    "object": "road cones, fire hydrant, bench, road",
+    "color": "road cones: yellow; fire hydrant: silver; bench: green; road: gray",
+    "shape": "road cones: triangular; fire hydrant: cylindrical; bench: rectangular; road: rectangular",
+    "texture": "road cones: dusty; fire hydrant: shiny; bench: wooden slatted; road: rough asphalt",
+    "numeracy": "Four road cones",
+    "spatial-relations": "3D: road cones behind the fire hydrant; 2D: hydrant on the right of the bench; 2D: scene near the road",
+    "Non-spatial-relations": "urban street scene, daylight realism"
+  },
+  "Seven glowing purple crystalline umbrella-shaped mushrooms in front of a translucent teal prismatic obelisk on the top of a mossy black rectangular stone altar, with a small polished bronze spherical compass next to them": {
+    "object": "mushrooms, obelisk, altar, compass",
+    "color": "mushrooms: purple; obelisk: teal; altar: black; compass: bronze",
+    "shape": "mushrooms: umbrella-shaped; obelisk: prismatic; altar: rectangular; compass: spherical",
+    "texture": "mushrooms: crystalline glowing; obelisk: translucent; altar: mossy stone; compass: polished",
+    "numeracy": "Seven mushrooms",
+    "spatial-relations": "3D: mushrooms in front of the obelisk; 2D: obelisk on the top of the altar; 2D: compass next to the mushrooms",
+    "Non-spatial-relations": "fantasy cavern scene, ethereal glow"
+  },
+  "Three matte white cylindrical mugs on top of a light brown wooden rectangular shelf in front of a pale blue glossy square tiled wall, with a shiny black rectangular toaster on the left of the mugs": {
+    "object": "mugs, shelf, wall, toaster",
+    "color": "mugs: white; shelf: light brown; wall: pale blue; toaster: black",
+    "shape": "mugs: cylindrical; shelf: rectangular; wall: square tiled; toaster: rectangular",
+    "texture": "mugs: matte; shelf: wooden; wall: glossy tiled; toaster: shiny",
+    "numeracy": "Three mugs",
+    "spatial-relations": "2D: mugs on top of the shelf; 3D: shelf in front of the wall; 2D: toaster on the left of the mugs",
+    "Non-spatial-relations": "minimalist kitchen catalog render"
+  },
+  "One glossy red aerodynamic sports car in front of a tall beige rough concrete rectangular building on the right of a dark green grassy square park, with a weathered brown wooden slatted rectangular bench near the car": {
+    "object": "sports car, building, park, bench",
+    "color": "sports car: red; building: beige; park: dark green; bench: brown",
+    "shape": "sports car: aerodynamic; building: rectangular; park: square; bench: rectangular",
+    "texture": "sports car: glossy; building: rough concrete; park: grassy; bench: weathered wooden slatted",
+    "numeracy": "One sports car",
+    "spatial-relations": "3D: car in front of the building; 2D: building on the right of the park; 2D: bench near the car",
+    "Non-spatial-relations": "city street at dusk, cinematic look"
+  },
+  "Six smooth white oval eggs on the bottom of a rough brown twiggy circular bird nest behind a leafy green curved branch near a small blue speckled narrow feather": {
+    "object": "eggs, nest, branch, feather",
+    "color": "eggs: white; nest: brown; branch: green; feather: blue",
+    "shape": "eggs: oval; nest: circular; branch: curved; feather: narrow",
+    "texture": "eggs: smooth; nest: rough twiggy; branch: leafy; feather: speckled",
+    "numeracy": "Six eggs",
+    "spatial-relations": "2D: eggs on the bottom of the nest; 3D: nest behind the branch; 2D: branch near the feather",
+    "Non-spatial-relations": "nature macro shot, shallow depth of field"
+  },
+  "Eight metallic gray hexagonal drones hovering in front of a large white matte cubic reactor next to a narrow yellow striped rectangular walkway on top of a polished black reflective floor": {
+    "object": "drones, reactor, walkway, floor",
+    "color": "drones: gray; reactor: white; walkway: yellow (striped); floor: black",
+    "shape": "drones: hexagonal; reactor: cubic; walkway: rectangular; floor: flat rectangular",
+    "texture": "drones: metallic; reactor: matte; walkway: painted striped; floor: polished reflective",
+    "numeracy": "Eight drones",
+    "spatial-relations": "3D: drones in front of the reactor; 2D: reactor next to the walkway; 2D: all elements on top of the floor",
+    "Non-spatial-relations": "sci-fi lab interior, volumetric lighting"
+  },
+  "Two textured bronze abstract statues on the left of a tall matte black rectangular door, with a thin red velvet curved rope barrier in front of them on top of a smooth white marble floor": {
+    "object": "statues, door, rope barrier, floor",
+    "color": "statues: bronze; door: black; rope barrier: red; floor: white",
+    "shape": "statues: abstract; door: rectangular; rope barrier: curved; floor: rectangular",
+    "texture": "statues: textured; door: matte; rope barrier: velvet; floor: smooth marble",
+    "numeracy": "Two statues",
+    "spatial-relations": "2D: statues on the left of the door; 3D: rope barrier in front of the statues; 2D: scene on top of the floor",
+    "Non-spatial-relations": "museum gallery setup, soft spotlights"
+  },
+  "Five bright blue glossy cylindrical swings behind a colorful red-and-yellow smooth triangular plastic slide near a low gray rectangular textured rubber mat, with a white round stitched leather soccer ball on the right of the slide": {
+    "object": "swings, slide, mat, soccer ball",
+    "color": "swings: blue; slide: red-and-yellow; mat: gray; soccer ball: white",
+    "shape": "swings: cylindrical; slide: triangular; mat: rectangular; soccer ball: round",
+    "texture": "swings: glossy; slide: smooth plastic; mat: textured rubber; soccer ball: stitched leather",
+    "numeracy": "Five swings",
+    "spatial-relations": "3D: swings behind the slide; 2D: slide near the mat; 2D: soccer ball on the right of the slide",
+    "Non-spatial-relations": "playground afternoon scene, bright colors"
+  },
+  "Three luminescent gelatinous green spherical jellyfish in front of a rusty orange jagged shipwreck on the left of a tall dark blue branching coral pillar, with a tiny silver streamlined fish hidden among the wavy brown kelp next to the pillar": {
+    "object": "jellyfish, shipwreck, coral pillar, fish, kelp",
+    "color": "jellyfish: green; shipwreck: rusty orange; coral pillar: dark blue; fish: silver; kelp: brown",
+    "shape": "jellyfish: spherical; shipwreck: jagged; coral pillar: branching; fish: streamlined; kelp: wavy ribbons",
+    "texture": "jellyfish: luminescent gelatinous; shipwreck: rusty; coral pillar: rough; fish: smooth metallic; kelp: wavy",
+    "numeracy": "Three jellyfish",
+    "spatial-relations": "3D: jellyfish in front of the shipwreck; 2D: shipwreck on the left of the coral pillar; 3D: fish hidden among the kelp; 2D: kelp next to the pillar",
+    "Non-spatial-relations": "underwater scene, drifting particles"
+  },
+  "Four glossy red apples on top of a rectangular brown wooden cutting board in front of a matte blue ceramic bowl next to a tall silver kettle on the left of a textured green cookbook": {
+    "object": "apples, cutting board, bowl, kettle, cookbook",
+    "color": "apples: red; cutting board: brown; bowl: blue; kettle: silver; cookbook: green",
+    "shape": "apples: round; cutting board: rectangular; bowl: round; kettle: cylindrical; cookbook: rectangular",
+    "texture": "apples: glossy; cutting board: wooden; bowl: matte ceramic; kettle: metallic; cookbook: textured fabric cover",
+    "numeracy": "Four",
+    "spatial-relations": "apples on top of cutting board; cutting board in front of bowl; cutting board next to kettle; setup on the left of cookbook",
+    "Non-spatial-relations": "kitchen still life, soft morning window light, realistic style"
+  },
+  "Two striped yellow frisbees on the top of a rough gray picnic table in front of a round dark-green hedge near a smooth white statue": {
+    "object": "frisbees, picnic table, hedge, statue",
+    "color": "frisbees: yellow; picnic table: gray; hedge: dark-green; statue: white",
+    "shape": "frisbees: circular; picnic table: rectangular; hedge: round; statue: humanoid",
+    "texture": "frisbees: striped plastic; picnic table: rough wood; hedge: leafy; statue: smooth stone",
+    "numeracy": "Two",
+    "spatial-relations": "frisbees on the top of picnic table; table in front of hedge; scene near statue",
+    "Non-spatial-relations": "outdoor park setting, overcast light, casual summer vibe"
+  },
+  "Seven translucent teal crystals on the right of a cracked black obsidian altar in front of a towering silver moon next to a spiral bronze telescope": {
+    "object": "crystals, altar, moon, telescope",
+    "color": "crystals: teal; altar: black; moon: silver; telescope: bronze",
+    "shape": "crystals: faceted shards; altar: rectangular slab; moon: spherical; telescope: cylindrical spiral",
+    "texture": "crystals: translucent; altar: cracked stone; moon: glowing metallic sheen; telescope: polished metal",
+    "numeracy": "Seven",
+    "spatial-relations": "crystals on the right of altar; crystals in front of moon; altar next to telescope",
+    "Non-spatial-relations": "fantasy night scene, moonlit glow, misty atmosphere"
+  },
+  "Three speckled orange fish on the left of a fan-shaped red coral in front of a matte blue submarine hidden behind a sandy beige rock": {
+    "object": "fish, coral, submarine, rock",
+    "color": "fish: orange; coral: red; submarine: blue; rock: beige",
+    "shape": "fish: streamlined; coral: fan-shaped; submarine: cylindrical; rock: irregular",
+    "texture": "fish: speckled scales; coral: rough; submarine: matte metal; rock: sandy",
+    "numeracy": "Three",
+    "spatial-relations": "fish on the left of coral; fish in front of submarine; submarine hidden behind rock",
+    "Non-spatial-relations": "underwater scene with drifting bubbles and shafts of light"
+  },
+  "One glowing purple cube on top of a brushed steel pedestal in front of a holographic cyan screen next to a black angular console": {
+    "object": "cube, pedestal, screen, console",
+    "color": "cube: purple; pedestal: silver; screen: cyan; console: black",
+    "shape": "cube: cubic; pedestal: rectangular column; screen: rectangular; console: angular prism",
+    "texture": "cube: luminous glassy; pedestal: brushed metal; screen: holographic; console: matte plastic",
+    "numeracy": "One",
+    "spatial-relations": "cube on top of pedestal; pedestal in front of screen; pedestal next to console",
+    "Non-spatial-relations": "sci-fi laboratory, neon rim lighting, subtle glow effects"
+  },
+  "Five smooth white ceramic vases on the bottom of a clear glass display shelf in front of a tall crimson velvet curtain near a dark brown wooden bench": {
+    "object": "vases, display shelf, curtain, bench",
+    "color": "vases: white; display shelf: transparent; curtain: crimson; bench: dark brown",
+    "shape": "vases: slender oval; display shelf: rectangular tiers; curtain: vertical drape; bench: rectangular seat",
+    "texture": "vases: smooth ceramic; display shelf: glossy glass; curtain: soft velvet; bench: polished wood",
+    "numeracy": "Five",
+    "spatial-relations": "vases on the bottom of display shelf; shelf in front of curtain; scene near bench",
+    "Non-spatial-relations": "museum gallery ambiance, quiet and evenly lit"
+  },
+  "Six weathered brown clay pots on the left of a rectangular beige tent in front of a tall golden dune next to a rusty blue water pump": {
+    "object": "pots, tent, dune, pump",
+    "color": "pots: brown; tent: beige; dune: golden; pump: blue",
+    "shape": "pots: round-bellied; tent: rectangular; dune: sloped mound; pump: vertical cylinder",
+    "texture": "pots: weathered clay; tent: canvas; dune: fine sand; pump: rusty metal",
+    "numeracy": "Six",
+    "spatial-relations": "pots on the left of tent; tent in front of dune; tent next to pump",
+    "Non-spatial-relations": "desert camp scene with heat haze and harsh sunlight"
+  },
+  "Three fluffy white rabbits on the right of a rough-bark pine stump in front of a frosty silver sled near a circular gray stone fire pit": {
+    "object": "rabbits, stump, sled, fire pit",
+    "color": "rabbits: white; stump: brown; sled: silver; fire pit: gray",
+    "shape": "rabbits: small rounded; stump: cylindrical; sled: elongated; fire pit: circular ring",
+    "texture": "rabbits: fluffy fur; stump: rough bark; sled: icy metal; fire pit: coarse stone",
+    "numeracy": "Three",
+    "spatial-relations": "rabbits on the right of stump; rabbits in front of sled; setup near fire pit",
+    "Non-spatial-relations": "snowy forest at twilight, visible breath, soft shadows"
+  },
+  "Eight metallic copper gears on top of a dark oak workbench in front of a riveted black iron boiler next to a brass lamp": {
+    "object": "gears, workbench, boiler, lamp",
+    "color": "gears: copper; workbench: dark brown; boiler: black; lamp: brass",
+    "shape": "gears: circular toothed; workbench: rectangular; boiler: cylindrical; lamp: conical shade",
+    "texture": "gears: metallic; workbench: polished wood; boiler: riveted iron; lamp: brushed metal",
+    "numeracy": "Eight",
+    "spatial-relations": "gears on top of workbench; workbench in front of boiler; workbench next to lamp",
+    "Non-spatial-relations": "industrial steampunk workshop, warm tungsten lighting"
+  },
+  "Two tattered crimson banners on the top of a rugged gray stone wall behind a polished golden throne near a round oak table": {
+    "object": "banners, wall, throne, table",
+    "color": "banners: crimson; wall: gray; throne: golden; table: brown",
+    "shape": "banners: long rectangular; wall: massive rectangular; throne: ornate high-back; table: round",
+    "texture": "banners: tattered fabric; wall: rough stone; throne: polished metal and velvet; table: grainy wood",
+    "numeracy": "Two",
+    "spatial-relations": "banners on the top of stone wall; wall behind throne; throne near table",
+    "Non-spatial-relations": "medieval great hall with torchlight and soft smoke"
+  },
+  "Two glossy red spherical apples in front of a matte blue rectangular cookbook on the left of a tall green ceramic mug on top of a white marble countertop.": {
+    "object": "apples, cookbook, mug, countertop",
+    "color": "apples: red; cookbook: blue; mug: green; countertop: white",
+    "shape": "apples: spherical; cookbook: rectangular; mug: cylindrical; countertop: rectangular slab",
+    "texture": "apples: glossy; cookbook: matte; mug: ceramic; countertop: polished marble",
+    "numeracy": "Two apples",
+    "spatial-relations": "apples in front of cookbook; apples on the left of mug; mug on top of countertop",
+    "Non-spatial-relations": "photorealistic kitchen scene with soft morning light"
+  },
+  "Three weathered brown wooden cubes behind a shiny silver metallic sphere next to a wide gray stone bench near a calm blue pond.": {
+    "object": "cubes, sphere, bench, pond",
+    "color": "cubes: brown; sphere: silver; bench: gray; pond: blue",
+    "shape": "cubes: cubic; sphere: spherical; bench: rectangular; pond: oval",
+    "texture": "cubes: weathered wood; sphere: polished metal; bench: rough stone; pond: smooth water surface",
+    "numeracy": "Three cubes",
+    "spatial-relations": "cubes behind sphere; cubes next to bench; bench near pond",
+    "Non-spatial-relations": "outdoor park setting with overcast daylight"
+  },
+  "Seven glowing cyan crystalline pyramids in front of a towering black obsidian obelisk on the right of a floating gold ring on the top of a misty purple plateau.": {
+    "object": "pyramids, obelisk, ring, plateau",
+    "color": "pyramids: cyan; obelisk: black; ring: gold; plateau: purple",
+    "shape": "pyramids: pyramidal; obelisk: rectangular prism; ring: torus; plateau: flat mesa",
+    "texture": "pyramids: crystalline glow; obelisk: polished stone; ring: metallic; plateau: misty rock",
+    "numeracy": "Seven pyramids",
+    "spatial-relations": "pyramids in front of obelisk; obelisk on the right of ring; ring on the top of plateau",
+    "Non-spatial-relations": "fantasy landscape with ethereal atmospheric glow"
+  },
+  "Four bright yellow triangular caution signs on the left of a red brick wall with one glossy black motorcycle parked in front of it near a wet reflective asphalt road.": {
+    "object": "signs, wall, motorcycle, road",
+    "color": "signs: yellow; wall: red; motorcycle: black; road: dark gray",
+    "shape": "signs: triangular; wall: rectangular; motorcycle: streamlined form; road: long strip",
+    "texture": "signs: matte paint; wall: rough brick; motorcycle: glossy metal; road: wet reflective asphalt",
+    "numeracy": "Four signs and one motorcycle",
+    "spatial-relations": "signs on the left of wall; motorcycle in front of wall; motorcycle near road",
+    "Non-spatial-relations": "urban street scene at dusk with cinematic contrast"
+  },
+  "One mossy green cylindrical water bottle hidden behind a rough brown tree trunk next to two small orange square trail markers on top of a flat gray boulder.": {
+    "object": "water bottle, tree trunk, trail markers, boulder",
+    "color": "water bottle: green; tree trunk: brown; trail markers: orange; boulder: gray",
+    "shape": "water bottle: cylindrical; tree trunk: cylindrical; trail markers: square; boulder: irregular rounded",
+    "texture": "water bottle: mossy; tree trunk: rough bark; trail markers: painted; boulder: flat stone",
+    "numeracy": "One bottle and two markers",
+    "spatial-relations": "bottle hidden behind tree trunk; tree trunk next to trail markers; trail markers on top of boulder",
+    "Non-spatial-relations": "forest hiking scene with diffused ambient light"
+  },
+  "Six matte white rectangular index cards in front of a slim silver laptop on the bottom of a dark wooden shelf, with a blue ceramic mug on the right of a black hexagonal pen holder.": {
+    "object": "index cards, laptop, shelf, mug, pen holder",
+    "color": "index cards: white; laptop: silver; shelf: dark brown; mug: blue; pen holder: black",
+    "shape": "index cards: rectangular; laptop: rectangular; shelf: long plank; mug: cylindrical; pen holder: hexagonal prism",
+    "texture": "index cards: matte; laptop: brushed metal; shelf: wood grain; mug: glazed ceramic; pen holder: matte plastic",
+    "numeracy": "Six index cards",
+    "spatial-relations": "index cards in front of laptop; laptop on the bottom of shelf; mug on the right of pen holder",
+    "Non-spatial-relations": "office desk still life with soft studio lighting"
+  },
+  "Two translucent blue jellyfish floating behind a large orange spherical coral head on side of the sunken brown wooden chest near a sandy beige seabed.": {
+    "object": "jellyfish, coral head, chest, seabed",
+    "color": "jellyfish: blue; coral head: orange; chest: brown; seabed: beige",
+    "shape": "jellyfish: bell-shaped; coral head: spherical; chest: rectangular; seabed: flat expanse",
+    "texture": "jellyfish: translucent gelatinous; coral head: bumpy; chest: weathered wood; seabed: fine sand",
+    "numeracy": "Two jellyfish",
+    "spatial-relations": "jellyfish behind coral head; coral head on side of the chest; chest near seabed",
+    "Non-spatial-relations": "underwater scene with dappled caustic light patterns"
+  },
+  "Three rough gray stone spheres on the top of a wooden cart in front of a tall beige castle gate, with a crimson triangular flag on the left of a dark iron lantern.": {
+    "object": "spheres, cart, gate, flag, lantern",
+    "color": "spheres: gray; cart: brown; gate: beige; flag: crimson; lantern: dark iron",
+    "shape": "spheres: spherical; cart: rectangular; gate: arched; flag: triangular; lantern: cylindrical",
+    "texture": "spheres: rough stone; cart: weathered wood; gate: chiseled stone; flag: woven fabric; lantern: wrought iron",
+    "numeracy": "Three spheres",
+    "spatial-relations": "spheres on the top of cart; cart in front of gate; flag on the left of lantern",
+    "Non-spatial-relations": "medieval courtyard scene under an overcast sky"
+  },
+  "Eight sleek white rectangular light panels on the ceiling near a black curved viewport, with a small red cube drone hovering in front of a tall chrome cylindrical column on the right of the entry hatch.": {
+    "object": "light panels, viewport, drone, column, hatch",
+    "color": "light panels: white; viewport: black; drone: red; column: chrome silver; hatch: gray",
+    "shape": "light panels: rectangular; viewport: curved oval; drone: cube; column: cylindrical; hatch: rectangular",
+    "texture": "light panels: sleek matte; viewport: glossy glass; drone: smooth composite; column: polished chrome; hatch: brushed metal",
+    "numeracy": "Eight panels",
+    "spatial-relations": "light panels near viewport; drone in front of column; column on the right of hatch",
+    "Non-spatial-relations": "futuristic space station interior with cool ambient lighting"
+  },
+  "Five pastel pink oval balloons on top of a rustic teal wooden table behind a large charcoal sketchbook on the left of a silver angular desk lamp.": {
+    "object": "balloons, table, sketchbook, lamp",
+    "color": "balloons: pastel pink; table: teal; sketchbook: charcoal gray; lamp: silver",
+    "shape": "balloons: oval; table: rectangular; sketchbook: rectangular; lamp: angular polygonal",
+    "texture": "balloons: smooth latex; table: rustic wood grain; sketchbook: rough paper; lamp: brushed metal",
+    "numeracy": "Five balloons",
+    "spatial-relations": "balloons on top of table; table behind sketchbook; sketchbook on the left of lamp",
+    "Non-spatial-relations": "artist studio scene with soft window light"
+  },
+  "four glossy red spherical apples in front of a matte blue rectangular book on the left of a tall green cylindrical vase, with one small white ceramic cup next to the vase": {
+    "object": "apples, book, vase, cup",
+    "color": "apples: red; book: blue; vase: green; cup: white",
+    "shape": "apples: spherical; book: rectangular; vase: cylindrical; cup: cylindrical",
+    "texture": "apples: glossy; book: matte; vase: smooth; cup: ceramic",
+    "numeracy": "four apples; one cup",
+    "spatial-relations": "apples in front of book; book on the left of vase; cup next to vase",
+    "Non-spatial-relations": "soft morning window light; realistic photography"
+  },
+  "two weathered gray stone pyramids behind a shiny silver circular fountain, with one bronze spherical statue on top of a black square pedestal on the right of the fountain, near a row of seven yellow triangular flags": {
+    "object": "pyramids, fountain, statue, pedestal, flags",
+    "color": "pyramids: gray; fountain: silver; statue: bronze; pedestal: black; flags: yellow",
+    "shape": "pyramids: pyramidal; fountain: circular; statue: spherical; pedestal: square; flags: triangular",
+    "texture": "pyramids: weathered stone; fountain: shiny; statue: metallic; pedestal: matte; flags: fabric",
+    "numeracy": "two pyramids; one statue; seven flags",
+    "spatial-relations": "pyramids behind fountain; statue on top of pedestal on the right of the fountain; flags near the fountain",
+    "Non-spatial-relations": "sunset city plaza ambience"
+  },
+  "a glowing purple crystalline dragon in front of a towering dark green conical tree, with three small orange hexagonal lanterns on the top of a rough brown wooden arch next to the tree": {
+    "object": "dragon, tree, lanterns, arch",
+    "color": "dragon: purple; tree: dark green; lanterns: orange; arch: brown",
+    "shape": "dragon: serpentine; tree: conical; lanterns: hexagonal; arch: arched rectangular",
+    "texture": "dragon: crystalline glowing; tree: rough bark; lanterns: glass; arch: rough wood",
+    "numeracy": "three lanterns",
+    "spatial-relations": "dragon in front of tree; lanterns on the top of the arch next to the tree",
+    "Non-spatial-relations": "fantasy night scene with misty particles"
+  },
+  "six matte white square plates on top of a glossy black rectangular table in front of a pale blue tiled wall, with two red cylindrical salt shakers on the right of a green oval bowl": {
+    "object": "plates, table, wall, salt shakers, bowl",
+    "color": "plates: white; table: black; wall: pale blue; salt shakers: red; bowl: green",
+    "shape": "plates: square; table: rectangular; wall: flat rectangular; salt shakers: cylindrical; bowl: oval",
+    "texture": "plates: matte; table: glossy; wall: tiled; salt shakers: smooth plastic; bowl: ceramic",
+    "numeracy": "six plates; two salt shakers",
+    "spatial-relations": "plates on top of table in front of wall; salt shakers on the right of bowl",
+    "Non-spatial-relations": "clean minimal kitchen; overhead lighting"
+  },
+  "a rusty orange rectangular mailbox on the left of a bright blue round fire hydrant, with three smooth gray bicycles parked in front of a tall beige brick wall near a narrow green street sign": {
+    "object": "mailbox, fire hydrant, bicycles, wall, street sign",
+    "color": "mailbox: orange; fire hydrant: blue; bicycles: gray; wall: beige; street sign: green",
+    "shape": "mailbox: rectangular; fire hydrant: round; bicycles: angular; wall: rectangular; street sign: narrow rectangular",
+    "texture": "mailbox: rusty; fire hydrant: glossy; bicycles: smooth metal; wall: brick; street sign: painted",
+    "numeracy": "three bicycles",
+    "spatial-relations": "mailbox on the left of fire hydrant; bicycles in front of wall; street sign near wall",
+    "Non-spatial-relations": "overcast urban street; light rain on pavement"
+  },
+  "one glossy white humanoid robot in front of a translucent teal cylindrical cryo-pod, with four small black square drones hovering on the right of a metallic red rectangular control panel on the bottom of a large curved clear glass window": {
+    "object": "robot, cryo-pod, drones, control panel, window",
+    "color": "robot: white; cryo-pod: teal; drones: black; control panel: red; window: clear",
+    "shape": "robot: humanoid; cryo-pod: cylindrical; drones: square; control panel: rectangular; window: curved panoramic",
+    "texture": "robot: glossy; cryo-pod: translucent; drones: matte; control panel: metallic; window: glass",
+    "numeracy": "one robot; four drones",
+    "spatial-relations": "robot in front of cryo-pod; drones on the right of control panel; control panel on the bottom of the window",
+    "Non-spatial-relations": "sci-fi laboratory with blue ambient glow"
+  },
+  "five fuzzy brown oval coconuts on the bottom of a rough tan sandy dune behind a glossy turquoise rectangular surfboard next to a small white conical seashell": {
+    "object": "coconuts, dune, surfboard, seashell",
+    "color": "coconuts: brown; dune: tan; surfboard: turquoise; seashell: white",
+    "shape": "coconuts: oval; dune: wavy; surfboard: rectangular; seashell: conical",
+    "texture": "coconuts: fuzzy; dune: rough sand; surfboard: glossy; seashell: smooth",
+    "numeracy": "five coconuts",
+    "spatial-relations": "coconuts on the bottom of the dune behind the surfboard next to the seashell",
+    "Non-spatial-relations": "sunny beach with wind-blown sand"
+  },
+  "three pastel pink cylindrical paint tubes near a large white rectangular canvas, with one lime green triangular ruler on side of a brown wooden rectangular easel in front of a gray brick wall": {
+    "object": "paint tubes, canvas, ruler, easel, wall",
+    "color": "paint tubes: pink; canvas: white; ruler: lime green; easel: brown; wall: gray",
+    "shape": "paint tubes: cylindrical; canvas: rectangular; ruler: triangular; easel: rectangular; wall: rectangular",
+    "texture": "paint tubes: matte pastel; canvas: textured; ruler: smooth plastic; easel: wooden; wall: rough brick",
+    "numeracy": "three paint tubes; one ruler",
+    "spatial-relations": "paint tubes near the canvas; ruler on side of the easel in front of the wall",
+    "Non-spatial-relations": "artist studio clutter; soft diffused daylight"
+  },
+  "seven dark brown leather-bound rectangular books on the left of a polished mahogany square table, with two small silver spherical bookends hidden behind a tall black cylindrical lamp": {
+    "object": "books, table, bookends, lamp",
+    "color": "books: dark brown; table: mahogany; bookends: silver; lamp: black",
+    "shape": "books: rectangular; table: square; bookends: spherical; lamp: cylindrical",
+    "texture": "books: leather-bound; table: polished; bookends: metallic; lamp: matte",
+    "numeracy": "seven books; two bookends",
+    "spatial-relations": "books on the left of the table; bookends hidden behind the lamp",
+    "Non-spatial-relations": "quiet library atmosphere; warm tungsten lighting"
+  },
+  "eight bright red cubic gift boxes on the top of a snowy white circular sled in front of a tall pine-green triangular tree, with one blue knitted scarf next to the sled": {
+    "object": "gift boxes, sled, tree, scarf",
+    "color": "gift boxes: red; sled: white; tree: pine-green; scarf: blue",
+    "shape": "gift boxes: cubic; sled: circular; tree: triangular; scarf: long ribbon-like",
+    "texture": "gift boxes: paper; sled: snowy; tree: bristly; scarf: knitted",
+    "numeracy": "eight gift boxes; one scarf",
+    "spatial-relations": "gift boxes on the top of the sled in front of the tree; scarf next to the sled",
+    "Non-spatial-relations": "festive winter scene with gentle snowfall"
+  },
+  "Three glossy red triangular desk signs in front of a matte black rectangular laptop on the left of a white cylindrical mug, with one blue spherical stress ball hidden behind the laptop near a green cuboid pencil holder.": {
+    "object": "triangular desk sign, rectangular laptop, cylindrical mug, spherical stress ball, cuboid pencil holder",
+    "color": "triangular desk sign: red; rectangular laptop: black; cylindrical mug: white; spherical stress ball: blue; cuboid pencil holder: green",
+    "shape": "triangular desk sign: triangular; rectangular laptop: rectangular; cylindrical mug: cylindrical; spherical stress ball: spherical; cuboid pencil holder: cuboid",
+    "texture": "triangular desk sign: glossy; rectangular laptop: matte; cylindrical mug: glossy; spherical stress ball: rubbery; cuboid pencil holder: woven",
+    "numeracy": "Three desk signs and one stress ball",
+    "spatial-relations": "The desk signs are in front of the laptop; the laptop is on the left of the mug; the stress ball is hidden behind the laptop; the stress ball is near the pencil holder",
+    "Non-spatial-relations": "Photorealistic office scene with soft daylight and subtle reflections on surfaces"
+  },
+  "Five pale yellow conical sandcastles on top of a smooth brown rectangular boardwalk plank in front of the deep blue cylindrical lifeguard barrel, with two coral pink spherical beach balls on the right of the barrel and a small teal triangular flag hidden in the dunes near a white cuboid cooler.": {
+    "object": "conical sandcastle, rectangular boardwalk plank, cylindrical lifeguard barrel, spherical beach ball, triangular flag, cuboid cooler",
+    "color": "conical sandcastle: pale yellow; rectangular boardwalk plank: brown; cylindrical lifeguard barrel: deep blue; spherical beach ball: coral pink; triangular flag: teal; cuboid cooler: white",
+    "shape": "conical sandcastle: conical; rectangular boardwalk plank: rectangular; cylindrical lifeguard barrel: cylindrical; spherical beach ball: spherical; triangular flag: triangular; cuboid cooler: cuboid",
+    "texture": "conical sandcastle: grainy; rectangular boardwalk plank: smooth wooden; cylindrical lifeguard barrel: glossy; spherical beach ball: glossy vinyl; triangular flag: fabric; cuboid cooler: matte plastic",
+    "numeracy": "Five sandcastles and two beach balls",
+    "spatial-relations": "The sandcastles are on top of the plank and in front of the barrel; the beach balls are on the right of the barrel; the flag is hidden in the dunes near the cooler",
+    "Non-spatial-relations": "Sunlit seaside scene with gentle ocean haze and vibrant summer colors"
+  },
+  "Seven glowing emerald octagonal runestones in front of a weathered gray cylindrical obelisk on the bottom of a mossy green oval altar, with one translucent sapphire spherical wisp hidden behind the obelisk next to a small bronze rectangular chest.": {
+    "object": "octagonal runestone, cylindrical obelisk, oval altar, spherical wisp, rectangular chest",
+    "color": "octagonal runestone: emerald green; cylindrical obelisk: gray; oval altar: green; spherical wisp: sapphire blue; rectangular chest: bronze",
+    "shape": "octagonal runestone: octagonal; cylindrical obelisk: cylindrical; oval altar: oval; spherical wisp: spherical; rectangular chest: rectangular",
+    "texture": "octagonal runestone: glowing; cylindrical obelisk: weathered stone; oval altar: mossy; spherical wisp: translucent; rectangular chest: metallic",
+    "numeracy": "Seven runestones and one wisp",
+    "spatial-relations": "The runestones are in front of the obelisk; the obelisk stands on the bottom of the altar; the wisp is hidden behind the obelisk; the wisp is next to the chest",
+    "Non-spatial-relations": "Mystical forest ambiance with soft bioluminescent lighting and faint fog"
+  },
+  "Two shiny silver cylindrical salt shakers on the left of a matte red rectangular cutting board in front of a white spherical lamp, with one green triangular tea bag tag hidden behind the board near a black cuboid pepper jar.": {
+    "object": "cylindrical salt shaker, rectangular cutting board, spherical lamp, triangular tea bag tag, cuboid pepper jar",
+    "color": "cylindrical salt shaker: silver; rectangular cutting board: red; spherical lamp: white; triangular tea bag tag: green; cuboid pepper jar: black",
+    "shape": "cylindrical salt shaker: cylindrical; rectangular cutting board: rectangular; spherical lamp: spherical; triangular tea bag tag: triangular; cuboid pepper jar: cuboid",
+    "texture": "cylindrical salt shaker: shiny metal; rectangular cutting board: matte; spherical lamp: glowing; triangular tea bag tag: paper; cuboid pepper jar: matte glass",
+    "numeracy": "Two salt shakers and one tea bag tag",
+    "spatial-relations": "The salt shakers are on the left of the board and in front of the lamp; the tea bag tag is hidden behind the board; the tea bag tag is near the pepper jar",
+    "Non-spatial-relations": "Warm kitchen lighting with a cozy evening vibe"
+  },
+  "Four matte white rectangular control panels on the right of a glossy black cylindrical reactor, in front of two neon green hexagonal hologram screens, with one small crimson spherical maintenance drone hidden behind the reactor near a brushed steel cuboid tool crate.": {
+    "object": "rectangular control panel, cylindrical reactor, hexagonal hologram screen, spherical maintenance drone, cuboid tool crate",
+    "color": "rectangular control panel: white; cylindrical reactor: black; hexagonal hologram screen: neon green; spherical maintenance drone: crimson; cuboid tool crate: steel gray",
+    "shape": "rectangular control panel: rectangular; cylindrical reactor: cylindrical; hexagonal hologram screen: hexagonal; spherical maintenance drone: spherical; cuboid tool crate: cuboid",
+    "texture": "rectangular control panel: matte; cylindrical reactor: glossy; hexagonal hologram screen: glowing; spherical maintenance drone: polished; cuboid tool crate: brushed metal",
+    "numeracy": "Four panels, two hologram screens, and one drone",
+    "spatial-relations": "The control panels are on the right of the reactor and in front of the hologram screens; the maintenance drone is hidden behind the reactor; the drone is near the tool crate",
+    "Non-spatial-relations": "Futuristic sci\u2011fi bay with cool cyan rim lighting and subtle fog"
+  },
+  "Six iridescent purple fan-shaped corals on the top of a rough brown rectangular shipwreck plank in front of a turquoise cylindrical buoy, with one orange spherical pufferfish hidden behind the plank next to a gray conical seashell.": {
+    "object": "fan-shaped coral, rectangular shipwreck plank, cylindrical buoy, spherical pufferfish, conical seashell",
+    "color": "fan-shaped coral: purple; rectangular shipwreck plank: brown; cylindrical buoy: turquoise; spherical pufferfish: orange; conical seashell: gray",
+    "shape": "fan-shaped coral: fan-shaped; rectangular shipwreck plank: rectangular; cylindrical buoy: cylindrical; spherical pufferfish: spherical; conical seashell: conical",
+    "texture": "fan-shaped coral: iridescent; rectangular shipwreck plank: rough; cylindrical buoy: faded paint; spherical pufferfish: spiky; conical seashell: smooth",
+    "numeracy": "Six corals and one pufferfish",
+    "spatial-relations": "The corals are on the top of the plank and in front of the buoy; the pufferfish is hidden behind the plank; the pufferfish is next to the seashell",
+    "Non-spatial-relations": "Underwater scene with dappled caustic light and drifting particles"
+  },
+  "Eight glossy red triangular trail markers on side of a weathered brown cylindrical tree trunk in front of a white cuboid tent, with two cobalt blue rectangular sleeping pads hidden behind the tent near a black spherical kettle.": {
+    "object": "triangular trail marker, cylindrical tree trunk, cuboid tent, rectangular sleeping pad, spherical kettle",
+    "color": "triangular trail marker: red; cylindrical tree trunk: brown; cuboid tent: white; rectangular sleeping pad: cobalt blue; spherical kettle: black",
+    "shape": "triangular trail marker: triangular; cylindrical tree trunk: cylindrical; cuboid tent: cuboid; rectangular sleeping pad: rectangular; spherical kettle: spherical",
+    "texture": "triangular trail marker: glossy; cylindrical tree trunk: weathered bark; cuboid tent: canvas; rectangular sleeping pad: foam; spherical kettle: matte metal",
+    "numeracy": "Eight trail markers and two sleeping pads",
+    "spatial-relations": "The trail markers are on side of the tree trunk and in front of the tent; the sleeping pads are hidden behind the tent; the pads are near the kettle",
+    "Non-spatial-relations": "Cold mountain morning with soft snow flurries and diffuse overcast light"
+  },
+  "One large golden oval frame in front of a dark green rectangular wall panel, on the left of a polished marble cylindrical column, with three small silver spherical spotlights hidden behind the frame near a matte charcoal cuboid bench.": {
+    "object": "oval frame, rectangular wall panel, cylindrical column, spherical spotlight, cuboid bench",
+    "color": "oval frame: golden; rectangular wall panel: dark green; cylindrical column: white; spherical spotlight: silver; cuboid bench: charcoal",
+    "shape": "oval frame: oval; rectangular wall panel: rectangular; cylindrical column: cylindrical; spherical spotlight: spherical; cuboid bench: cuboid",
+    "texture": "oval frame: polished; rectangular wall panel: matte; cylindrical column: marble; spherical spotlight: metallic; cuboid bench: matte",
+    "numeracy": "One frame and three spotlights",
+    "spatial-relations": "The frame is in front of the wall panel and on the left of the column; the spotlights are hidden behind the frame; the spotlights are near the bench",
+    "Non-spatial-relations": "Quiet museum gallery with balanced gallery lighting and subtle shadows"
+  },
+  "Three pastel blue cubic building blocks on top of a soft beige rectangular rug in front of a bright yellow conical lamp, with one red star-shaped pillow hidden behind the blocks next to a white cylindrical toy drum.": {
+    "object": "cubic building block, rectangular rug, conical lamp, star-shaped pillow, cylindrical toy drum",
+    "color": "cubic building block: pastel blue; rectangular rug: beige; conical lamp: bright yellow; star-shaped pillow: red; cylindrical toy drum: white",
+    "shape": "cubic building block: cubic; rectangular rug: rectangular; conical lamp: conical; star-shaped pillow: star-shaped; cylindrical toy drum: cylindrical",
+    "texture": "cubic building block: smooth plastic; rectangular rug: soft; conical lamp: glossy; star-shaped pillow: plush; cylindrical toy drum: glossy",
+    "numeracy": "Three blocks and one pillow",
+    "spatial-relations": "The blocks are on top of the rug and in front of the lamp; the pillow is hidden behind the blocks; the pillow is next to the drum",
+    "Non-spatial-relations": "Cheerful nursery style with pastel palette and gentle window light"
+  },
+  "Five rough burlap rectangular sacks on the right of a dark brown cylindrical barrel in front of a moss green triangular banner, with two shiny copper spherical bells hidden behind the sacks near a gray cuboid stone weight.": {
+    "object": "rectangular sack, cylindrical barrel, triangular banner, spherical bell, cuboid stone weight",
+    "color": "rectangular sack: tan; cylindrical barrel: dark brown; triangular banner: moss green; spherical bell: copper; cuboid stone weight: gray",
+    "shape": "rectangular sack: rectangular; cylindrical barrel: cylindrical; triangular banner: triangular; spherical bell: spherical; cuboid stone weight: cuboid",
+    "texture": "rectangular sack: rough burlap; cylindrical barrel: wooden; triangular banner: cloth; spherical bell: shiny; cuboid stone weight: stone",
+    "numeracy": "Five sacks and two bells",
+    "spatial-relations": "The sacks are on the right of the barrel and in front of the banner; the bells are hidden behind the sacks; the bells are near the stone weight",
+    "Non-spatial-relations": "Bustling medieval market mood with warm afternoon light and earthy tones"
+  },
+  "Three glossy red spherical balloons in front of a matte blue rectangular kiosk on the left of a slatted green rectangular wooden bench": {
+    "object": "balloons, kiosk, bench",
+    "color": "balloons: red; kiosk: blue; bench: green",
+    "shape": "balloons: spherical; kiosk: rectangular; bench: rectangular",
+    "texture": "balloons: glossy; kiosk: matte; bench: wooden slatted",
+    "numeracy": "Three balloons",
+    "spatial-relations": "balloons in front of kiosk; kiosk on the left of bench",
+    "Non-spatial-relations": "outdoor park scene with soft afternoon light, photorealistic style"
+  },
+  "Two matte white round ceramic bowls on top of a rough brown rectangular oak table behind a shiny black boxy toaster near a silver cylindrical kettle": {
+    "object": "bowls, table, toaster, kettle",
+    "color": "bowls: white; table: brown; toaster: black; kettle: silver",
+    "shape": "bowls: round; table: rectangular; toaster: boxy rectangular; kettle: cylindrical",
+    "texture": "bowls: matte ceramic; table: rough oak; toaster: shiny metal; kettle: brushed metal",
+    "numeracy": "Two bowls",
+    "spatial-relations": "bowls on top of table; table behind toaster; toaster near kettle",
+    "Non-spatial-relations": "cozy morning kitchen, natural window light"
+  },
+  "Four glowing purple crystalline conical mushrooms in front of a towering dark teal rough stone obelisk on the right of a rippling emerald oval pond": {
+    "object": "mushrooms, obelisk, pond",
+    "color": "mushrooms: purple; obelisk: dark teal; pond: emerald green",
+    "shape": "mushrooms: conical; obelisk: tall prismatic; pond: oval",
+    "texture": "mushrooms: crystalline; obelisk: rough stone; pond: rippling water",
+    "numeracy": "Four mushrooms",
+    "spatial-relations": "mushrooms in front of obelisk; obelisk on the right of pond",
+    "Non-spatial-relations": "fantasy forest mood with bioluminescent glow"
+  },
+  "One glossy yellow triangular caution sign behind a weathered red rectangular brick mailbox next to a tall blue cylindrical metal lamppost": {
+    "object": "sign, mailbox, lamppost",
+    "color": "sign: yellow; mailbox: red; lamppost: blue",
+    "shape": "sign: triangular; mailbox: rectangular; lamppost: cylindrical",
+    "texture": "sign: glossy; mailbox: weathered brick; lamppost: smooth metal",
+    "numeracy": "One sign",
+    "spatial-relations": "sign behind mailbox; mailbox next to lamppost",
+    "Non-spatial-relations": "rainy city street with wet pavement reflections"
+  },
+  "Six thin green rectangular hardcover books on the top of a polished dark brown mahogany shelf in front of a hidden small bronze key near a gray stone head-shaped bust": {
+    "object": "books, shelf, key, bust",
+    "color": "books: green; shelf: dark brown; key: bronze; bust: gray",
+    "shape": "books: rectangular; shelf: rectangular; key: small key-shaped; bust: head-shaped",
+    "texture": "books: cloth hardcover; shelf: polished wood; key: metallic; bust: rough stone",
+    "numeracy": "Six books",
+    "spatial-relations": "books on the top of shelf; books in front of key; shelf near bust",
+    "Non-spatial-relations": "quiet library atmosphere with drifting dust motes"
+  },
+  "Two sleek silver torpedo-shaped submarines behind a massive white jagged iceberg on the left of a bobbing red spherical buoy": {
+    "object": "submarines, iceberg, buoy",
+    "color": "submarines: silver; iceberg: white; buoy: red",
+    "shape": "submarines: torpedo-shaped; iceberg: irregular jagged; buoy: spherical",
+    "texture": "submarines: sleek metal; iceberg: icy; buoy: painted smooth",
+    "numeracy": "Two submarines",
+    "spatial-relations": "submarines behind iceberg; iceberg on the left of buoy",
+    "Non-spatial-relations": "overcast Arctic seascape with light mist"
+  },
+  "Five small blue cube-shaped gift boxes in front of a tall white cylindrical vase on the right of a black textured rectangular leather notebook": {
+    "object": "gift boxes, vase, notebook",
+    "color": "gift boxes: blue; vase: white; notebook: black",
+    "shape": "gift boxes: cube-shaped; vase: cylindrical; notebook: rectangular",
+    "texture": "gift boxes: matte paper; vase: smooth ceramic; notebook: textured leather",
+    "numeracy": "Five gift boxes",
+    "spatial-relations": "gift boxes in front of vase; vase on the right of notebook",
+    "Non-spatial-relations": "studio product shot with softbox lighting"
+  },
+  "Seven bright orange spherical basketballs on the bottom of a green metal rectangular rack behind a navy digital rectangular scoreboard near a white rectangular goalpost": {
+    "object": "basketballs, rack, scoreboard, goalpost",
+    "color": "basketballs: orange; rack: green; scoreboard: navy; goalpost: white",
+    "shape": "basketballs: spherical; rack: rectangular; scoreboard: rectangular; goalpost: rectangular",
+    "texture": "basketballs: pebbled rubber; rack: painted metal; scoreboard: digital plastic; goalpost: matte paint",
+    "numeracy": "Seven basketballs",
+    "spatial-relations": "basketballs on the bottom of rack; rack behind scoreboard; scoreboard near goalpost",
+    "Non-spatial-relations": "indoor gymnasium with glossy floor reflections"
+  },
+  "Eight shimmering silver star-shaped lanterns in front of a deep indigo rectangular velvet curtain next to a smooth golden crescent moon sculpture": {
+    "object": "lanterns, curtain, sculpture",
+    "color": "lanterns: silver; curtain: indigo; sculpture: golden",
+    "shape": "lanterns: star-shaped; curtain: rectangular; sculpture: crescent-shaped",
+    "texture": "lanterns: shimmering metal; curtain: soft velvet; sculpture: smooth metal",
+    "numeracy": "Eight lanterns",
+    "spatial-relations": "lanterns in front of curtain; curtain next to sculpture",
+    "Non-spatial-relations": "theatrical stage setting with dreamy lighting"
+  },
+  "Three striped pink conical party hats on top of a rough gray rectangular stone picnic table behind a glossy teal rectangular cooler on the right of a yellow oval wicker basket": {
+    "object": "party hats, picnic table, cooler, basket",
+    "color": "party hats: pink; picnic table: gray; cooler: teal; basket: yellow",
+    "shape": "party hats: conical; picnic table: rectangular; cooler: rectangular; basket: oval",
+    "texture": "party hats: striped fabric; picnic table: rough stone; cooler: glossy plastic; basket: woven wicker",
+    "numeracy": "Three party hats",
+    "spatial-relations": "party hats on top of picnic table; picnic table behind cooler; cooler on the right of basket",
+    "Non-spatial-relations": "casual garden party with late afternoon sun flares"
+  },
+  "Four glossy red spherical apples in front of a matte blue rectangular book on the left of a small green glazed cylindrical cup, with a thin silver brushed metallic triangular bookmark hidden behind the book.": {
+    "object": "apples, book, cup, bookmark",
+    "color": "apples: red; book: blue; cup: green; bookmark: silver",
+    "shape": "apples: spherical; book: rectangular; cup: cylindrical; bookmark: triangular",
+    "texture": "apples: glossy; book: matte; cup: glazed; bookmark: brushed metallic",
+    "numeracy": "Four apples",
+    "spatial-relations": "3D: apples in front of the book; bookmark hidden behind the book. 2D: book on the left of the cup.",
+    "Non-spatial-relations": "still-life desk scene with quiet, realistic lighting"
+  },
+  "Seven velvety purple oval balloons on the right of a rough brown wooden rectangular bench, floating in front of a tall matte gray cylindrical lamppost near a small glossy yellow cuboid gift box.": {
+    "object": "balloons, bench, lamppost, gift box",
+    "color": "balloons: purple; bench: brown; lamppost: gray; gift box: yellow",
+    "shape": "balloons: oval; bench: rectangular; lamppost: cylindrical; gift box: cuboid",
+    "texture": "balloons: velvety; bench: rough wooden; lamppost: matte; gift box: glossy",
+    "numeracy": "Seven balloons",
+    "spatial-relations": "3D: balloons in front of the lamppost. 2D: balloons on the right of the bench; lamppost near the gift box.",
+    "Non-spatial-relations": "outdoor park scene with soft morning haze"
+  },
+  "Three polished white ceramic bowl-shaped dishes on top of a speckled dark-gray granite rectangular counter in front of a shiny silver chrome cylindrical faucet next to one matte black hexagonal spice jar.": {
+    "object": "dishes, counter, faucet, spice jar",
+    "color": "dishes: white; counter: dark-gray; faucet: silver; spice jar: black",
+    "shape": "dishes: bowl-shaped; counter: rectangular; faucet: cylindrical; spice jar: hexagonal",
+    "texture": "dishes: polished ceramic; counter: speckled stone; faucet: shiny chrome; spice jar: matte",
+    "numeracy": "Three dishes and one spice jar",
+    "spatial-relations": "3D: dishes in front of the faucet. 2D: dishes on top of the counter; faucet next to the spice jar.",
+    "Non-spatial-relations": "clean kitchen countertop scene with overhead lighting"
+  },
+  "Six glossy teal triangular control panels on the left of a brushed aluminum silver rectangular console, with a translucent orange spherical hologram in front of the console and a small matte white cylindrical drone hidden on the bottom of the viewport frame.": {
+    "object": "control panels, console, hologram, drone",
+    "color": "control panels: teal; console: silver; hologram: orange; drone: white",
+    "shape": "control panels: triangular; console: rectangular; hologram: spherical; drone: cylindrical",
+    "texture": "control panels: glossy; console: brushed aluminum; hologram: translucent; drone: matte",
+    "numeracy": "Six control panels",
+    "spatial-relations": "3D: hologram in front of the console; drone hidden. 2D: control panels on the left of the console; drone on the bottom of the viewport frame.",
+    "Non-spatial-relations": "sci\u2011fi cockpit interior with cool neon glow"
+  },
+  "Two iridescent blue torus-shaped life rings floating in front of a rough coral-pink branched irregular rock next to a smooth green cylindrical seaweed bundle on the top of a sandy beige oval seabed patch.": {
+    "object": "life rings, rock, seaweed bundle, seabed patch",
+    "color": "life rings: blue; rock: coral-pink; seaweed bundle: green; seabed patch: beige",
+    "shape": "life rings: torus-shaped; rock: branched irregular; seaweed bundle: cylindrical; seabed patch: oval",
+    "texture": "life rings: iridescent; rock: rough; seaweed bundle: smooth; seabed patch: sandy",
+    "numeracy": "Two life rings",
+    "spatial-relations": "3D: life rings in front of the rock. 2D: rock next to the seaweed bundle; seaweed bundle on the top of the seabed patch.",
+    "Non-spatial-relations": "underwater reef scene with dappled sunlight"
+  },
+  "Eight cracked stone-gray rectangular tiles in front of a towering crimson velvet triangular banner on the right of a polished gold cylindrical candelabra, with a small glassy midnight-blue spherical crystal hidden behind the candelabra.": {
+    "object": "tiles, banner, candelabra, crystal",
+    "color": "tiles: stone-gray; banner: crimson; candelabra: gold; crystal: midnight-blue",
+    "shape": "tiles: rectangular; banner: triangular; candelabra: cylindrical; crystal: spherical",
+    "texture": "tiles: cracked; banner: velvet; candelabra: polished; crystal: glassy",
+    "numeracy": "Eight tiles",
+    "spatial-relations": "3D: tiles in front of the banner; crystal hidden behind the candelabra. 2D: banner on the right of the candelabra.",
+    "Non-spatial-relations": "fantasy castle hall with torchlit ambiance"
+  },
+  "Five glossy red-and-white striped cylindrical candy canes on the left of a weathered green wooden rectangular crate near a matte black square signboard in front of a beige brick-textured cuboid wall.": {
+    "object": "candy canes, crate, signboard, wall",
+    "color": "candy canes: red-and-white; crate: green; signboard: black; wall: beige",
+    "shape": "candy canes: cylindrical; crate: rectangular; signboard: square; wall: cuboid",
+    "texture": "candy canes: glossy; crate: weathered wooden; signboard: matte; wall: brick-textured",
+    "numeracy": "Five candy canes",
+    "spatial-relations": "3D: items in front of the wall. 2D: candy canes on the left of the crate; crate near the signboard.",
+    "Non-spatial-relations": "urban street market stall with festive vibe"
+  },
+  "One matte lavender triangular canvas on top of a rustic brown wooden A-frame easel in front of a frosted clear glass cylindrical vase next to three glossy scarlet spherical paint jars.": {
+    "object": "canvas, easel, vase, paint jars",
+    "color": "canvas: lavender; easel: brown; vase: clear; paint jars: scarlet",
+    "shape": "canvas: triangular; easel: A-frame; vase: cylindrical; paint jars: spherical",
+    "texture": "canvas: matte; easel: rustic wooden; vase: frosted glass; paint jars: glossy",
+    "numeracy": "One canvas and three paint jars",
+    "spatial-relations": "3D: canvas in front of the vase. 2D: canvas on top of the easel; vase next to the paint jars.",
+    "Non-spatial-relations": "artist studio setup with soft daylight"
+  },
+  "Three coarse dark-green conical pine trees behind a smooth silver metallic triangular A-frame tent on the right of a rough brown oval firepit with a tiny matte amber rectangular lantern hidden in front of the tent.": {
+    "object": "pine trees, tent, firepit, lantern",
+    "color": "pine trees: dark-green; tent: silver; firepit: brown; lantern: amber",
+    "shape": "pine trees: conical; tent: triangular A-frame; firepit: oval; lantern: rectangular",
+    "texture": "pine trees: coarse; tent: smooth metallic; firepit: rough; lantern: matte",
+    "numeracy": "Three pine trees",
+    "spatial-relations": "3D: pine trees behind the tent; lantern hidden in front of the tent. 2D: tent on the right of the firepit.",
+    "Non-spatial-relations": "nighttime campsite with cool moonlight"
+  },
+  "Four transparent aqua cylindrical test tubes on the bottom of a glossy white rectangular tray, standing in front of a matte charcoal hexagonal notebook next to a small lime-green papery cubical sticky-note block.": {
+    "object": "test tubes, tray, notebook, sticky-note block",
+    "color": "test tubes: aqua; tray: white; notebook: charcoal; sticky-note block: lime-green",
+    "shape": "test tubes: cylindrical; tray: rectangular; notebook: hexagonal; sticky-note block: cubical",
+    "texture": "test tubes: transparent; tray: glossy; notebook: matte; sticky-note block: papery",
+    "numeracy": "Four test tubes",
+    "spatial-relations": "3D: test tubes in front of the notebook. 2D: test tubes on the bottom of the tray; notebook next to the sticky-note block.",
+    "Non-spatial-relations": "laboratory tabletop scene with precise arrangement"
+  },
+  "Four glossy red spherical apples in front of a matte blue rectangular book on the left of a pale green cylindrical ceramic cup on top of a dark brown wooden rectangular table under soft morning light": {
+    "object": "apples, book, cup, table",
+    "color": "apples: red; book: blue; cup: pale green; table: dark brown",
+    "shape": "apples: spherical; book: rectangular; cup: cylindrical; table: rectangular",
+    "texture": "apples: glossy; book: matte; cup: smooth ceramic; table: wooden grain",
+    "numeracy": "Four apples",
+    "spatial-relations": "apples in front of the book; book on the left of the cup; all items on top of the table",
+    "Non-spatial-relations": "realistic still life with soft morning light"
+  },
+  "Three rough gray cobblestone spheres hidden among tall emerald grass next to a shiny black wrought-iron bench, with a crisp white triangular kite in front of the bench on the right of a broad brown oak tree": {
+    "object": "spheres, bench, kite, tree",
+    "color": "spheres: gray; bench: black; kite: white; tree: brown",
+    "shape": "spheres: spherical; bench: rectangular seat; kite: triangular; tree: cylindrical trunk",
+    "texture": "spheres: rough; bench: shiny metal; kite: crisp fabric; tree: rough bark",
+    "numeracy": "Three spheres",
+    "spatial-relations": "spheres hidden among grass next to the bench; kite in front of the bench; bench on the right of the tree",
+    "Non-spatial-relations": "breezy park scene, realistic daylight"
+  },
+  "Seven neon-purple cylindrical drones in front of a towering silver rectangular skyscraper, hovering on the top of a glossy obsidian platform near a glowing teal holographic billboard": {
+    "object": "drones, skyscraper, platform, billboard",
+    "color": "drones: neon-purple; skyscraper: silver; platform: black obsidian; billboard: teal",
+    "shape": "drones: cylindrical; skyscraper: rectangular; platform: rectangular slab; billboard: rectangular",
+    "texture": "drones: smooth; skyscraper: metallic; platform: glossy; billboard: glowing hologram",
+    "numeracy": "Seven drones",
+    "spatial-relations": "drones in front of the skyscraper; drones on the top of the platform; platform near the billboard",
+    "Non-spatial-relations": "hovering motion, cyberpunk night city"
+  },
+  "Two matte white conical ceramic cups on top of a striped walnut rectangular counter on the left of a brushed stainless-steel rectangular sink, with a small bright orange spherical tangerine in front of the cups": {
+    "object": "cups, counter, sink, tangerine",
+    "color": "cups: white; counter: walnut brown; sink: steel gray; tangerine: bright orange",
+    "shape": "cups: conical; counter: rectangular; sink: rectangular; tangerine: spherical",
+    "texture": "cups: matte; counter: striped wood; sink: brushed metal; tangerine: dimpled peel",
+    "numeracy": "Two cups",
+    "spatial-relations": "cups on top of the counter; counter on the left of the sink; tangerine in front of the cups",
+    "Non-spatial-relations": "cozy kitchen scene with natural light"
+  },
+  "Five translucent green crystal pyramids hidden behind a mossy brown boulder next to a sapphire-blue circular pond, with one polished silver spiral shell on the right of the boulder in front of the pond": {
+    "object": "pyramids, boulder, pond, shell",
+    "color": "pyramids: green; boulder: brown; pond: sapphire-blue; shell: silver",
+    "shape": "pyramids: pyramidal; boulder: irregular; pond: circular; shell: spiral",
+    "texture": "pyramids: translucent crystal; boulder: mossy; pond: smooth water; shell: polished",
+    "numeracy": "Five pyramids and one shell",
+    "spatial-relations": "pyramids hidden behind the boulder; boulder next to the pond; shell on the right of the boulder; shell in front of the pond",
+    "Non-spatial-relations": "fantasy forest ambiance with ethereal glow"
+  },
+  "Six dusty maroon rectangular books stacked on the bottom of a dark oak shelf on the left of a polished brass spherical globe, with a parchment-yellow triangular bookmark in front of the books": {
+    "object": "books, shelf, globe, bookmark",
+    "color": "books: maroon; shelf: dark oak brown; globe: brass gold; bookmark: parchment-yellow",
+    "shape": "books: rectangular; shelf: rectangular; globe: spherical; bookmark: triangular",
+    "texture": "books: dusty; shelf: varnished wood; globe: polished metal; bookmark: fibrous paper",
+    "numeracy": "Six books",
+    "spatial-relations": "books on the bottom of the shelf; shelf on the left of the globe; bookmark in front of the books",
+    "Non-spatial-relations": "quiet library with warm lamplight"
+  },
+  "One glossy turquoise elongated-oval surfboard on the right of a weathered gray wooden lifeguard tower, standing in front of white hexagonal concrete stepping stones near the shoreline": {
+    "object": "surfboard, tower, stepping stones, shoreline",
+    "color": "surfboard: turquoise; tower: gray; stepping stones: white; shoreline: tan",
+    "shape": "surfboard: elongated-oval; tower: rectangular; stepping stones: hexagonal; shoreline: curving edge",
+    "texture": "surfboard: glossy; tower: weathered wood; stepping stones: rough concrete; shoreline: sandy",
+    "numeracy": "One surfboard",
+    "spatial-relations": "surfboard on the right of the tower; surfboard in front of the stepping stones; stepping stones near the shoreline",
+    "Non-spatial-relations": "sunset beach mood with gentle waves"
+  },
+  "Eight rusty orange cylindrical bolts next to a matte black rectangular toolbox on top of a rough pine workbench, with a cobalt-blue triangular ruler in front of the toolbox": {
+    "object": "bolts, toolbox, workbench, ruler",
+    "color": "bolts: orange; toolbox: black; workbench: pine brown; ruler: cobalt-blue",
+    "shape": "bolts: cylindrical; toolbox: rectangular; workbench: rectangular; ruler: triangular",
+    "texture": "bolts: rusty; toolbox: matte; workbench: rough wood; ruler: smooth plastic",
+    "numeracy": "Eight bolts",
+    "spatial-relations": "bolts next to the toolbox; toolbox on top of the workbench; ruler in front of the toolbox",
+    "Non-spatial-relations": "garage workshop setting with overhead light"
+  },
+  "Two iridescent violet spherical jellyfish in front of a coral-red branching reef near a sandy beige conical seashell on the left of a dark navy matte anchor": {
+    "object": "jellyfish, reef, seashell, anchor",
+    "color": "jellyfish: violet; reef: coral-red; seashell: beige; anchor: dark navy",
+    "shape": "jellyfish: spherical bells; reef: branching; seashell: conical; anchor: curved flukes",
+    "texture": "jellyfish: iridescent; reef: rough; seashell: sandy; anchor: matte metal",
+    "numeracy": "Two jellyfish",
+    "spatial-relations": "jellyfish in front of the reef; seashell near the reef; seashell on the left of the anchor",
+    "Non-spatial-relations": "underwater scene with sunbeams and drifting particles"
+  },
+  "Three frosted white cubic lanterns on top of a snowy gray arched stone bridge on the left of a tall dark-green pine tree, with a matte gold star-shaped ornament hidden behind the tree": {
+    "object": "lanterns, bridge, tree, ornament",
+    "color": "lanterns: white; bridge: gray; tree: dark-green; ornament: gold",
+    "shape": "lanterns: cubic; bridge: arched; tree: conical silhouette; ornament: star-shaped",
+    "texture": "lanterns: frosted glass; bridge: snowy stone; tree: rough bark; ornament: matte metal",
+    "numeracy": "Three lanterns",
+    "spatial-relations": "lanterns on top of the bridge; bridge on the left of the tree; ornament hidden behind the tree",
+    "Non-spatial-relations": "winter village night with warm glowing lights"
+  },
+  "Three glossy red apples in front of a matte blue book on the left of a tall green ceramic cup on top of a light brown wooden table, with one small square yellow sticky note near the cup.": {
+    "object": "apples, book, cup, table, sticky note",
+    "color": "apples: red; book: blue; cup: green; table: light brown; sticky note: yellow",
+    "shape": "apples: round; book: rectangular; cup: cylindrical; table: rectangular; sticky note: square",
+    "texture": "apples: glossy; book: matte; cup: smooth ceramic; table: wooden grain; sticky note: paper",
+    "numeracy": "Three apples; one sticky note",
+    "spatial-relations": "apples in front of book; book on the left of cup; cup on top of table; sticky note near cup",
+    "Non-spatial-relations": "still life, indoor kitchen scene"
+  },
+  "Two rusted orange bicycles behind a white rectangular bench next to a dark green conical pine tree on the right of a gray stone fountain at dusk.": {
+    "object": "bicycles, bench, pine tree, fountain",
+    "color": "bicycles: orange; bench: white; pine tree: dark green; fountain: gray",
+    "shape": "bicycles: triangular frame; bench: rectangular; pine tree: conical; fountain: circular basin",
+    "texture": "bicycles: rusted metal; bench: painted wood; pine tree: needle-like; fountain: rough stone",
+    "numeracy": "Two bicycles",
+    "spatial-relations": "bicycles behind bench; bench next to pine tree; pine tree on the right of fountain",
+    "Non-spatial-relations": "outdoor park scene at dusk"
+  },
+  "Seven glowing cyan crystals in front of a towering black obsidian arch on top of a cracked purple hexagonal platform, with a small silver spherical drone near the arch.": {
+    "object": "crystals, arch, platform, drone",
+    "color": "crystals: cyan; arch: black; platform: purple; drone: silver",
+    "shape": "crystals: faceted; arch: arched; platform: hexagonal; drone: spherical",
+    "texture": "crystals: glowing; arch: glossy obsidian; platform: cracked stone; drone: smooth metallic",
+    "numeracy": "Seven crystals; one drone",
+    "spatial-relations": "crystals in front of arch; arch on top of platform; drone near arch",
+    "Non-spatial-relations": "fantasy scene with ethereal lighting"
+  },
+  "Four ripe yellow bananas on the left of a shiny red teapot behind a white rectangular cutting board on the top of a dark brown wooden counter.": {
+    "object": "bananas, teapot, cutting board, counter",
+    "color": "bananas: yellow; teapot: red; cutting board: white; counter: dark brown",
+    "shape": "bananas: crescent; teapot: round; cutting board: rectangular; counter: rectangular",
+    "texture": "bananas: smooth; teapot: glossy enamel; cutting board: matte plastic; counter: wood grain",
+    "numeracy": "Four bananas",
+    "spatial-relations": "bananas on the left of teapot; teapot behind cutting board; cutting board on the top of counter",
+    "Non-spatial-relations": "kitchen still life, soft morning light"
+  },
+  "One sleek black car in front of a reflective blue glass skyscraper near a bright red cylindrical mailbox on the right of a gray concrete lamppost on a rainy street.": {
+    "object": "car, skyscraper, mailbox, lamppost",
+    "color": "car: black; skyscraper: blue; mailbox: red; lamppost: gray",
+    "shape": "car: streamlined; skyscraper: rectangular prism; mailbox: cylindrical; lamppost: cylindrical",
+    "texture": "car: glossy wet paint; skyscraper: reflective glass; mailbox: painted metal; lamppost: rough concrete",
+    "numeracy": "One car",
+    "spatial-relations": "car in front of skyscraper; skyscraper near mailbox; mailbox on the right of lamppost",
+    "Non-spatial-relations": "urban street scene, rainy reflections at night"
+  },
+  "Eight tiny blue butterflies on top of a broad green leaf in front of a rough brown tree trunk next to a small orange triangular trail sign.": {
+    "object": "butterflies, leaf, tree trunk, trail sign",
+    "color": "butterflies: blue; leaf: green; tree trunk: brown; trail sign: orange",
+    "shape": "butterflies: winged; leaf: oval; tree trunk: cylindrical; trail sign: triangular",
+    "texture": "butterflies: delicate; leaf: veined; tree trunk: rough bark; trail sign: reflective plastic",
+    "numeracy": "Eight butterflies",
+    "spatial-relations": "butterflies on top of leaf; leaf in front of tree trunk; tree trunk next to trail sign",
+    "Non-spatial-relations": "macro nature photograph style"
+  },
+  "Two silver rectangular laptops behind a tall black curved monitor on the left of a beige corkboard with one red square sticky note near the top edge.": {
+    "object": "laptops, monitor, corkboard, sticky note",
+    "color": "laptops: silver; monitor: black; corkboard: beige; sticky note: red",
+    "shape": "laptops: rectangular; monitor: curved; corkboard: rectangular; sticky note: square",
+    "texture": "laptops: brushed metal; monitor: glossy plastic; corkboard: rough cork; sticky note: paper",
+    "numeracy": "Two laptops; one sticky note",
+    "spatial-relations": "laptops behind monitor; monitor on the left of corkboard; sticky note near the top edge of corkboard",
+    "Non-spatial-relations": "office desk scene, clean minimalist setup"
+  },
+  "Three ancient bronze helmets in front of a dark wooden display case on the bottom of a cream marble pedestal next to a small blue informational card.": {
+    "object": "helmets, display case, pedestal, informational card",
+    "color": "helmets: bronze; display case: dark brown; pedestal: cream; informational card: blue",
+    "shape": "helmets: domed; display case: rectangular; pedestal: square column; informational card: rectangular",
+    "texture": "helmets: patinated metal; display case: polished wood; pedestal: smooth marble; informational card: glossy paper",
+    "numeracy": "Three helmets",
+    "spatial-relations": "helmets in front of display case; helmets on the bottom of pedestal; pedestal next to informational card",
+    "Non-spatial-relations": "museum exhibit, controlled gallery lighting"
+  },
+  "Six matte white test tubes on the right of a glossy black microscope in front of a transparent blue rectangular containment chamber, with a small green cubic sample box hidden behind the tubes.": {
+    "object": "test tubes, microscope, containment chamber, sample box",
+    "color": "test tubes: white; microscope: black; containment chamber: blue; sample box: green",
+    "shape": "test tubes: cylindrical; microscope: angular; containment chamber: rectangular; sample box: cubic",
+    "texture": "test tubes: matte glass; microscope: glossy plastic; containment chamber: transparent; sample box: textured plastic",
+    "numeracy": "Six test tubes; one sample box",
+    "spatial-relations": "test tubes on the right of microscope; test tubes in front of containment chamber; sample box hidden behind the tubes",
+    "Non-spatial-relations": "sci-fi laboratory setup with cool lighting"
+  },
+  "Five bright red round balls on top of a faded blue slide in front of a yellow hexagonal climbing frame near two green wooden benches in a sunny playground.": {
+    "object": "balls, slide, climbing frame, benches",
+    "color": "balls: red; slide: blue; climbing frame: yellow; benches: green",
+    "shape": "balls: round; slide: curved; climbing frame: hexagonal; benches: rectangular",
+    "texture": "balls: rubber; slide: scratched plastic; climbing frame: painted metal; benches: wooden slats",
+    "numeracy": "Five balls; two benches",
+    "spatial-relations": "balls on top of slide; slide in front of climbing frame; climbing frame near benches",
+    "Non-spatial-relations": "daytime outdoor photo, cheerful atmosphere"
+  }
+}

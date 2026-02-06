@@ -1,0 +1,902 @@
+{
+    "A logo for the company EcoGrow, where the letters look like plants.": {
+        "object": "logo; letters",
+        "color": "",
+        "shape": "",
+        "texture": "letters: plant-like",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "letters: look like plants"
+    },
+    "3-d letters 'dessert' made from desserts, arranged on a plate, studio shot": {
+        "object": "3-d letters 'dessert'; desserts; plate",
+        "color": "",
+        "shape": "3-d letters",
+        "texture": "",
+        "numeracy": "3-d letters",
+        "spatial-relations": "arranged on a plate",
+        "Non-spatial-relations": "made from desserts"
+    },
+    "a scene with a city in the background, and a single cloud in the foreground, with the text 'contemplate the clouds' in rounded cursive": {
+        "object": "city; cloud; text",
+        "color": "",
+        "shape": "text: rounded",
+        "texture": "",
+        "numeracy": "cloud: single",
+        "spatial-relations": "city: background; cloud: foreground",
+        "Non-spatial-relations": "text: 'contemplate the clouds'"
+    },
+    "a painting of a landscape, with a handwritten note that says 'this painting was not painted by me'": {
+        "object": "landscape; note",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "note: handwritten"
+    },
+    "a bowl of alphabet cereal, with the message 'smackeroo' written in the bowl with the cereal letters": {
+        "object": "bowl; alphabet cereal; message",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "message: 'smackeroo' written with cereal letters"
+    },
+    "a lizard sitting on a baseball field home plate, with the words 'made it safe' in a speech bubble": {
+        "object": "lizard; baseball field home plate; speech bubble",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "lizard: on baseball field home plate",
+        "Non-spatial-relations": "speech bubble: contains words 'made it safe'"
+    },
+    "A photo of a panda giving a presentation in a large conference room, with text \u2018Diffusion Models , in the style of van Gogh": {
+        "object": "panda; conference room",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "panda: giving a presentation"
+    },
+    "A robot writing 'Ethics 101' in chalk on a blackboard.": {
+        "object": "robot, blackboard",
+        "color": "chalk: white; blackboard: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chalk: on blackboard",
+        "Non-spatial-relations": "robot: writing"
+    },
+    "a logo for the company 'quantum', where the 'q' looks like a lightning bolt": {
+        "object": "logo; company: quantum; letter: q",
+        "color": "",
+        "shape": "letter: lightning bolt",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a picture of the earth with the words 'save the earth' in a circle": {
+        "object": "earth; words",
+        "color": "",
+        "shape": "circle",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: 'save the earth'"
+    },
+    "A retro coffee ad with the text  Coffee is what i like .": {
+        "object": "retro coffee ad; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "text: Coffee is what i like"
+    },
+    "A meme showing a cat attacking a shoe, with the message 'I own your sole'.": {
+        "object": "cat; shoe",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cat: attacking shoe"
+    },
+    "a picture of a powerful-looking vehicle that looks like it was designed to go off-road, with a text saying 'i m a truck, not a car'": {
+        "object": "vehicle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "vehicle: powerful-looking; vehicle: designed to go off-road; text: 'i m a truck, not a car'"
+    },
+    "Spirograph shape letter M, rainbow lines, white background.": {
+        "object": "letter M",
+        "color": "lines: rainbow; background: white",
+        "shape": "letter M: spirograph",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "robot on a butter food processing line, with robot looking dejected, with an overhead red light indicating error, with robot saying 'i can t believe it s not butter'": {
+        "object": "robot; butter food processing line; overhead red light",
+        "color": "overhead red light: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "robot: on butter food processing line; overhead red light: indicating error",
+        "Non-spatial-relations": "robot: looking dejected; robot: saying 'i can t believe it s not butter'"
+    },
+    "transparent water drops exploding under water in the shape of word 'water', under water": {
+        "object": "water drops",
+        "color": "water drops: transparent",
+        "shape": "water drops: shape of word 'water'",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "water drops: under water",
+        "Non-spatial-relations": "water drops: exploding"
+    },
+    "a circle with the text 'infinity makes me happy', in a font that looks like it was written by hand": {
+        "object": "circle; text",
+        "color": "",
+        "shape": "circle",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "text: 'infinity makes me happy'; font: handwritten"
+    },
+    "A vintage postage stamp showing a painting of the Golden Gate Bridge and the text 'California'.": {
+        "object": "vintage postage stamp; painting; Golden Gate Bridge; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "stamp: showing painting; painting: of Golden Gate Bridge; text: 'California'"
+    },
+    "a pair of scissors pointing down, and a computer with the word 'delete' on the screen": {
+        "object": "scissors; computer",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "pair",
+        "spatial-relations": "scissors: pointing down",
+        "Non-spatial-relations": "computer: word 'delete' on the screen"
+    },
+    "A bowl of tomato soup with pasta letters that read 'Delicious'.": {
+        "object": "bowl of tomato soup; pasta letters",
+        "color": "None",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "pasta letters: read 'Delicious'"
+    },
+    "a sign that reads 'no dogs' but with a dog smiling and wagging its tail": {
+        "object": "sign; dog",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sign: reads 'no dogs'; dog: smiling; dog: wagging its tail"
+    },
+    "the city of toronto as seen from an airplane, with a giant cn tower in the middle of the frame, with the text 'the cn tower' in comic sans": {
+        "object": "city of Toronto; CN Tower; airplane; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "CN Tower: in the middle of the frame",
+        "Non-spatial-relations": "text: 'the CN Tower' in comic sans"
+    },
+    "'Fall is here' written in autumn leaves floating on a lake.": {
+        "object": "autumn leaves; lake",
+        "color": "None",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "floating on",
+        "Non-spatial-relations": "'Fall is here' written in"
+    },
+    "Muted pastel multi colored paint swirled in white paint in the shape of letters 'swirl', globular paint in liquid": {
+        "object": "paint",
+        "color": "paint: muted pastel multi colored; paint: white",
+        "shape": "paint: letters 'swirl'; paint: globular",
+        "texture": "paint: liquid",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "paint: swirled"
+    },
+    "Photo of a robot lecturer writing the words 'Representation Learning' in cursive on a blackboard, with math formulas and diagrams.": {
+        "object": "robot lecturer; blackboard; words 'Representation Learning'; math formulas; diagrams",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "robot lecturer writing; words 'Representation Learning' in cursive"
+    },
+    "a black and white photo of a saxophone with the word 'jazz' written in flowing cursive": {
+        "object": "saxophone; word",
+        "color": "photo: black and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "word: written in flowing cursive"
+    },
+    "A sign that says 'Please refrain from arguing with the chimpanzees'.": {
+        "object": "sign; chimpanzees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sign: says 'Please refrain from arguing with the chimpanzees'"
+    },
+    "studio shot multicolored fur in the shape of word 'hello', in a furry frame, white background, centered": {
+        "object": "word 'hello'; frame",
+        "color": "fur: multicolored; background: white",
+        "shape": "fur: word 'hello'",
+        "texture": "fur: furry",
+        "numeracy": "",
+        "spatial-relations": "word 'hello': centered",
+        "Non-spatial-relations": ""
+    },
+    "a picture of a bruised apple with the text 'apples are good for you' in a fancy font": {
+        "object": "apple; text",
+        "color": "",
+        "shape": "",
+        "texture": "apple: bruised",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "text: 'apples are good for you'; text: fancy font"
+    },
+    "the hubble telescope and the milky way, with the text 'the universe is a mystery, but we are here to solve it'": {
+        "object": "hubble telescope; milky way; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "text: 'the universe is a mystery, but we are here to solve it'"
+    },
+    "giraffe toothbrush made from wood, with the words 'giraffe' and 'toothbrush' in rainbow color": {
+        "object": "giraffe toothbrush",
+        "color": "words: rainbow",
+        "shape": "",
+        "texture": "toothbrush: wood",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: 'giraffe' and 'toothbrush'"
+    },
+    "A newspaper with the headline 'Local pig eats prize pumpkin', and a photo showing the half-eaten pumpkin.": {
+        "object": "newspaper; headline; photo; pumpkin",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "pig eats pumpkin; pumpkin is half-eaten"
+    },
+    "Studio shot of book shelf in the shape of letter G, museum quality, white background.": {
+        "object": "book shelf",
+        "color": "background: white",
+        "shape": "book shelf: letter G",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "None"
+    },
+    "a dark forest with a single light in the distance, and the text 'i ve come to talk with you again'": {
+        "object": "forest; light; text",
+        "color": "forest: dark",
+        "shape": "",
+        "texture": "",
+        "numeracy": "light: single",
+        "spatial-relations": "light: in the distance",
+        "Non-spatial-relations": "text: 'i ve come to talk with you again'"
+    },
+    "An airplane flying over a city, with the message 'Support Skywriters' written in smoke trails.": {
+        "object": "airplane; city; smoke trails",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airplane: flying over city",
+        "Non-spatial-relations": "smoke trails: message 'Support Skywriters' written"
+    },
+    "a sculpture of a brain made from wire and paper, with the words 'deep thoughts' written into the material of the brain": {
+        "object": "sculpture; brain; wire; paper",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words 'deep thoughts' written into the material of the brain"
+    },
+    "studio shot of vines in the shape of text  knowledge is power  sprouting, centered": {
+        "object": "vines",
+        "color": "",
+        "shape": "vines: text",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "vines: centered",
+        "Non-spatial-relations": "vines: sprouting"
+    },
+    "a heart with the text 'i love you', with the letters 'love' made of rainbow colors": {
+        "object": "heart; text: 'i love you'; letters: 'love'",
+        "color": "letters: rainbow",
+        "shape": "heart: heart-shaped",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "letters: made of rainbow colors"
+    },
+    "a parrot on a pirate ship, with a parrot wearing a pirate hat, and the caption 'i m the captain now'": {
+        "object": "parrot; pirate ship; pirate hat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "parrot: on pirate ship",
+        "Non-spatial-relations": "parrot: wearing pirate hat"
+    },
+    "Studio shot of sculpture of text 'cheese' made from cheese, with cheese frame.": {
+        "object": "sculpture; text 'cheese'; cheese frame",
+        "color": "None",
+        "shape": "None",
+        "texture": "cheese: cheese",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "text 'cheese' made from cheese"
+    },
+    "a mouse with a flashlight saying 'i m afraid of the dark'": {
+        "object": "mouse; flashlight",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "mouse: saying 'i m afraid of the dark'"
+    },
+    "marquee billboard with 'my fear of moving stairs is escalating'": {
+        "object": "marquee billboard",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "text: 'my fear of moving stairs is escalating'"
+    },
+    "Studio shot of words 'the food is terrible and the portions are too small' made from hotdogs, museum quality, framed photo, white background.": {
+        "object": "words; hotdogs; photo",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: made from hotdogs"
+    },
+    "Generative art of words 'Time is temporary, everything is temporary', viscous smoke made from dots, rivers, graph design, white background.": {
+        "object": "words; smoke; dots; rivers; graph design",
+        "color": "background: white",
+        "shape": "",
+        "texture": "smoke: viscous",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: 'Time is temporary, everything is temporary'"
+    },
+    "a cartoon of a turtle with a thought bubble over its head with the words 'what if there was no such thing as a thought bubble?'": {
+        "object": "turtle; thought bubble",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "thought bubble: over turtle's head",
+        "Non-spatial-relations": "thought bubble: contains words"
+    },
+    "Closeup shot of light magenta, blue and paint brushstrokes of very wide translucent overlapping plastic in the shape of letter F, over white background.": {
+        "object": "plastic",
+        "color": "plastic: light magenta, blue",
+        "shape": "plastic: letter F",
+        "texture": "plastic: translucent",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "plastic: overlapping"
+    },
+    "a sunflower field with a tractor about to run over a sunflower, with the caption 'after the sunflowers they will come for you'": {
+        "object": "sunflower field; tractor; sunflower",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tractor: about to run over sunflower",
+        "Non-spatial-relations": "caption: 'after the sunflowers they will come for you'"
+    },
+    "a logo for the company 'ethereal media', where the letters look like a painting being created": {
+        "object": "logo; letters",
+        "color": "",
+        "shape": "",
+        "texture": "letters: like a painting",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "letters: being created"
+    },
+    "a gold and black logo for the company 'moneymoneymoney', which looks like dollar signs": {
+        "object": "logo; company: moneymoneymoney",
+        "color": "logo: gold and black",
+        "shape": "logo: dollar signs",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "studio shot of beautiful textbook with title 'how to be a manager of managers', white background": {
+        "object": "textbook",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "textbook: has title 'how to be a manager of managers'"
+    },
+    "Wide lens shot, chunky, organic, colorful, letters 'colorful' made from many furry spheres of different sizes, 3-d rendering, centered, studio shot, middle of square canvas": {
+        "object": "letters 'colorful'",
+        "color": "letters 'colorful': colorful",
+        "shape": "spheres: different sizes",
+        "texture": "spheres: furry",
+        "numeracy": "spheres: many",
+        "spatial-relations": "letters 'colorful': centered; letters 'colorful': middle of square canvas",
+        "Non-spatial-relations": "letters 'colorful': made from spheres"
+    },
+    "beautiful photo of the alps, with the caption 'the best mountains could do'": {
+        "object": "alps; caption",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "caption: 'the best mountains could do'"
+    },
+    "a painting of a field of daisies, with the word 'danger' written on them in red spray paint": {
+        "object": "field of daisies; word 'danger'",
+        "color": "word 'danger': red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "word 'danger' written on daisies"
+    },
+    "a photo of a fish tank with a fish inside, with the text 'tank you for visiting!'": {
+        "object": "fish tank; fish; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "fish: inside fish tank",
+        "Non-spatial-relations": "text: 'tank you for visiting!'"
+    },
+    "photo of a restaurant 'the gas station'": {
+        "object": "restaurant",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "name: 'the gas station'"
+    },
+    "shadow of a stone, taken from the point of view of an ant, with the caption 'look at that shadow!'": {
+        "object": "shadow; stone; ant",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "shadow: from the point of view of an ant",
+        "Non-spatial-relations": "caption: 'look at that shadow!'"
+    },
+    "the words 'Art is never finished, only continued' in paint splatters on a white background, graffiti art, edge of nothingness love, muddy colors, colored woodcut, beautiful, spectral color": {
+        "object": "words, paint splatters, background, graffiti art, edge, colors, woodcut",
+        "color": "background: white; colors: muddy; colors: spectral",
+        "shape": "",
+        "texture": "paint splatters: muddy",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: 'Art is never finished, only continued'; art: graffiti; edge: of nothingness; woodcut: colored"
+    },
+    "a green-colored luxury car with a 'green' sticker in the back window": {
+        "object": "luxury car; sticker",
+        "color": "luxury car: green; sticker: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sticker: in the back window",
+        "Non-spatial-relations": ""
+    },
+    "Bananas arranged on a picnic table to form the message 'That s bananas!'": {
+        "object": "bananas; picnic table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bananas: on a picnic table",
+        "Non-spatial-relations": "bananas: arranged to form the message 'That s bananas!'"
+    },
+    "a crab sitting on a beach with a surfboard, the sun is a giant orange, and the sky is a rainbow, and the crab is thinking 'you are all that matters'": {
+        "object": "crab; beach; surfboard; sun; sky",
+        "color": "sun: orange; sky: rainbow",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "crab: on beach; sun: in sky",
+        "Non-spatial-relations": "crab: thinking 'you are all that matters'"
+    },
+    "the view from one end of a bench in a park, looking at the sky, with the text 'imagine the outcome' in the sky": {
+        "object": "bench; park; sky; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "one",
+        "spatial-relations": "from one end of a bench; in the sky",
+        "Non-spatial-relations": "looking at the sky"
+    },
+    "A photo of a corgi with a sign that says 'I am not a real corgi'.": {
+        "object": "corgi; sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sign: says 'I am not a real corgi'"
+    },
+    "A blackboard with the word 'multiplication' written in flowing cursive.": {
+        "object": "blackboard",
+        "color": "blackboard: None",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "word: written in flowing cursive"
+    },
+    "A rendered 3D model of the word 'Dependable' made out of granite.": {
+        "object": "3D model; word 'Dependable'",
+        "color": "",
+        "shape": "",
+        "texture": "granite",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "beautiful isometric word 'DRAW' entirely made of pencils, soft smooth lighting, pastel colors,  trending on polycount, modular constructivism, blue background, physically based rendering, centered.": {
+        "object": "word 'DRAW'; pencils",
+        "color": "background: blue; lighting: pastel",
+        "shape": "",
+        "texture": "lighting: soft smooth",
+        "numeracy": "",
+        "spatial-relations": "word 'DRAW': centered",
+        "Non-spatial-relations": "word 'DRAW': made of pencils"
+    },
+    "Grape vines in the shape of text  open your mind  sprouting out of a head with flowers and butterflies. DSLR photo.": {
+        "object": "grape vines; text; head; flowers; butterflies",
+        "color": "",
+        "shape": "grape vines: text",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "grape vines: sprouting out of head",
+        "Non-spatial-relations": ""
+    },
+    "newspaper with the headline 'aliens found in space' and the text 'the truth about everything now challenged'": {
+        "object": "newspaper",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "headline: 'aliens found in space'; text: 'the truth about everything now challenged'"
+    },
+    "a photo of a sea of roses all around, and a sign in the distance that says 'danger: minefield'": {
+        "object": "roses; sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "roses: all around; sign: in the distance",
+        "Non-spatial-relations": "sign: says 'danger: minefield'"
+    },
+    "flowers in a beautiful garden with a text 'peace' made by the flowers, with a text 'tensions' on the clouds in the sky": {
+        "object": "flowers; garden; text 'peace'; clouds; sky; text 'tensions'",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "text 'peace': made by the flowers; text 'tensions': on the clouds; clouds: in the sky",
+        "Non-spatial-relations": ""
+    },
+    "photo of a helicopter with the text 'helicopter tours' on the side landing on a helipad in a valley with a river, trees, and mountains in the background": {
+        "object": "helicopter; helipad; valley; river; trees; mountains",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "helicopter: on helipad; valley: with river, trees, and mountains in the background",
+        "Non-spatial-relations": "helicopter: landing; text: 'helicopter tours' on the side"
+    },
+    "Topographical letters Contour made of a layered paper, muted pastel colors": {
+        "object": "letters",
+        "color": "letters: muted pastel",
+        "shape": "",
+        "texture": "letters: layered paper",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "letters: topographical"
+    },
+    "art installation of a chair with the text 'i got nothin' carved into the backrest": {
+        "object": "art installation; chair; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "text: carved into the backrest of the chair",
+        "Non-spatial-relations": ""
+    },
+    "a blueprint of a house, with a triangle for the roof, a square for the walls, and a rectangle for the floor, and with the message 'this house is built on the principles of abstraction'": {
+        "object": "blueprint; house; roof; walls; floor",
+        "color": "",
+        "shape": "roof: triangle; walls: square; floor: rectangle",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "house: built on the principles of abstraction"
+    },
+    "Word 'broken' made from broken shattered black glass, centered.": {
+        "object": "word 'broken'; glass",
+        "color": "glass: black",
+        "shape": "",
+        "texture": "glass: shattered",
+        "numeracy": "",
+        "spatial-relations": "word 'broken': centered",
+        "Non-spatial-relations": "word 'broken': made from glass"
+    },
+    "a test tube with a drop of liquid in it, with the text 'we ve found water on mars!'": {
+        "object": "test tube; drop of liquid; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "drop of liquid: in test tube",
+        "Non-spatial-relations": "text: 'we ve found water on mars!'"
+    },
+    "The lowercase letter 'b' made out of fire.": {
+        "object": "lowercase letter 'b'",
+        "color": "fire: None",
+        "shape": "None",
+        "texture": "fire: None",
+        "numeracy": "None",
+        "spatial-relations": "",
+        "Non-spatial-relations": "None"
+    },
+    "a painting of a cornfield with the words 'feed the nation' in simple letters and colors": {
+        "object": "cornfield; words",
+        "color": "letters: simple colors",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: 'feed the nation'"
+    },
+    "A professionally designed logo for a bakery called Just What I Kneaded.": {
+        "object": "logo; bakery",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "professionally designed"
+    },
+    "The word 'exquisite' written in modern calligraphy.": {
+        "object": "word 'exquisite'",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "written in modern calligraphy"
+    },
+    "a close up of a figurine of toothpaste tube, a 3D render, candy pastel, with text 'brush your teeth' on the tube": {
+        "object": "figurine of toothpaste tube",
+        "color": "candy pastel",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "text 'brush your teeth' on the tube"
+    },
+    "a graffiti art of the text 'free the pink' on a wall": {
+        "object": "graffiti art; text; wall",
+        "color": "None",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "text: 'free the pink'"
+    },
+    "Words 'It takes AI and rain to make a rainbow' black background, holography, ((neon colors)), colorful swirly magical ripples, bruh moment, intricate white and gold neon, 3d cg, photorelistic.": {
+        "object": "words",
+        "color": "background: black; words: neon colors; ripples: colorful; intricate: white and gold neon",
+        "shape": "ripples: swirly",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "words: 'It takes AI and rain to make a rainbow'; style: holography; style: 3d cg; style: photorealistic; moment: bruh"
+    },
+    "picture of two hands, one holding a heart, the other holding a lightning bolt, with the text 'love is power'": {
+        "object": "hands; heart; lightning bolt; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "two",
+        "spatial-relations": "one holding a heart; the other holding a lightning bolt",
+        "Non-spatial-relations": "text: 'love is power'"
+    },
+    "plant in a fancy pot with a 'do not touch' sign on it": {
+        "object": "plant; pot; sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sign: on pot",
+        "Non-spatial-relations": "sign: 'do not touch'"
+    },
+    "a picture of multiple trees at various stages of development, with the caption 'growth is a continuous process'": {
+        "object": "trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "multiple",
+        "spatial-relations": "",
+        "Non-spatial-relations": "development"
+    },
+    "a giant shoe, with the caption 'shoe for hokey pokey'": {
+        "object": "giant shoe",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "caption: 'shoe for hokey pokey'"
+    },
+    "book with 'surgery made easy'": {
+        "object": "book",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "title: 'surgery made easy'"
+    },
+    "A hand painted wooden 'Pineapple Club' sign in the shape of a pineapple, hanging outside a bar.": {
+        "object": "hand painted wooden 'Pineapple Club' sign",
+        "color": "",
+        "shape": "sign: pineapple",
+        "texture": "sign: wooden",
+        "numeracy": "",
+        "spatial-relations": "sign: hanging outside a bar",
+        "Non-spatial-relations": ""
+    },
+    "a 17th century french baroque painting of a huge female lion, with the word 'meow' written in a speech bubble coming from her mouth": {
+        "object": "female lion; speech bubble",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "speech bubble: coming from her mouth",
+        "Non-spatial-relations": "word 'meow' written"
+    },
+    "A storefront with 'The world s best deli' written on it, centered": {
+        "object": "storefront",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "centered",
+        "Non-spatial-relations": "'The world s best deli' written on it"
+    },
+    "photo of a sign with 'one way'": {
+        "object": "sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sign: 'one way'"
+    },
+    "Minimal sculpture of letter W made from light metallic iridescent chrome thin wire, 3-D render, isometric perspective, ultra-detailed, dark background.": {
+        "object": "sculpture of letter W",
+        "color": "wire: iridescent chrome",
+        "shape": "wire: thin",
+        "texture": "wire: metallic",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "render: 3-D; perspective: isometric; background: dark"
+    },
+    "a vintage image of the las vegas strip with the text 'las vegas' in bold block letters": {
+        "object": "las vegas strip; text",
+        "color": "",
+        "shape": "text: bold block",
+        "texture": "image: vintage",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "text: 'las vegas'"
+    },
+    "a grumpy sunflower with a 'no solar panels' sign": {
+        "object": "sunflower; sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sunflower: grumpy; sign: 'no solar panels'"
+    },
+    "a composition of the taj mahal in the center of a gold leaf mandala, with the words 'place of honor' centered at the bottom": {
+        "object": "taj mahal; mandala; words",
+        "color": "mandala: gold",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "taj mahal: center of mandala; words: centered at the bottom",
+        "Non-spatial-relations": "mandala: composition of taj mahal"
+    },
+    "a volcano erupting, with the text 'magma' in red": {
+        "object": "volcano; text",
+        "color": "text: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "volcano: erupting"
+    },
+    "studio close-up shot of an antique book with  knowledge is power  painted in gold on the cover in thick flowing brushed calligraphy": {
+        "object": "antique book",
+        "color": "cover: gold",
+        "shape": "",
+        "texture": "cover: thick flowing brushed",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cover: painted"
+    },
+    "clown is holding a paper sign with 'Even in hard times there s a possibility to have fun.'": {
+        "object": "clown; paper sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "clown: holding paper sign",
+        "Non-spatial-relations": ""
+    },
+    "studio shot of word 'BEE' made from bees, white background, in a frame made from bees": {
+        "object": "word 'BEE'; bees; frame",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "word 'BEE': in a frame",
+        "Non-spatial-relations": "word 'BEE': made from bees; frame: made from bees"
+    },
+    "chunky, organic, colorful, letters 'fuzzy' made from many furry spheres of different sizes, 3-d rendering, centered in the frame": {
+        "object": "letters 'fuzzy'",
+        "color": "letters 'fuzzy': colorful",
+        "shape": "spheres: different sizes",
+        "texture": "spheres: furry",
+        "numeracy": "spheres: many",
+        "spatial-relations": "letters 'fuzzy': centered in the frame",
+        "Non-spatial-relations": "letters 'fuzzy': made from spheres"
+    }
+}

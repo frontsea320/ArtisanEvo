@@ -1,0 +1,902 @@
+{
+    "In the center of the image, we can see cake on the plate and the background is not clear.": {
+        "object": "cake; plate",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cake: on the plate; in the center of the image",
+        "Non-spatial-relations": "background: not clear"
+    },
+    "In this image I can see the furniture made up of skateboards. Background is in white color.": {
+        "object": "furniture; skateboards",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "furniture: made up of skateboards"
+    },
+    "In this picture it is looking like a cat on the bed.": {
+        "object": "cat; bed",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cat: on the bed",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see there is a food item, fork, in a plate.": {
+        "object": "food item, fork, plate",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "fork: in plate",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see food items on the plate, which is on the surface. At the top right corner of the image those are looking like fingers of a person.": {
+        "object": "food items; plate; surface; fingers; person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "food items: on the plate; plate: on the surface; fingers: at the top right corner",
+        "Non-spatial-relations": "fingers: of a person"
+    },
+    "In this image we can see the wooden wall with some lines.": {
+        "object": "wooden wall",
+        "color": "",
+        "shape": "",
+        "texture": "wooden",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "wall: has lines"
+    },
+    "In this picture I can observe a bird in the middle of the picture. It is in black and white colors. The background is completely blurred.": {
+        "object": "bird",
+        "color": "bird: black and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bird: in the middle of the picture",
+        "Non-spatial-relations": "background: blurred"
+    },
+    "In this image there are people playing. We can see shadows. There is grass. We can see water. There are trees and buildings in the background. There is sky. There is a statue.": {
+        "object": "people, shadows, grass, water, trees, buildings, sky, statue",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "trees and buildings in the background",
+        "Non-spatial-relations": "people playing"
+    },
+    "In this image we can see gums with teeth.": {
+        "object": "gums, teeth",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see a woman holding the objects, we can see the poster in the background.": {
+        "object": "woman; objects; poster",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "poster: background",
+        "Non-spatial-relations": "woman: holding"
+    },
+    "As we can see in the image there is water, an animal, grass and there are few rocks.": {
+        "object": "water, animal, grass, rocks",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "few rocks",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this image there is a bird standing, around the bird there are rocks.": {
+        "object": "bird; rocks",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "rocks: around bird",
+        "Non-spatial-relations": "bird: standing"
+    },
+    "In the image I can see an orange color object with some design. On the left side bottom there is something written. Background of the image is white.": {
+        "object": "orange color object; something written",
+        "color": "object: orange; background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "something written: left side bottom",
+        "Non-spatial-relations": "object: with some design"
+    },
+    "In this image we can see keyboards, mouse and electronic devices are on a CPU are on the floor. In the background we can see cables and walls.": {
+        "object": "keyboards, mouse, electronic devices, CPU, cables, walls",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "keyboards, mouse and electronic devices are on a CPU; CPU is on the floor; cables and walls are in the background",
+        "Non-spatial-relations": ""
+    },
+    "In the center of the image, we can see a flower and in the background, there are plants.": {
+        "object": "flower; plants",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "flower: center; plants: background",
+        "Non-spatial-relations": ""
+    },
+    "In the image there is a wall with graffiti of an image and text on it.": {
+        "object": "wall; graffiti; image; text",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "graffiti: on wall; text: on wall",
+        "Non-spatial-relations": ""
+    },
+    "In this image there are wooden trunks on the land. There are plants and grass on the land. Right top there are trees on the land.": {
+        "object": "wooden trunks; plants; grass; trees",
+        "color": "",
+        "shape": "",
+        "texture": "wooden trunks: wooden",
+        "numeracy": "",
+        "spatial-relations": "trees: right top",
+        "Non-spatial-relations": "wooden trunks: on the land; plants: on the land; grass: on the land; trees: on the land"
+    },
+    "This is an edited image. In the image there are vehicles on the road. In the background there is a wall, pole, trees and few other things.": {
+        "object": "vehicles, road, wall, pole, trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "vehicles: on the road; wall, pole, trees: in the background",
+        "Non-spatial-relations": "image: edited"
+    },
+    "As we can see in the image there is green iguana on wooden log. There is a wall and the background of the image is dark.": {
+        "object": "iguana; log; wall",
+        "color": "iguana: green; background: dark",
+        "shape": "",
+        "texture": "log: wooden",
+        "numeracy": "",
+        "spatial-relations": "iguana: on log",
+        "Non-spatial-relations": ""
+    },
+    "In this image, we can see a cloth hanging on the hanger. In the background, we can see the fence.": {
+        "object": "cloth; hanger; fence",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cloth: on the hanger; fence: in the background",
+        "Non-spatial-relations": "cloth: hanging"
+    },
+    "In this image, there are cars on the grassland. In the middle, there are few people standing behind the cars. In the background, there are few flags, trees and the sky.": {
+        "object": "cars; people; flags; trees; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "few people; few flags",
+        "spatial-relations": "cars: on the grassland; people: standing behind the cars; flags, trees, sky: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see chairs, desks, door, curtains, electric lights and carvings on the wall.": {
+        "object": "chairs, desks, door, curtains, electric lights, carvings",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "carvings: on the wall"
+    },
+    "In this image, we can see stones on the white surface. We can see stickers on few stones. At the top of the image, we can see the legs of people on the road.": {
+        "object": "stones; surface; stickers; legs; people; road",
+        "color": "surface: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stones: on surface; stickers: on stones; legs: at top of image; legs: on road",
+        "Non-spatial-relations": ""
+    },
+    "In the image there is a gaming machine and there are some depictions on the machine. In the background there is a wall, a curtain and there is a door, behind the door there is a caution board.": {
+        "object": "gaming machine; depictions; wall; curtain; door; caution board",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "some",
+        "spatial-relations": "background: wall, curtain, door; behind: caution board",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see the lights at the bottom, on the left side it looks like a planet, on the right side there is another planet. It looks like an edited image.": {
+        "object": "lights; planet; planet",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "lights: bottom; planet: left side; planet: right side",
+        "Non-spatial-relations": "image: edited"
+    },
+    "There are people wearing helmets, it seems like inflatable pillars and grassland in the foreground area of the image, there are tents, a bamboo and posters in the background.": {
+        "object": "people, helmets, inflatable pillars, grassland, tents, bamboo, posters",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "grassland: foreground; tents: background; bamboo: background; posters: background",
+        "Non-spatial-relations": "people: wearing helmets"
+    },
+    "This image consists of a building covered with a netted cloth. On the right, we can see the sky.": {
+        "object": "building; cloth; sky",
+        "color": "",
+        "shape": "",
+        "texture": "cloth: netted",
+        "numeracy": "",
+        "spatial-relations": "sky: right of building",
+        "Non-spatial-relations": "building: covered with cloth"
+    },
+    "In this image we can see a bridge. At the bottom there is water and we can see boats on the water. In the background there are buildings. At the top there is sky.": {
+        "object": "bridge; water; boats; buildings; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bottom: water; on: boats, water; background: buildings; top: sky",
+        "Non-spatial-relations": ""
+    },
+    "In this picture we can see few people and one woman is carrying a child, here we can see papers, photo frames and few objects and in the background we can see the wall.": {
+        "object": "people; woman; child; papers; photo frames; objects; wall",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "few; one",
+        "spatial-relations": "background",
+        "Non-spatial-relations": "woman carrying child"
+    },
+    "In this picture I can see the metal gears, there is a rod in the top right hand side.": {
+        "object": "metal gears; rod",
+        "color": "",
+        "shape": "",
+        "texture": "metal gears: metal",
+        "numeracy": "",
+        "spatial-relations": "rod: top right hand side",
+        "Non-spatial-relations": ""
+    },
+    "In front of the image there is an animal eating grass, behind the animal there is road, grass and trees. At the top of the image there are clouds in the sky.": {
+        "object": "animal; road; grass; trees; clouds; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "animal: in front of image; road: behind animal; grass: behind animal; trees: behind animal; clouds: at top of image; sky: at top of image",
+        "Non-spatial-relations": "animal: eating grass"
+    },
+    "In this image I can see a person holding a stick. At the bottom I can see some objects, a ball and the grass. In the background, I can see some people and the trees.": {
+        "object": "person, stick, ball, grass, people, trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person holding stick; ball and grass at the bottom; people and trees in the background",
+        "Non-spatial-relations": ""
+    },
+    "In the image, on the floor there is a pedestal. On the pedestal there is a mesh kind of thing which looks like a sofa. And in the background there is a wall with few objects on it.": {
+        "object": "pedestal; mesh kind of thing; wall; objects",
+        "color": "",
+        "shape": "",
+        "texture": "mesh kind of thing: mesh",
+        "numeracy": "wall: few",
+        "spatial-relations": "pedestal: on the floor; mesh kind of thing: on the pedestal; wall: in the background; objects: on the wall",
+        "Non-spatial-relations": "mesh kind of thing: looks like a sofa"
+    },
+    "In this image I can see some white color worms and I can also some coin, leaves, stems and some other items and the background is white.": {
+        "object": "worms, coin, leaves, stems, other items",
+        "color": "worms: white; background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "worms: some; coin: some; leaves: some; stems: some; other items: some",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In the center of the image we can see dog and towel in cage. In the background we can see wooden wall.": {
+        "object": "dog, towel, cage, wooden wall",
+        "color": "",
+        "shape": "",
+        "texture": "wooden wall: wooden",
+        "numeracy": "",
+        "spatial-relations": "dog and towel: in cage; cage: in center; wooden wall: in background",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see the plate with food. I can see the plate is in brown color and there is a white background.": {
+        "object": "plate; food",
+        "color": "plate: brown; background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see salad and food in plates placed on the table.": {
+        "object": "salad; food; plates; table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "plates: on the table",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see the food which is in yellow, cream, red and green color.": {
+        "object": "food",
+        "color": "food: yellow; food: cream; food: red; food: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this image there is a table with some objects on it. The table is having some drawers. Beside the table there is another object. Behind the table there is a wall.": {
+        "object": "table; objects; drawers; wall",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "objects: on table; object: beside table; wall: behind table",
+        "Non-spatial-relations": ""
+    },
+    "In this image there is floor. We can see wall with screen. There is door. We can see board on the door. There is roof.": {
+        "object": "floor; wall; screen; door; board; roof",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "board: on the door",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can observe a person sitting in an aircraft. In the background I can observe sky.": {
+        "object": "person; aircraft; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: sitting in aircraft; sky: in the background",
+        "Non-spatial-relations": ""
+    },
+    "There are flowers and leaves present at the bottom of this image. There is one object present in the bottom right corner of this image.": {
+        "object": "flowers; leaves; object",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "object: one",
+        "spatial-relations": "flowers: bottom; leaves: bottom; object: bottom right corner",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see few vehicles. In the background I can see few posts attached to the wall, few buildings, trees and the sky. In front I can see something is written on the vehicle.": {
+        "object": "vehicles; posts; wall; buildings; trees; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "few vehicles; few posts",
+        "spatial-relations": "background: posts, wall, buildings, trees, sky; front: writing, vehicle",
+        "Non-spatial-relations": "writing on the vehicle"
+    },
+    "As we can see in the image in the front there is a leaf. The background of the image is white.": {
+        "object": "leaf",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "leaf: in the front",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see a hedgehog, it is brown in color and I can see the grass at the bottom.": {
+        "object": "hedgehog; grass",
+        "color": "hedgehog: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "grass: at the bottom",
+        "Non-spatial-relations": ""
+    },
+    "This is a playing ground. Here I can see few men wearing sports dresses and playing with a ball. Everyone is running. The background of this image is blurred. On the ground, I can see the grass.": {
+        "object": "playing ground; men; sports dresses; ball; grass",
+        "color": "",
+        "shape": "",
+        "texture": "background: blurred; ground: grass",
+        "numeracy": "men: few",
+        "spatial-relations": "ground: on",
+        "Non-spatial-relations": "men: wearing sports dresses; men: playing with ball; everyone: running"
+    },
+    "In this image there are leaves and flowers on a surface.": {
+        "object": "leaves; flowers; surface",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "leaves and flowers: on a surface",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see there is some food in a bowl, it is placed on a cloth.": {
+        "object": "food; bowl; cloth",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bowl: on cloth",
+        "Non-spatial-relations": ""
+    },
+    "This is an electronic device and here we can see text, buttons and switches.": {
+        "object": "electronic device; text; buttons; switches",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "can see"
+    },
+    "In this picture there are group of people and we can see grass. In the background of the image we can see buildings, trees and sky.": {
+        "object": "people; grass; buildings; trees; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "background: buildings, trees, sky",
+        "Non-spatial-relations": ""
+    },
+    "In the picture I can see a vehicle. In the background I can see table which has some objects on it, a box, tools, wall and some other things.": {
+        "object": "vehicle; table; objects; box; tools; wall; things",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "table: background; objects: on table",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see a person climbing on the rock.": {
+        "object": "person; rock",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: on the rock",
+        "Non-spatial-relations": "person: climbing"
+    },
+    "This is a black and white image and here we can see vehicles. In the background, there are lights, poles, logs, walls and some other objects. At the bottom, there is a road.": {
+        "object": "vehicles; lights; poles; logs; walls; road",
+        "color": "image: black and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "background: lights, poles, logs, walls; bottom: road",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see a car on the road.": {
+        "object": "car; road",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: on the road",
+        "Non-spatial-relations": ""
+    },
+    "In this image, there is a woman posing to a camera. Behind her, there is an object in the left bottom. In the background, there is a woman, few objects and a blue color object in the top right.": {
+        "object": "woman; camera; object; woman; objects; object",
+        "color": "object: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "objects: few",
+        "spatial-relations": "woman: behind; object: left bottom; object: top right",
+        "Non-spatial-relations": "woman: posing"
+    },
+    "In this image I can see equipment of a video game. I can see a remote and joystick. I can see some text on the image. The background is white in color.": {
+        "object": "equipment of a video game; remote; joystick; text",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In the image we can see the sky, trees, boxes, railings, grass and some objects. And we can see the black colored border on the left and right side of the image.": {
+        "object": "sky, trees, boxes, railings, grass, objects, border",
+        "color": "border: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "some",
+        "spatial-relations": "border: left; border: right",
+        "Non-spatial-relations": ""
+    },
+    "In this picture we can see fruits on the surface. In the background we can see it is blurry.": {
+        "object": "fruits; surface; background",
+        "color": "",
+        "shape": "",
+        "texture": "background: blurry",
+        "numeracy": "",
+        "spatial-relations": "fruits: on the surface",
+        "Non-spatial-relations": ""
+    },
+    "In this image, there are stairs and, railing on either side. In the background, there is grass and a bridge.": {
+        "object": "stairs, railing, grass, bridge",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "railing: on either side of stairs; grass: in the background; bridge: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see few white color flowers. In the background I can see few leaves.": {
+        "object": "flowers; leaves",
+        "color": "flowers: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "flowers: few; leaves: few",
+        "spatial-relations": "flowers: in the foreground; leaves: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this picture we can see structures with the sand. We can see the vehicles, trees, hills, other things and greenery in the background.": {
+        "object": "structures, sand, vehicles, trees, hills, greenery",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "greenery: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this picture there is a tree. At the back there is a white background.": {
+        "object": "tree; background",
+        "color": "background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "background: at the back",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see an airplane on the road. In the background of the image there is a building, boards and other objects. At the bottom of the image there is the grass and ground.": {
+        "object": "airplane; building; boards; objects; grass; ground",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airplane: on the road; building: in the background; boards: in the background; objects: in the background; grass: at the bottom; ground: at the bottom",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see there is a fire hydrant, a small plant on the walkway.": {
+        "object": "fire hydrant; small plant; walkway",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "small plant: on the walkway",
+        "Non-spatial-relations": ""
+    },
+    "In the foreground, I can see two birds on rocks and I can see plants. In the background, I can see a fence and the sky.": {
+        "object": "birds; rocks; plants; fence; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "birds: two",
+        "spatial-relations": "birds: on rocks; fence: in the background; sky: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this picture we can see paper art on the yellow surface.": {
+        "object": "paper art; surface",
+        "color": "surface: yellow",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "paper art: on surface"
+    },
+    "In this image, there is a dog in white and brown color combination has a black color thread on a road on which there are stones. In the background, there are plants, a white wall and trees.": {
+        "object": "dog; thread; road; stones; plants; wall; trees",
+        "color": "dog: white and brown; thread: black; wall: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dog: on road; thread: on dog; stones: on road; plants: in background; wall: in background; trees: in background",
+        "Non-spatial-relations": ""
+    },
+    "In the picture we can see a white color car on the surface and in the background we can see the wall.": {
+        "object": "car; wall",
+        "color": "car: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: on the surface; wall: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image there is a food item and a bowl placed on a plate, in front of the plate there is another plate with a fork, beside that there is a knife and other objects arranged on a table.": {
+        "object": "food item; bowl; plate; fork; knife; other objects; table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bowl: on plate; plate: in front of plate; fork: on plate; knife: beside plate; objects: on table",
+        "Non-spatial-relations": ""
+    },
+    "In this image there is an ornament pine wreath on the white color surface.": {
+        "object": "ornament pine wreath; surface",
+        "color": "surface: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "wreath: on surface",
+        "Non-spatial-relations": ""
+    },
+    "In the center of the image we can see an orange color car on the surface. In the background of the image there is a screen.": {
+        "object": "car; screen",
+        "color": "car: orange",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: center of the image; screen: background of the image",
+        "Non-spatial-relations": "car: on the surface"
+    },
+    "In the foreground, I can see a car on the road. On which I can see headlights, front grilles and a number plate. In the background, I can see grass, dried leaves on the ground and trees.": {
+        "object": "car; road; headlights; front grilles; number plate; grass; dried leaves; trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: on the road; dried leaves: on the ground",
+        "Non-spatial-relations": ""
+    },
+    "In the center of the image we can see car on the dais. In the background we can see railings, persons, advertisements, stands, tent and building.": {
+        "object": "car, dais, railings, persons, advertisements, stands, tent, building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: on the dais; car: in the center; railings, persons, advertisements, stands, tent, building: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image, I see a group of men with no shirts kneeling on a white sand field while wearing sunglasses. In the background I see few flags, a steel pole, water and a cloudy sky at the top.": {
+        "object": "men, sunglasses, flags, steel pole, water, sky",
+        "color": "sand: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "men: group, flags: few",
+        "spatial-relations": "men: on sand, sky: at the top, flags: in the background, steel pole: in the background, water: in the background",
+        "Non-spatial-relations": "men: kneeling, men: wearing sunglasses"
+    },
+    "In this picture we can see a car on the surface. We can see the dark view on the left side.": {
+        "object": "car",
+        "color": "view: dark",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: on the surface; view: on the left side",
+        "Non-spatial-relations": ""
+    },
+    "In this picture we can see a man and he is wearing a spectacles and in front of him we can see a mic, podium, bottle and an object. In the background we can see the wall.": {
+        "object": "man, spectacles, mic, podium, bottle, object, wall",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "mic: in front of man; podium: in front of man; bottle: in front of man; object: in front of man; wall: in background",
+        "Non-spatial-relations": "man: wearing spectacles"
+    },
+    "In front of the image there are flowers and buds on the stems, behind that there are trees, houses and mountains. At the top of the image there are clouds in the sky.": {
+        "object": "flowers, buds, stems, trees, houses, mountains, clouds, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "flowers: in front; trees: behind; houses: behind; mountains: behind; clouds: at the top",
+        "Non-spatial-relations": ""
+    },
+    "In this image, there is a stone sculpture on the ground and also we can see small stones and sticks on it. Behind, there are plants in the pots and also there are flowers in the top right.": {
+        "object": "stone sculpture; small stones; sticks; plants; pots; flowers",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stone sculpture: on the ground; small stones and sticks: on stone sculpture; plants: in pots; flowers: in the top right",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see the yellow and black color objects on the white color surface.": {
+        "object": "objects; surface",
+        "color": "objects: yellow and black; surface: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "objects: on the surface",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see persons walking on the floor and boarding stairs and some of them are wearing costumes.": {
+        "object": "persons; floor; stairs; costumes",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "persons: on the floor; persons: boarding stairs",
+        "Non-spatial-relations": "persons: wearing costumes"
+    },
+    "In the picture we can see a dog running, holding a stick in its mouth and the background is not clearly visible.": {
+        "object": "dog; stick",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "dog: running; dog: holding stick in mouth"
+    },
+    "This image consists of a rubik's cube. At the bottom, it looks like a cloth. The background is too dark. At the bottom, we can see a black color object.": {
+        "object": "rubik's cube; cloth; object",
+        "color": "object: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cloth: bottom; object: bottom",
+        "Non-spatial-relations": "background: dark"
+    },
+    "In this picture we can see screen, buttons, cable and objects.": {
+        "object": "screen, buttons, cable, objects",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this picture we can see a person is in the air and this person's legs are tied with a rope. In the background we can see the sky.": {
+        "object": "person; rope; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: in the air; legs: tied with rope; sky: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image, I can see grass, plants, the trees, some dried leaves and the sky.": {
+        "object": "grass, plants, trees, dried leaves, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "some",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "It looks like a wooden wall.": {
+        "object": "wooden wall",
+        "color": "",
+        "shape": "",
+        "texture": "wooden",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this image, there is a hand of a person holding a needle and sewing few decorative objects on a cloth.": {
+        "object": "hand, needle, decorative objects, cloth",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "few",
+        "spatial-relations": "hand holding needle, decorative objects on cloth",
+        "Non-spatial-relations": "sewing"
+    },
+    "In the center of this picture we can see a bug which seems to be on the ground.": {
+        "object": "bug",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bug: in the center; bug: on the ground",
+        "Non-spatial-relations": ""
+    },
+    "In this image there are animals on the grassland. Background there are plants and trees.": {
+        "object": "animals; grassland; plants; trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "animals: on the grassland; plants and trees: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see the food on the metal grill.": {
+        "object": "food; metal grill",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "food: on the metal grill",
+        "Non-spatial-relations": ""
+    },
+    "In this image, I can see insects on a flowering plant and I can see a colored background.": {
+        "object": "insects; flowering plant; background",
+        "color": "background: colored",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "insects: on flowering plant",
+        "Non-spatial-relations": ""
+    },
+    "In this image, we can see people lifting a man with a ball. At the bottom corners of the image, we can see two men. In the background, we can see the blur view, ground, crowd and banners.": {
+        "object": "people, man, ball, men, ground, crowd, banners",
+        "color": "",
+        "shape": "",
+        "texture": "background: blur",
+        "numeracy": "men: two",
+        "spatial-relations": "men: bottom corners",
+        "Non-spatial-relations": "people: lifting man"
+    },
+    "In this picture I can see the wooden object.": {
+        "object": "wooden object",
+        "color": "",
+        "shape": "",
+        "texture": "object: wooden",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see a tool, which is of red and silver color and I can see the white color background.": {
+        "object": "tool; background",
+        "color": "tool: red, silver; background: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "In this image I can see colorful threads rolls , which are on the surface. In the background it looks like a window.": {
+        "object": "threads rolls; window",
+        "color": "threads rolls: colorful",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "threads rolls: on the surface; window: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see some different colors and sizes of rocks are on a ground.": {
+        "object": "rocks; ground",
+        "color": "rocks: different colors",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "rocks: on; ground: under",
+        "Non-spatial-relations": "rocks: different sizes"
+    },
+    "In this image, there are food items on a black platter which is on the wooden surface. At the top, there are few objects.": {
+        "object": "food items; platter; wooden surface; objects",
+        "color": "platter: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "objects: few",
+        "spatial-relations": "food items: on platter; platter: on wooden surface; objects: at the top",
+        "Non-spatial-relations": ""
+    },
+    "In this image we can see an object with different colors placed on the surface and in the background there are doors and walls.": {
+        "object": "object; doors; walls",
+        "color": "object: different colors",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "object: on the surface; doors: in the background; walls: in the background",
+        "Non-spatial-relations": ""
+    },
+    "In this picture I can see a face mask made with Lego pieces, and there is dark background.": {
+        "object": "face mask; Lego pieces; background",
+        "color": "background: dark",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "face mask: made with Lego pieces"
+    },
+    "In this image we can see pipes, taps, cylinders, light and wall.": {
+        "object": "pipes, taps, cylinders, light, wall",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    }
+}

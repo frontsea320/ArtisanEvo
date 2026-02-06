@@ -1,0 +1,902 @@
+{
+    "person at table. person has face. person wear shirt. person wear shirt. chair next to table. shirt on person. person wear glasses. person hold phone": {
+        "object": "person; table; chair; shirt; glasses; phone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chair: next to table",
+        "Non-spatial-relations": "person: has face; person: wear shirt; person: wear glasses; person: hold phone"
+    },
+    "laptop has keyboard. laptop on table. mouse in the front of laptop. paper on laptop. table beneath laptop. person on paper. person wear pants": {
+        "object": "laptop, keyboard, table, mouse, paper, person, pants",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "laptop: on table; mouse: in the front of laptop; paper: on laptop; table: beneath laptop; person: on paper",
+        "Non-spatial-relations": "person: wear pants"
+    },
+    "vase on table": {
+        "object": "vase; table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "vase: on table",
+        "Non-spatial-relations": ""
+    },
+    "bus on street. bus in the front of bus. bus park behind bus. bus has wheel. bus has roof. bus behind bus. bus park behind bus. person on bus. tree behind bus": {
+        "object": "bus; street; person; tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bus on street; bus in the front of bus; bus park behind bus; bus behind bus; person on bus; tree behind bus",
+        "Non-spatial-relations": "bus has wheel; bus has roof"
+    },
+    "umbrella above glasses. glasses under umbrella. pot has plant. plant in pot. person wear shirt. tree behind umbrella. person next to person": {
+        "object": "umbrella, glasses, pot, plant, person, shirt, tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "umbrella above glasses; glasses under umbrella; plant in pot; tree behind umbrella; person next to person",
+        "Non-spatial-relations": "pot has plant; person wear shirt"
+    },
+    "bowl on shelf. plate on the left of person": {
+        "object": "bowl; shelf; plate; person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bowl: on shelf; plate: on the left of person",
+        "Non-spatial-relations": ""
+    },
+    "vase in the front of vase. sky over vase. sky over grass. sky above bush. vase on the left of grass. bench behind vase. bush below sky. bush above street. street beside bush": {
+        "object": "vase, sky, grass, bush, bench, street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "vase: in the front of vase; sky: over vase; sky: over grass; sky: above bush; vase: on the left of grass; bench: behind vase; bush: below sky; bush: above street; street: beside bush",
+        "Non-spatial-relations": ""
+    },
+    "cat on luggage. cat above bed. luggage on bed. luggage next to bag. bag next to luggage": {
+        "object": "cat, luggage, bed, bag",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cat on luggage; cat above bed; luggage on bed; luggage next to bag; bag next to luggage",
+        "Non-spatial-relations": ""
+    },
+    "person has hand. cat on person": {
+        "object": "person; cat; hand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cat on person",
+        "Non-spatial-relations": ""
+    },
+    "sky over truck. truck has wheel. truck has plate": {
+        "object": "sky, truck, wheel, plate",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky over truck",
+        "Non-spatial-relations": "truck has wheel; truck has plate"
+    },
+    "bus in street. person next to traffic light. wheel on car. building behind car. wheel on car. building behind car. grass on roof": {
+        "object": "bus; street; person; traffic light; wheel; car; building; grass; roof",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: next to traffic light; building: behind car; grass: on roof",
+        "Non-spatial-relations": ""
+    },
+    "dog on sand": {
+        "object": "dog; sand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dog: on sand",
+        "Non-spatial-relations": ""
+    },
+    "skis in box. skis in the front of car. skis in basket. street under box. basket has skis. snowboard near car. sky above car": {
+        "object": "skis, box, car, basket, street, snowboard, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "skis in box; skis in the front of car; skis in basket; street under box; snowboard near car; sky above car",
+        "Non-spatial-relations": "basket has skis"
+    },
+    "stove in cabinet. stove next to refrigerator. faucet above sink. refrigerator next to stove. bowl on plate. plate on counter": {
+        "object": "stove, cabinet, refrigerator, faucet, sink, bowl, plate, counter",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stove in cabinet; stove next to refrigerator; faucet above sink; refrigerator next to stove; bowl on plate; plate on counter",
+        "Non-spatial-relations": ""
+    },
+    "phone on the left of glasses. phone with person. person hold phone. person has phone. person has jacket. sky above person. sky above person": {
+        "object": "phone, glasses, person, jacket, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "phone: left of glasses; sky: above person",
+        "Non-spatial-relations": "phone: with person; person: hold phone; person: has phone; person: has jacket"
+    },
+    "person wear hat. person wear shirt. person wear pants. person sit next to person. box next to box. person behind person. person wear shirt. person near person": {
+        "object": "person, hat, shirt, pants, box",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person sit next to person; box next to box; person behind person; person near person",
+        "Non-spatial-relations": "person wear hat; person wear shirt; person wear pants; person wear shirt"
+    },
+    "person wear sunglasses. person sit on bike. person ride bike. person near bottle. bike under person. bike hold bottle": {
+        "object": "person; sunglasses; bike; bottle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: on bike; person: near bottle; bike: under person",
+        "Non-spatial-relations": "person: wear sunglasses; person: ride bike; bike: hold bottle"
+    },
+    "chair beside chair": {
+        "object": "chair",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chair: beside chair",
+        "Non-spatial-relations": ""
+    },
+    "train next to grass. train behind train. train next to grass": {
+        "object": "train; grass",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "train next to grass; train behind train",
+        "Non-spatial-relations": ""
+    },
+    "person sit on boat. person wear glasses. person sit on boat. person sit on boat. person wear glasses": {
+        "object": "person; boat; glasses",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: sit on boat",
+        "Non-spatial-relations": "person: wear glasses"
+    },
+    "monitor on table. monitor near sofa. table near sofa. table near chair. lamp above monitor. sofa next to chair. chair near sofa": {
+        "object": "monitor, table, sofa, chair, lamp",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "monitor: on table; monitor: near sofa; table: near sofa; table: near chair; lamp: above monitor; sofa: next to chair; chair: near sofa",
+        "Non-spatial-relations": ""
+    },
+    "keyboard on desk. monitor on desk. monitor next to monitor. monitor next to monitor. monitor next to laptop. chair under desk. laptop next to monitor. phone on desk. glasses on desk. person on desk": {
+        "object": "keyboard, desk, monitor, laptop, chair, phone, glasses, person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "monitor: 3",
+        "spatial-relations": "keyboard: on desk; monitor: on desk; monitor: next to monitor; monitor: next to monitor; monitor: next to laptop; chair: under desk; laptop: next to monitor; phone: on desk; glasses: on desk; person: on desk",
+        "Non-spatial-relations": ""
+    },
+    "tower has clock. sky above clock. sky above tower. building under sky. building has roof": {
+        "object": "tower, clock, sky, building, roof",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky above clock; sky above tower; building under sky",
+        "Non-spatial-relations": "tower has clock; building has roof"
+    },
+    "train under roof. roof over train. train under roof. sky over roof": {
+        "object": "train; roof; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "train: under roof; roof: over train; sky: over roof",
+        "Non-spatial-relations": ""
+    },
+    "pillow on sofa": {
+        "object": "pillow; sofa",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "pillow on sofa",
+        "Non-spatial-relations": ""
+    },
+    "bus on street. street under bus. street under street. street under wheel. street under person. street near street. roof on building. wheel on bus": {
+        "object": "bus, street, wheel, person, roof, building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bus on street; street under bus; street under street; street under wheel; street under person; street near street; roof on building; wheel on bus",
+        "Non-spatial-relations": ""
+    },
+    "sky over train. train under sky. engine has grass. grass on engine. grass under sky. sky on engine. sky above grass. road on train. road has train. mountain on train": {
+        "object": "sky, train, engine, grass, road, mountain",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky over train; train under sky; grass on engine; sky on engine; sky above grass; road on train; mountain on train",
+        "Non-spatial-relations": "engine has grass; road has train"
+    },
+    "person on street. person on grass. person face street. hand touch grass": {
+        "object": "person; street; grass; hand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: on street; person: on grass; person: face street; hand: touch grass",
+        "Non-spatial-relations": ""
+    },
+    "sky above roof. boat has roof. trees behind building. roof on building. roof above building": {
+        "object": "sky, roof, boat, trees, building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky: above roof; trees: behind building; roof: on building; roof: above building",
+        "Non-spatial-relations": "boat: has roof"
+    },
+    "person wear hat. person has shirt. person has shirt. person look person": {
+        "object": "person; hat; shirt",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "person: wear hat; person: look person"
+    },
+    "boat has person. person ride boat": {
+        "object": "boat; person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "person ride boat"
+    },
+    "truck near person. person on road. person near truck. person has bag. person next to truck. truck behind truck. truck in the front of truck. wheel on road. truck behind truck. truck has cone": {
+        "object": "truck, person, bag, road, wheel, cone",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "truck near person; person on road; person near truck; person next to truck; truck behind truck; truck in the front of truck; wheel on road; truck behind truck",
+        "Non-spatial-relations": "person has bag; truck has cone"
+    },
+    "building behind train": {
+        "object": "building; train",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "building: behind: train",
+        "Non-spatial-relations": ""
+    },
+    "person next to person. person in the front of hand. person in the front of hand. person wear shirt. person wear shirt": {
+        "object": "person; hand; shirt",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to person; person in the front of hand; person in the front of hand",
+        "Non-spatial-relations": "person wear shirt; person wear shirt"
+    },
+    "sofa has pillow. lamp near sofa. lamp next to sofa": {
+        "object": "sofa, pillow, lamp",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "lamp near sofa; lamp next to sofa",
+        "Non-spatial-relations": "sofa has pillow"
+    },
+    "bottle on table. bottle on the left of glasses. glasses on table. glasses on the right of bottle. chair behind table": {
+        "object": "bottle, table, glasses, chair",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bottle: on table; bottle: on the left of glasses; glasses: on table; glasses: on the right of bottle; chair: behind table",
+        "Non-spatial-relations": ""
+    },
+    "bus park on road. bus on street. road has bus. person next to bus. sky above bus. person has coat": {
+        "object": "bus; road; person; sky; coat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bus: on road; bus: on street; person: next to bus; sky: above bus",
+        "Non-spatial-relations": "person: has coat"
+    },
+    "person under umbrella. person wear shorts. umbrella cover person. person stand on sand. umbrella next to can": {
+        "object": "person, umbrella, shorts, sand, can",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person under umbrella; umbrella cover person; person stand on sand; umbrella next to can",
+        "Non-spatial-relations": "person wear shorts"
+    },
+    "person wear shirt. person wear glasses. person wear shirt": {
+        "object": "person; shirt; glasses",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "person: wear shirt; person: wear glasses"
+    },
+    "person has hat. person has laptop. person near person. person near person. shoes on person. jacket on person. pillow behind person. person has laptop. person near person": {
+        "object": "person; hat; laptop; shoes; jacket; pillow",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "pillow: behind person; shoes: on person; jacket: on person; person: near person; person: near person",
+        "Non-spatial-relations": "person: has hat; person: has laptop; person: has laptop"
+    },
+    "van behind tree. tree in the front of van. person wear pants. person wear jacket. person ride bike. person next to person": {
+        "object": "van, tree, person, pants, jacket, bike",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "van behind tree; tree in the front of van; person next to person",
+        "Non-spatial-relations": "person wear pants; person wear jacket; person ride bike"
+    },
+    "sky above building. sky above tower. sky above roof. clock on tower. roof on building": {
+        "object": "sky, building, tower, roof, clock",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky: above building; sky: above tower; sky: above roof; clock: on tower; roof: on building",
+        "Non-spatial-relations": ""
+    },
+    "person sit on chair. chair on the right of monitor. vase on table. pot on table": {
+        "object": "person, chair, monitor, vase, pot, table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: on chair; chair: on the right of monitor; vase: on table; pot: on table",
+        "Non-spatial-relations": "person: sit"
+    },
+    "car has plate. car on road. sky above road. sky above post. post behind bush. bush next to building. person wear jeans. person wear jacket": {
+        "object": "car, plate, road, sky, post, bush, building, person, jeans, jacket",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car on road; sky above road; sky above post; post behind bush; bush next to building",
+        "Non-spatial-relations": "person wear jeans; person wear jacket"
+    },
+    "sky above building. sky above street. sky over street. trees in the front of building. building below sky. building above street. tree behind post. street below sky. street beneath building": {
+        "object": "sky, building, street, trees, tree, post",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky: above building, above street, over street; trees: in the front of building; building: below sky, above street; tree: behind post; street: below sky, beneath building",
+        "Non-spatial-relations": ""
+    },
+    "person next to person. person stand next to refrigerator. person wear jeans. person wear shoes": {
+        "object": "person; refrigerator; jeans; shoes",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to person; person next to refrigerator",
+        "Non-spatial-relations": "person wear jeans; person wear shoes"
+    },
+    "car near van. sky over street. sky over van": {
+        "object": "car, van, sky, street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car near van; sky over street; sky over van",
+        "Non-spatial-relations": ""
+    },
+    "bus has roof": {
+        "object": "bus; roof",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "bus: has roof"
+    },
+    "dog in the front of trees. dog under sky. person wear hat. person in the front of trees. person under sky. post under sky. post in the front of trees": {
+        "object": "dog, trees, sky, person, hat, post",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dog: in the front of trees, under sky; person: in the front of trees, under sky; post: under sky, in the front of trees",
+        "Non-spatial-relations": "person: wear hat"
+    },
+    "bottle on table. bottle on the left of bottle. bottle behind table": {
+        "object": "bottle; table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bottle: on table; bottle: on the left of bottle; bottle: behind table",
+        "Non-spatial-relations": ""
+    },
+    "person hold bag. person wear jeans. person on the top of street. person wear jacket. person wear glasses. person carry bag. bag with person. jacket on person. glasses on person": {
+        "object": "person; bag; jeans; jacket; glasses; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person on the top of street",
+        "Non-spatial-relations": "person hold bag; person wear jeans; person wear jacket; person wear glasses; person carry bag; bag with person; jacket on person; glasses on person"
+    },
+    "person wear hat. person under hat. hat on person. hat above person. person wear shirt. tie near person": {
+        "object": "person; hat; shirt; tie",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hat on person; hat above person; person under hat; tie near person",
+        "Non-spatial-relations": "person wear hat; person wear shirt"
+    },
+    "person with shirt. person wear shirt. person next to coat. bag under desk. person wear glasses. glasses on person. shirt on person": {
+        "object": "person, shirt, coat, bag, desk, glasses",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to coat; bag under desk; glasses on person; shirt on person",
+        "Non-spatial-relations": "person wear shirt; person wear glasses"
+    },
+    "umbrella next to roof. table under umbrella. bench on table. roof under sky": {
+        "object": "umbrella, roof, table, bench, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "umbrella next to roof; table under umbrella; bench on table; roof under sky",
+        "Non-spatial-relations": ""
+    },
+    "bear in grass. bear on grass. bear next to tree. bear walk past grass": {
+        "object": "bear; grass; tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bear in grass; bear on grass; bear next to tree",
+        "Non-spatial-relations": "bear walk past grass"
+    },
+    "person wear shirt. person wear jeans. person next to monitor. can on person. can near monitor. monitor on table": {
+        "object": "person, shirt, jeans, monitor, can, table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to monitor; can on person; can near monitor; monitor on table",
+        "Non-spatial-relations": "person wear shirt; person wear jeans"
+    },
+    "bike next to post. bike has wheel. plant in pot. plant in pot": {
+        "object": "bike; post; wheel; plant; pot",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bike: next to post",
+        "Non-spatial-relations": "bike: has wheel; plant: in pot"
+    },
+    "bench near trees": {
+        "object": "bench; trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bench: near trees",
+        "Non-spatial-relations": ""
+    },
+    "laptop on table. laptop on desk. paper on table. paper on desk. lamp over table. cup on desk": {
+        "object": "laptop, table, desk, paper, lamp, cup",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "laptop: on table; laptop: on desk; paper: on table; paper: on desk; lamp: over table; cup: on desk",
+        "Non-spatial-relations": ""
+    },
+    "car in the front of car. car has person. person drive car. car beside car. car in the front of van. car behind car. car next to car. person in car. person drive car. person inside car. bus behind car": {
+        "object": "car; person; van; bus",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car in the front of car; car beside car; car in the front of van; car behind car; car next to car; bus behind car",
+        "Non-spatial-relations": "car has person; person drive car; person in car; person inside car"
+    },
+    "person with skis. person on skis. person wear shirt. person wear pants. person wear skis. person wear skis. person wear hat. person in the front of person. skis below person. hat cover person": {
+        "object": "person; skis; shirt; pants; hat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person in the front of person; skis below person",
+        "Non-spatial-relations": "person with skis; person on skis; person wear shirt; person wear pants; person wear skis; person wear hat; hat cover person"
+    },
+    "clock on tower. tower behind tree. tree on street. sky behind tower. sky in sky": {
+        "object": "clock, tower, tree, street, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "clock on tower; tower behind tree; tree on street; sky behind tower",
+        "Non-spatial-relations": ""
+    },
+    "bike on road. wheel on bike. wheel on road. person wear jacket. person wear hat. person on road. wheel on road": {
+        "object": "bike, road, wheel, person, jacket, hat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bike on road; wheel on bike; wheel on road; person on road",
+        "Non-spatial-relations": "person wear jacket; person wear hat"
+    },
+    "person in the front of sofa. person wear shirt. person wear pants. sofa behind person. shoes under desk": {
+        "object": "person, sofa, shirt, pants, shoes, desk",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: in the front of sofa; sofa: behind person; shoes: under desk",
+        "Non-spatial-relations": "person: wear shirt; person: wear pants"
+    },
+    "traffic light on table. person wear sunglasses. person wear shirt. person wear shorts. sky above person. sky above table. sky above sunglasses": {
+        "object": "traffic light; table; person; sunglasses; shirt; shorts; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "traffic light on table; sky above person; sky above table; sky above sunglasses",
+        "Non-spatial-relations": "person wear sunglasses; person wear shirt; person wear shorts"
+    },
+    "roof under sky. snowboard behind person. sky above roof. sky over roof. sky above building": {
+        "object": "roof, sky, snowboard, person, building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "roof under sky; snowboard behind person; sky above roof; sky over roof; sky above building",
+        "Non-spatial-relations": ""
+    },
+    "person wear hat. person next to truck. person wear shirt. person in the front of traffic light. traffic light behind person. truck next to person": {
+        "object": "person; hat; truck; shirt; traffic light",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to truck; person in the front of traffic light; traffic light behind person; truck next to person",
+        "Non-spatial-relations": "person wear hat; person wear shirt"
+    },
+    "person by umbrella. person by person. umbrella in sand. umbrella over sand. person has shorts. shorts on person. chair next to person": {
+        "object": "person, umbrella, sand, shorts, chair",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person by umbrella; person by person; umbrella in sand; umbrella over sand; shorts on person; chair next to person",
+        "Non-spatial-relations": "person has shorts"
+    },
+    "truck on road. road near mountain. mountain by road. mountain behind truck. mountain across trees. tree on mountain. truck behind truck": {
+        "object": "truck, road, mountain, tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "truck on road; road near mountain; mountain by road; mountain behind truck; mountain across trees; tree on mountain; truck behind truck",
+        "Non-spatial-relations": ""
+    },
+    "sink in counter. faucet on sink": {
+        "object": "sink; counter; faucet",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sink in counter; faucet on sink",
+        "Non-spatial-relations": ""
+    },
+    "cup next to plate. cup on table. glasses next to plate": {
+        "object": "cup, plate, glasses, table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cup next to plate; cup on table; glasses next to plate",
+        "Non-spatial-relations": ""
+    },
+    "paper in hand. can in the front of building. bag in can. sky behind building": {
+        "object": "paper, hand, can, building, bag, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "paper: in hand; can: in the front of building; bag: in can; sky: behind building",
+        "Non-spatial-relations": ""
+    },
+    "person below traffic light. car below sky": {
+        "object": "person; traffic light; car; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: below traffic light; car: below sky",
+        "Non-spatial-relations": ""
+    },
+    "bear on street. street near street": {
+        "object": "bear; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bear: on street; street: near street",
+        "Non-spatial-relations": ""
+    },
+    "person wear coat. person wear hat. cone on street": {
+        "object": "person; coat; hat; cone; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cone on street",
+        "Non-spatial-relations": "person wear coat; person wear hat"
+    },
+    "bus beside car. car next to bus. building beneath sky. building beside building": {
+        "object": "bus, car, building, sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bus beside car; car next to bus; building beneath sky; building beside building",
+        "Non-spatial-relations": ""
+    },
+    "person under sky. grass under sky": {
+        "object": "person; sky; grass",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: under sky; grass: under sky",
+        "Non-spatial-relations": ""
+    },
+    "laptop on table. laptop on the top of table. table has laptop. table next to chair. mouse on table. pillow on the top of bed. keyboard in laptop": {
+        "object": "laptop, table, chair, mouse, pillow, bed, keyboard",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "laptop: on table; laptop: on the top of table; table: next to chair; mouse: on table; pillow: on the top of bed; keyboard: in laptop",
+        "Non-spatial-relations": "table: has laptop"
+    },
+    "person on surfboard. building next to building. building near building. building near building. person on surfboard": {
+        "object": "person, surfboard, building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person on surfboard; building next to building; building near building",
+        "Non-spatial-relations": ""
+    },
+    "airplane has wheel. airplane on street. engine next to airplane. wheel below airplane": {
+        "object": "airplane; wheel; engine; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airplane on street; engine next to airplane; wheel below airplane",
+        "Non-spatial-relations": "airplane has wheel"
+    },
+    "person talk phone. person use phone. person wear watch. hand hold phone": {
+        "object": "person, phone, watch, hand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "person talk phone; person use phone; person wear watch; hand hold phone"
+    },
+    "box on bench. street under box. street under bench. tree above street. tree next to bench. tree next to box. person wear jacket. person wear pants. bag near person": {
+        "object": "box, bench, street, tree, person, jacket, pants, bag",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "box: on bench; street: under box; street: under bench; tree: above street; tree: next to bench; tree: next to box; bag: near person",
+        "Non-spatial-relations": "person: wear jacket; person: wear pants"
+    },
+    "laptop on stove. stove has laptop": {
+        "object": "laptop; stove",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "laptop: on stove",
+        "Non-spatial-relations": "stove: has laptop"
+    },
+    "car on street. van on street. truck on street": {
+        "object": "car; van; truck; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: on street; van: on street; truck: on street",
+        "Non-spatial-relations": ""
+    },
+    "person wear pants. person wear pants. person wear shoes. person next to person. person wear shirt. person wear jeans. person beside person. shoes on person": {
+        "object": "person; pants; shoes; shirt; jeans",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to person; person beside person; shoes on person",
+        "Non-spatial-relations": "person wear pants; person wear shoes; person wear shirt; person wear jeans"
+    },
+    "person wear shirt. person wear shirt. person stand next to basket. shirt on person": {
+        "object": "person; shirt; basket",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: next to basket",
+        "Non-spatial-relations": "person: wear shirt; person: stand"
+    },
+    "tower above street. street below trees. trees above street. trees behind car. car on street. bus on street": {
+        "object": "tower, street, trees, car, bus",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tower above street; street below trees; trees above street; trees behind car; car on street; bus on street",
+        "Non-spatial-relations": ""
+    },
+    "chair under counter. stove below pot. pot on stove": {
+        "object": "chair, counter, stove, pot",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chair under counter; stove below pot; pot on stove",
+        "Non-spatial-relations": ""
+    },
+    "bus has wheel. road under bus. road under wheel. building behind bus. van behind bus. building behind bus. van behind bus": {
+        "object": "bus; wheel; road; building; van",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "road: under bus; road: under wheel; building: behind bus; van: behind bus",
+        "Non-spatial-relations": "bus: has wheel"
+    },
+    "trees behind bush. sky above mountain. sky above trees. sky above trees": {
+        "object": "trees, bush, sky, mountain",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "trees: behind bush; sky: above mountain; sky: above trees",
+        "Non-spatial-relations": ""
+    },
+    "building has clock. clock on tower. sky behind building. building behind tree. tower under sky. tower across building. tower has clock. tower with clock. tree under sky": {
+        "object": "building, clock, tower, sky, tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "clock on tower; sky behind building; building behind tree; tower under sky; tower across building; tree under sky",
+        "Non-spatial-relations": "tower has clock; tower with clock"
+    },
+    "box on the right of oven. bag beside oven. cabinet above oven": {
+        "object": "box; bag; cabinet; oven",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "box: right of oven; bag: beside oven; cabinet: above oven",
+        "Non-spatial-relations": ""
+    },
+    "person look street. chair next to chair. chair next to chair. chair next to person. person next to chair. person wear shirt. ball above street": {
+        "object": "person; street; chair; ball; shirt",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chair next to chair; chair next to chair; chair next to person; person next to chair; ball above street",
+        "Non-spatial-relations": "person look street; person wear shirt"
+    },
+    "sky above person. sky above street. sky above tree. sky above traffic light. sky above box. box on street": {
+        "object": "sky, person, street, tree, traffic light, box",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sky above person; sky above street; sky above tree; sky above traffic light; sky above box; box on street",
+        "Non-spatial-relations": ""
+    },
+    "shoes touch street. person hold umbrella. person wear shoes": {
+        "object": "shoes, street, person, umbrella",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "shoes touch street",
+        "Non-spatial-relations": "person hold umbrella; person wear shoes"
+    },
+    "person wear pants. person sit on chair. person wear pants. person wear shirt. chair beneath person. chair under person. person wear jacket": {
+        "object": "person; pants; chair; shirt; jacket",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chair beneath person; chair under person",
+        "Non-spatial-relations": "person wear pants; person sit on chair; person wear shirt; person wear jacket"
+    },
+    "person has kite. person near kite. person hold kite. kite near person. kite below sky. kite in sky. kite with person. sky above kite. sky has kite. person by person": {
+        "object": "person; kite; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person near kite; kite near person; kite below sky; kite in sky; sky above kite; person by person",
+        "Non-spatial-relations": "person hold kite; kite with person; sky has kite"
+    },
+    "person next to person. person wear sunglasses. sunglasses above shirt. sunglasses on person. plate on table. person wear jeans. person wear shirt. sunglasses on person": {
+        "object": "person; sunglasses; plate; table; jeans; shirt",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person next to person; sunglasses above shirt; plate on table; sunglasses on person",
+        "Non-spatial-relations": "person wear sunglasses; person wear jeans; person wear shirt"
+    },
+    "tree in pot. tree next to cup. pot next to cup. cup beside chair. chair next to pot. chair next to cup. paper on chair. paper next to tree": {
+        "object": "tree, pot, cup, chair, paper",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tree in pot; tree next to cup; pot next to cup; cup beside chair; chair next to pot; chair next to cup; paper on chair; paper next to tree",
+        "Non-spatial-relations": ""
+    },
+    "helmet on person. helmet on person. person wear jacket. person above grass. person wear helmet. person wear shirt. person wear jacket. person above grass. person wear helmet. person wear shirt": {
+        "object": "helmet, person, jacket, grass, shirt",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "helmet on person; person above grass",
+        "Non-spatial-relations": "person wear jacket; person wear helmet; person wear shirt"
+    }
+}

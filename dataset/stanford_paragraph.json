@@ -1,0 +1,902 @@
+{
+    "There is a cat in the shelf. Under the shelf are two small silver barbels. On the shelf are also DVD players and radio. Beside the shelf is a big bottle of white in a wooden case.": {
+        "object": "cat; shelf; barbels; DVD players; radio; bottle; case",
+        "color": "barbels: silver; bottle: white; case: wooden",
+        "shape": "",
+        "texture": "",
+        "numeracy": "barbels: two",
+        "spatial-relations": "cat: in the shelf; barbels: under the shelf; DVD players: on the shelf; radio: on the shelf; bottle: beside the shelf; case: beside the shelf",
+        "Non-spatial-relations": ""
+    },
+    "A person is holding a donut in their hand. There is a cup of coffee on the table next to the donut. There is also a box on the table in front of the cup.": {
+        "object": "person; donut; hand; cup of coffee; table; box",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "donut: in hand; cup of coffee: on table; cup of coffee: next to donut; box: on table; box: in front of cup",
+        "Non-spatial-relations": "person: holding donut"
+    },
+    "Cat sitting on top of a tv. It is a calico cat with a brown andwhite face. the background wall is a floral print and is brown and beige. The tv is on and there is a image on it.": {
+        "object": "cat; tv; wall",
+        "color": "cat: calico; cat face: brown and white; wall: brown and beige",
+        "shape": "",
+        "texture": "wall: floral print",
+        "numeracy": "",
+        "spatial-relations": "cat: on top of tv",
+        "Non-spatial-relations": "tv: on; tv: displaying an image"
+    },
+    "There is a pink smoothie on a plate. The smoothie has cinnamon on it. There is a banana next to the smoothie. There are also blueberries by the banana. The plate is white in color.": {
+        "object": "smoothie; plate; banana; blueberries",
+        "color": "smoothie: pink; plate: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "smoothie: on plate; banana: next to smoothie; blueberries: by banana",
+        "Non-spatial-relations": "smoothie: has cinnamon"
+    },
+    "A large building with bars on the windows in front of it. There is people walking in front of the building. There is a street in front of the building with many cars on it.": {
+        "object": "building; windows; people; street; cars",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "many",
+        "spatial-relations": "windows: on the building; people: in front of the building; street: in front of the building; cars: on the street",
+        "Non-spatial-relations": "building: with bars on the windows; people: walking"
+    },
+    "a door is green in color. the wall is white in color too. the walls are very dirty. there is a big black bike. the bike has a leather seat on it. the handles on the bike are black as well.": {
+        "object": "door; wall; bike; seat; handles",
+        "color": "door: green; wall: white; bike: black; handles: black",
+        "shape": "",
+        "texture": "walls: dirty; seat: leather",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "There are several people skiing down a hill. They are standing on top of skis and holding ski poles. There are people standing behind a fence watching them.": {
+        "object": "people, hill, skis, ski poles, fence",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "several",
+        "spatial-relations": "people: on top of skis; people: behind fence",
+        "Non-spatial-relations": "people: skiing; people: holding ski poles; people: watching"
+    },
+    "A woman is walking on the sidewalk and on the phone. She is holding a black phone to her ears and has sunglasses on her head. There are a bunch of people in the background behind her.": {
+        "object": "woman; phone; sunglasses; people; sidewalk",
+        "color": "phone: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "people: bunch",
+        "spatial-relations": "woman: on sidewalk; people: behind woman",
+        "Non-spatial-relations": "woman: walking; woman: on phone; woman: holding phone"
+    },
+    "People are on a play ground standing in the sand.  A boy in a blue shirt and blue pants are climbing the pole.  The woman in brown is holding a brown umbrella.  There are people shadows on the ground.": {
+        "object": "people; boy; pole; woman; umbrella; shadows; ground",
+        "color": "boy: blue; woman: brown; umbrella: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "people: on playground; people: in sand; boy: climbing pole; shadows: on ground",
+        "Non-spatial-relations": "woman: holding umbrella"
+    },
+    "A flip phone is laying on a table top. There is a small little bear attached to it. The flip phone is open and the time on the phone says 12:42.": {
+        "object": "flip phone; bear; table top",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "time: 12:42",
+        "spatial-relations": "flip phone: on table top; bear: attached to flip phone",
+        "Non-spatial-relations": "flip phone: open"
+    },
+    "Someone is taking a picture from inside the airplane bathroom. The bathroom is very small and close. The person has on an olive green top and a carrying bag.": {
+        "object": "airplane bathroom; person; top; carrying bag",
+        "color": "top: olive green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "inside: airplane bathroom",
+        "Non-spatial-relations": "taking a picture"
+    },
+    "A woman in a white shirt and a black skirt is standing on a red tennis court. The woman is wearing a white visor. The woman is swinging a red tennis racket.": {
+        "object": "woman; shirt; skirt; tennis court; visor; tennis racket",
+        "color": "shirt: white; skirt: black; tennis court: red; visor: white; tennis racket: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: on tennis court",
+        "Non-spatial-relations": "woman: swinging tennis racket"
+    },
+    "There is a person wearing a gray sweater jumping in the air. They are standing on top of a blue snowboard. There are trees behind the man in the snow.": {
+        "object": "person; sweater; snowboard; trees; snow",
+        "color": "sweater: gray; snowboard: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: on top of snowboard; trees: behind person",
+        "Non-spatial-relations": "person: jumping"
+    },
+    "A brown teddy bear is sitting in a window sill. There is a book on its lap. There is a white bar in front of the bear. There is a window behind the bear.": {
+        "object": "teddy bear; book; bar; window",
+        "color": "teddy bear: brown; bar: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "teddy bear: in window sill; book: on lap of teddy bear; bar: in front of teddy bear; window: behind teddy bear",
+        "Non-spatial-relations": "teddy bear: sitting"
+    },
+    "there is a big mountain. there are a lot of trees on the mountain. there are two girls walking along the trail. the trail is made of dirt. they are holding umbrellas in their hands.": {
+        "object": "mountain; trees; girls; trail; umbrellas",
+        "color": "",
+        "shape": "",
+        "texture": "trail: dirt",
+        "numeracy": "trees: a lot; girls: two",
+        "spatial-relations": "trees: on the mountain; girls: along the trail",
+        "Non-spatial-relations": "girls: holding umbrellas"
+    },
+    "A white airplane is taking off from the ground. There is blue writing on the side of the airplane. There are white vans on the ground below it.": {
+        "object": "airplane; vans",
+        "color": "airplane: white; writing: blue; vans: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airplane: taking off from the ground; writing: on the side of the airplane; vans: on the ground below the airplane",
+        "Non-spatial-relations": "airplane: taking off"
+    },
+    "A little boy in a blue shirt and black pants is swinging a blue baseball bat. There are other kids outside the fence watching him. There is a man in a white shirt and tie standing outside the fence.": {
+        "object": "boy; shirt; pants; baseball bat; kids; fence; man; tie",
+        "color": "shirt: blue; pants: black; baseball bat: blue; shirt: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "kids: outside the fence; man: outside the fence",
+        "Non-spatial-relations": "boy: swinging"
+    },
+    "a man is throwing a baseball. the baseball is white in color. the man is wearing a red hat. the uniform he is wearing is white.": {
+        "object": "man; baseball; hat; uniform",
+        "color": "baseball: white; hat: red; uniform: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: throwing baseball"
+    },
+    "A man is sitting on the back of an elephant. They are walking through a very high swamp area. They are being seen from in between the perspective of two logs of a tree.": {
+        "object": "man; elephant; swamp; logs; tree",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: on the back of elephant; perspective: in between logs",
+        "Non-spatial-relations": "man and elephant: walking; logs: of a tree"
+    },
+    "A man is wearing a blue shirt. He is standing on top of a white surf board. There is a large wave of water behind him. There are trees behind the wave.": {
+        "object": "man; shirt; surf board; wave; trees",
+        "color": "shirt: blue; surf board: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: on top of surf board; wave: behind man; trees: behind wave",
+        "Non-spatial-relations": "man: wearing shirt"
+    },
+    "A white and blue bus sits on a brick ground. There is a white light behind the bus. There is a person in a brown jacket standing on the other side of the bus.": {
+        "object": "bus; ground; light; person; jacket",
+        "color": "bus: white and blue; ground: brick; light: white; jacket: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bus: on ground; light: behind bus; person: on the other side of bus",
+        "Non-spatial-relations": "bus: sits; person: standing"
+    },
+    "A man is laying in bed. He has a black cat right next to him laying down as well. He also has large stuffed animals next to him inside the bed as well.": {
+        "object": "man; cat; stuffed animals; bed",
+        "color": "cat: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "stuffed animals: large",
+        "spatial-relations": "cat: right next to man; stuffed animals: next to man; man, cat, stuffed animals: inside bed",
+        "Non-spatial-relations": "man: laying; cat: laying"
+    },
+    "A man is shaving in the bathroom. He is looking into a very big mirror. He has on a white tank and the door is open.": {
+        "object": "man; mirror; tank; door",
+        "color": "tank: white",
+        "shape": "mirror: very big",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: in the bathroom; man: looking into mirror; door: open",
+        "Non-spatial-relations": "man: shaving"
+    },
+    "Three elephants stand in the water. Two elephants are small and one is large. There are trees behind the water.": {
+        "object": "elephants; water; trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "Three elephants; Two elephants; one elephant",
+        "spatial-relations": "elephants in the water; trees behind the water",
+        "Non-spatial-relations": "elephants stand"
+    },
+    "there is a big motorcycle in the parking lot. it looks just like a race car. it is blue and gray in  color. the seats are very big. the wheels are very spaced apart. it doesn't look like a motorcycle.": {
+        "object": "motorcycle",
+        "color": "motorcycle: blue and gray",
+        "shape": "seats: very big; wheels: very spaced apart",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "motorcycle: in the parking lot",
+        "Non-spatial-relations": "motorcycle: looks just like a race car; motorcycle: doesn't look like a motorcycle"
+    },
+    "A person is skiing down a hill. There are trees on the other side of the hill. The person has a red jacket on. There are many tracks in the snow in front of the person.": {
+        "object": "person; hill; trees; jacket; tracks; snow",
+        "color": "jacket: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "tracks: many",
+        "spatial-relations": "trees: on the other side of the hill; tracks: in front of the person",
+        "Non-spatial-relations": "person: skiing down the hill"
+    },
+    "A person is wearing a tan jacket. They have a brown backpack on their back and a gray scarf. They are holding a cell phone in their hands. There is a silver train in front of the person.": {
+        "object": "person; jacket; backpack; scarf; cell phone; train",
+        "color": "jacket: tan; backpack: brown; scarf: gray; train: silver",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "backpack: on back of person; train: in front of person; cell phone: in hands of person",
+        "Non-spatial-relations": "person: wearing jacket; person: holding cell phone"
+    },
+    "A baby is sleeping on a covered mattress. His shirt is black white and blue. The mattress cover has designs all over it. There is a doll with a blue and purple hoody nearby.": {
+        "object": "baby; mattress; shirt; doll; hoody",
+        "color": "shirt: black, white, blue; hoody: blue, purple",
+        "shape": "",
+        "texture": "mattress cover: designs",
+        "numeracy": "",
+        "spatial-relations": "baby: on mattress; doll: nearby",
+        "Non-spatial-relations": "baby: sleeping"
+    },
+    "Four pairs of white hands are holding smartphones. Two partial faces with noses and mouths are visible. A man is wearing a light green jacket and a woman with blond hair is wearing a jean jacket.": {
+        "object": "hands, smartphones, faces, noses, mouths, man, jacket, woman, hair",
+        "color": "hands: white; jacket: light green; hair: blond; jacket: jean",
+        "shape": "",
+        "texture": "",
+        "numeracy": "hands: four pairs; faces: two",
+        "spatial-relations": "",
+        "Non-spatial-relations": "hands: holding smartphones; man: wearing jacket; woman: wearing jacket"
+    },
+    "A person is skiing through the snow. There is loose snow all around them from him jumping. The person is wearing a yellow snow suit. The person is holding two ski poles in their hands.": {
+        "object": "person; snow; ski poles",
+        "color": "snow suit: yellow",
+        "shape": "",
+        "texture": "snow: loose",
+        "numeracy": "ski poles: two",
+        "spatial-relations": "snow: around person",
+        "Non-spatial-relations": "person: skiing; person: jumping; person: holding ski poles"
+    },
+    "There are two birds on the ground. they are laying down. They are brown and black. There is a white stripe on the ground. The asphalt next to them is black.": {
+        "object": "birds; stripe; asphalt",
+        "color": "birds: brown and black; stripe: white; asphalt: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "birds: two",
+        "spatial-relations": "birds: on the ground; stripe: on the ground; asphalt: next to birds",
+        "Non-spatial-relations": "birds: laying down"
+    },
+    "the keyboard is very old fashioned. the buttons stick up straight. the color of the typewriter is dark black. the letters are labeled in white. it's sitting on a wooden table.": {
+        "object": "keyboard; typewriter; table",
+        "color": "typewriter: dark black; letters: white",
+        "shape": "buttons: stick up straight",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "typewriter: on table",
+        "Non-spatial-relations": "keyboard: old fashioned"
+    },
+    "An orange cat is curled up on a blue blanket. There is a red and white hat on top of the cat. There is a blue pillow in front of the cat. The cat has one eye open.": {
+        "object": "cat; blanket; hat; pillow",
+        "color": "cat: orange; blanket: blue; hat: red and white; pillow: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "cat: one eye",
+        "spatial-relations": "blanket: under cat; hat: on top of cat; pillow: in front of cat",
+        "Non-spatial-relations": "cat: curled up; cat: has one eye open"
+    },
+    "The man is wearing a white shirt. He has brown hair. He is holding a frisbee. The frisbee is green. It has black graphics on it. He is also wearing black shorts.": {
+        "object": "man; shirt; hair; frisbee; shorts",
+        "color": "shirt: white; hair: brown; frisbee: green; graphics: black; shorts: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: wearing shirt; man: holding frisbee; man: wearing shorts"
+    },
+    "A surfer is wearing a black wet suit. He is standing on top of a white surfboard. There are large waves in the water behind the man. The sky is blue.": {
+        "object": "surfer; wet suit; surfboard; waves; sky",
+        "color": "wet suit: black; surfboard: white; sky: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "surfer: on top of surfboard; waves: behind man",
+        "Non-spatial-relations": "surfer: wearing wet suit"
+    },
+    "There is a white boat near a dock. The dock is wooden and very narrow. The body of water is calm There are houses in the distance. There are also trees surrounding the back of the houses.": {
+        "object": "boat; dock; body of water; houses; trees",
+        "color": "boat: white",
+        "shape": "",
+        "texture": "dock: wooden",
+        "numeracy": "",
+        "spatial-relations": "boat: near dock; trees: surrounding back of houses",
+        "Non-spatial-relations": "body of water: calm"
+    },
+    "two elephants are touching each other. they have long trunks. they are grey in color. there are a lot of trees and grass. they have white tusks.": {
+        "object": "elephants; trees; grass",
+        "color": "elephants: grey; tusks: white",
+        "shape": "trunks: long",
+        "texture": "",
+        "numeracy": "elephants: two; trees: a lot",
+        "spatial-relations": "elephants: touching each other",
+        "Non-spatial-relations": ""
+    },
+    "A white bridge goes over a street and the water. There is a picnic bench in the grass in front of the bridge. There is a brown box on the grass.": {
+        "object": "bridge; street; water; picnic bench; grass; box",
+        "color": "bridge: white; box: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bridge: over street and water; picnic bench: in front of bridge; box: on grass",
+        "Non-spatial-relations": ""
+    },
+    "there is a toilet in a bathroom. the toilet is white. there are tiles on the floor. the tiles are white and green. there is a bucket next to the toilet.": {
+        "object": "toilet; bathroom; tiles; bucket",
+        "color": "toilet: white; tiles: white and green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bucket: next to toilet",
+        "Non-spatial-relations": ""
+    },
+    "A tall brown and white cake is sitting on a table. There are red and yellow flower petals around the cake. There is a white plate on the table with a fork on top of it.": {
+        "object": "cake; table; flower petals; plate; fork",
+        "color": "cake: brown and white; flower petals: red and yellow; plate: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cake: on table; fork: on top of plate",
+        "Non-spatial-relations": ""
+    },
+    "This is an image of zebras in the wild. The zebras have black and white stripes. The long and beige grasses are visible. Beside the zebra is a small, bare tree.": {
+        "object": "zebras; grasses; tree",
+        "color": "zebras: black and white; grasses: beige",
+        "shape": "",
+        "texture": "",
+        "numeracy": "tree: small",
+        "spatial-relations": "tree: beside zebras",
+        "Non-spatial-relations": ""
+    },
+    "A woman is bent over on the tennis court. She is dressed in white. She has a tennis racket in her hands. The tennis court is green with white lines on it.": {
+        "object": "woman; tennis court; tennis racket",
+        "color": "woman: white; tennis court: green; lines: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: on the tennis court; lines: on the tennis court",
+        "Non-spatial-relations": "woman: bent over; woman: has a tennis racket"
+    },
+    "A beach with sand on it is in front of water. There are white tents on the beach. There are colorful kites above the beach. There are people on the beach.": {
+        "object": "beach; sand; water; tents; kites; people",
+        "color": "tents: white; kites: colorful",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "beach: in front of water; tents: on the beach; kites: above the beach; people: on the beach",
+        "Non-spatial-relations": ""
+    },
+    "A man is wearing a gray shirt and jeans. He is jumping in the air on top of a black skateboard. There is a black skateboard ramp on the side of him. There are small clouds in the sky above him.": {
+        "object": "man; shirt; jeans; skateboard; skateboard ramp; clouds; sky",
+        "color": "shirt: gray; skateboard: black; skateboard ramp: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "clouds: small",
+        "spatial-relations": "man: on top of skateboard; clouds: above man; skateboard ramp: on the side of man",
+        "Non-spatial-relations": "man: jumping"
+    },
+    "A train is opening it's doors. The train is currently parked at a train station. The train is blue, the doors are red, and it has white stripes on it. There is a long yellow line near the train area.": {
+        "object": "train; doors; train station; line",
+        "color": "train: blue; doors: red; train: white stripes; line: yellow",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "line: near train area",
+        "Non-spatial-relations": "train: opening doors; train: parked"
+    },
+    "a man wearing a white cowboy hat in denim is petting his white horse along the fence outside. the trees are bare in the background and the time of day seems to be in the evening.": {
+        "object": "man; cowboy hat; denim; horse; fence; trees",
+        "color": "cowboy hat: white; horse: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: along the fence; trees: in the background",
+        "Non-spatial-relations": "man: wearing; man: petting; trees: bare; time of day: evening"
+    },
+    "three buses are parked outside. the buses are white in color. there is an orange line on the buses. there is a man standing outside the bus.": {
+        "object": "buses; man",
+        "color": "buses: white; buses: orange",
+        "shape": "",
+        "texture": "",
+        "numeracy": "buses: three",
+        "spatial-relations": "man: outside the bus",
+        "Non-spatial-relations": "buses: parked"
+    },
+    "A man is jumping in the air. The man is holding a green frisbee in his hand. There are trees behind the man.": {
+        "object": "man; frisbee; trees",
+        "color": "frisbee: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "trees: behind the man",
+        "Non-spatial-relations": "man: jumping; man: holding frisbee"
+    },
+    "The clock on the bricked building is green. The numbers are in roman numerals. The details have gold accents. The bricked building has a window beside the clock.": {
+        "object": "clock; building; numbers; window",
+        "color": "clock: green; details: gold",
+        "shape": "",
+        "texture": "building: bricked",
+        "numeracy": "numbers: roman numerals",
+        "spatial-relations": "window: beside clock",
+        "Non-spatial-relations": ""
+    },
+    "There are people on the tennis court. There are bushes and trees behind them. They are all wearing white shirts and holding tennis rackets.": {
+        "object": "people; tennis court; bushes; trees; shirts; tennis rackets",
+        "color": "shirts: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "people: on the tennis court; bushes and trees: behind people",
+        "Non-spatial-relations": "people: wearing shirts; people: holding tennis rackets"
+    },
+    "a boy is playing frisbee. the frisbee is white in color. the shorts are red in color. his shirt is black and red. he is wearing white shoes.": {
+        "object": "boy; frisbee; shorts; shirt; shoes",
+        "color": "frisbee: white; shorts: red; shirt: black and red; shoes: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "boy: playing frisbee"
+    },
+    "People are in a field playing frisbee. There is a white frisbee in the air. There are trees behind the people.": {
+        "object": "people; field; frisbee; trees",
+        "color": "frisbee: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "frisbee: in the air; trees: behind people",
+        "Non-spatial-relations": "people: playing frisbee"
+    },
+    "A brick sidewalk with an orange fire hydrant on it. There is a large rock trash bin on the sidewalk. There is a truck parked on the street next to the sidewalk.": {
+        "object": "sidewalk, fire hydrant, trash bin, truck, street",
+        "color": "fire hydrant: orange",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "fire hydrant: on sidewalk; trash bin: on sidewalk; truck: next to sidewalk",
+        "Non-spatial-relations": "truck: parked"
+    },
+    "There are black mountains in the background with large areas covered with snow. Thee are many black birds in flight in front of the mountains.  The sky has dark gray covering the blue sky.": {
+        "object": "mountains; birds; sky",
+        "color": "mountains: black; birds: black; sky: dark gray, blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "birds: many",
+        "spatial-relations": "mountains: in the background; birds: in front of the mountains",
+        "Non-spatial-relations": "birds: in flight"
+    },
+    "A metal street meter with the road behind it. There is a white car parked on the road and many cars behind a fence in the background.": {
+        "object": "street meter; road; car; fence",
+        "color": "car: white",
+        "shape": "",
+        "texture": "street meter: metal",
+        "numeracy": "cars: many",
+        "spatial-relations": "street meter: with road behind; car: on road; cars: behind fence",
+        "Non-spatial-relations": "car: parked"
+    },
+    "A man in a white baseball uniform is standing on top of dirt. There is a black net behind the man. The man is swinging a baseball bat.": {
+        "object": "man; baseball uniform; dirt; net; baseball bat",
+        "color": "baseball uniform: white; net: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: on top of dirt; net: behind man",
+        "Non-spatial-relations": "man: swinging baseball bat"
+    },
+    "There is a bird in a tree and the bird has a fish in its mouth. The bird has a white breast and belly with brown wings and a yellow eye. The fish is silver with darker spots on its back.": {
+        "object": "bird; tree; fish",
+        "color": "bird: white breast and belly, brown wings, yellow eye; fish: silver with darker spots",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bird: in tree; fish: in bird's mouth",
+        "Non-spatial-relations": ""
+    },
+    "A lone person - perhaps a lifeguard - appears on the beach.  It is an overcast day.  The waves are rolling into shore.  A yellow and black lifeguard rescue board is sitting on its side next to a post.": {
+        "object": "person; beach; waves; lifeguard rescue board; post",
+        "color": "lifeguard rescue board: yellow and black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "person: one",
+        "spatial-relations": "lifeguard rescue board: next to post; lifeguard rescue board: on its side",
+        "Non-spatial-relations": "waves: rolling into shore"
+    },
+    "There is a glass with jam in it on top of a table. There is a large white plate on the table. There is a glass behind the plate with orange juice in it.": {
+        "object": "glass, jam, table, plate, orange juice",
+        "color": "plate: white; juice: orange",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "glass: on top of table; plate: on table; glass: behind plate",
+        "Non-spatial-relations": "glass: contains jam; glass: contains orange juice"
+    },
+    "There are two brown bears on the bicycle. The bicycle is black. There is a white fence behind them. There is dirt and grass on the ground under them.": {
+        "object": "bears; bicycle; fence; dirt; grass",
+        "color": "bears: brown; bicycle: black; fence: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "bears: two",
+        "spatial-relations": "bears: on the bicycle; fence: behind bears; dirt and grass: on the ground under bears",
+        "Non-spatial-relations": ""
+    },
+    "There is a large gray duck next to the water. There are small waves in the water. There is a log next to the water.": {
+        "object": "duck; water; waves; log",
+        "color": "duck: gray",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "duck: next to water; log: next to water",
+        "Non-spatial-relations": "waves: in water"
+    },
+    "a plane is on the runway. the plane is white in color. the plane has a black tail. the tail has a yellow design on it.": {
+        "object": "plane; runway; tail",
+        "color": "plane: white; tail: black; design: yellow",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "plane: on the runway",
+        "Non-spatial-relations": "tail: has a design"
+    },
+    "There are two giraffes behind a fence. The fence is silver. There is man in a blue floral print shirt standing in front of the fence. The man is wearing a black cap.": {
+        "object": "giraffes; fence; man; shirt; cap",
+        "color": "fence: silver; shirt: blue; cap: black",
+        "shape": "",
+        "texture": "shirt: floral print",
+        "numeracy": "giraffes: two",
+        "spatial-relations": "giraffes: behind fence; man: in front of fence",
+        "Non-spatial-relations": ""
+    },
+    "a plane is flying in the sky. the plane is very white in color. there is a logo on the tail. the logo is in the shape of a leaf.": {
+        "object": "plane; logo",
+        "color": "plane: very white",
+        "shape": "logo: leaf",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "logo: on the tail",
+        "Non-spatial-relations": "plane: flying"
+    },
+    "A person is walking through the snow.  The person has a black jacket on with blue jeans a hat and some boots is walking in front of a building. There is a parking meter that has snow built up on it.": {
+        "object": "person; snow; jacket; jeans; hat; boots; building; parking meter",
+        "color": "jacket: black; jeans: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "person: in front of building; snow: on parking meter",
+        "Non-spatial-relations": "person: walking"
+    },
+    "There are books sitting on a bed. There are white blankets on the bed. There is a lamp next to the bed. The book on the bottom of the pile is white and green.": {
+        "object": "books; bed; blankets; lamp",
+        "color": "blankets: white; book: white and green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "books: on a bed; blankets: on the bed; lamp: next to the bed; book: on the bottom of the pile",
+        "Non-spatial-relations": "books: sitting"
+    },
+    "Desert after having a meal at a nice restaurant, the candle light and strawberry  cheese cake .": {
+        "object": "desert; candle light; strawberry cheese cake",
+        "color": "strawberry cheese cake: strawberry",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "after having a meal at a nice restaurant"
+    },
+    "a group of women are making pizzas. there are two full pizzas in pans. the women are each wearing covers on their head.": {
+        "object": "women, pizzas, pans, covers",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "two full pizzas",
+        "spatial-relations": "",
+        "Non-spatial-relations": "women are making pizzas; women are wearing covers on their head"
+    },
+    "The broccoli on the plate is very green in color. The broccoli as well as some yellow beans are in a sauce. The sauce on the plate is very light in color. The plate is a big Square plate.": {
+        "object": "broccoli, plate, beans, sauce",
+        "color": "broccoli: very green; beans: yellow; sauce: very light",
+        "shape": "plate: big square",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "broccoli: on the plate; sauce: on the plate",
+        "Non-spatial-relations": "broccoli and beans: in a sauce"
+    },
+    "There are suitcases sitting on the ground. There is a blue suitcase next to a white suitcase. There is a brown suitcase laying on top of them.": {
+        "object": "suitcases",
+        "color": "suitcase: blue; suitcase: white; suitcase: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "blue suitcase: next to white suitcase; brown suitcase: on top of blue and white suitcases",
+        "Non-spatial-relations": "suitcases: sitting; brown suitcase: laying"
+    },
+    "There are two yellow lights hanging from a black wire. There are two green trees under it. There is a tan building next to the trees. There are several signs next to the building.": {
+        "object": "lights; wire; trees; building; signs",
+        "color": "lights: yellow; wire: black; trees: green; building: tan",
+        "shape": "",
+        "texture": "",
+        "numeracy": "lights: two; trees: two; signs: several",
+        "spatial-relations": "lights: hanging from wire; trees: under wire; building: next to trees; signs: next to building",
+        "Non-spatial-relations": ""
+    },
+    "A man wearing an orange shirt is sitting on a green chair. There is a silver table in front of him. There is a plastic bottle on the table next to a plate of food.": {
+        "object": "man; shirt; chair; table; bottle; plate; food",
+        "color": "shirt: orange; chair: green; table: silver",
+        "shape": "",
+        "texture": "table: silver; bottle: plastic",
+        "numeracy": "",
+        "spatial-relations": "man: on chair; table: in front of man; bottle: on table; plate: on table; bottle: next to plate",
+        "Non-spatial-relations": "man: wearing shirt"
+    },
+    "A man wearing striped swim shorts is standing on sand. There is also a black and white dog standing on the sand. There is a white frisbee in the air above the sand.": {
+        "object": "man; swim shorts; sand; dog; frisbee",
+        "color": "swim shorts: striped; dog: black and white; frisbee: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: on sand; dog: on sand; frisbee: above sand",
+        "Non-spatial-relations": "man: wearing swim shorts"
+    },
+    "The airport is quiet and calm. There are a couple of luggage carts around. There are two planes parked waiting for passengers. There are two red and white poles in the distance buy the building.": {
+        "object": "airport; luggage carts; planes; poles; building",
+        "color": "poles: red and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "luggage carts: couple; planes: two; poles: two",
+        "spatial-relations": "poles: in the distance; poles: by the building",
+        "Non-spatial-relations": "planes: parked waiting for passengers"
+    },
+    "It is getting late in the evening. The sun is setting in the sky. You can see the sky is blue. But it is also very cloudy. You can see the city streets and the city traffic lights.": {
+        "object": "sun, sky, clouds, city streets, city traffic lights",
+        "color": "sky: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sun: in the sky",
+        "Non-spatial-relations": "sun: setting"
+    },
+    "There is a brown piece of paper on top of a wooden table. There are many vegetables on top of the paper. There is a small yellow book in front of the vegetables.": {
+        "object": "piece of paper; table; vegetables; book",
+        "color": "piece of paper: brown; book: yellow",
+        "shape": "",
+        "texture": "table: wooden",
+        "numeracy": "vegetables: many; book: small",
+        "spatial-relations": "piece of paper: on top of table; vegetables: on top of paper; book: in front of vegetables",
+        "Non-spatial-relations": ""
+    },
+    "A white bowl is on a table. There is peas and onions chopped up inside of the bowl. There is a fork in the side of the plate.": {
+        "object": "bowl; table; peas; onions; fork; plate",
+        "color": "bowl: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bowl: on table; peas: inside bowl; onions: inside bowl; fork: in side of plate",
+        "Non-spatial-relations": "peas: chopped up; onions: chopped up"
+    },
+    "A woman is smiling in the camera. In front of the woman is a small brown bear figurine with a laptop. The laptop has an Apple logo on it.": {
+        "object": "woman; bear figurine; laptop",
+        "color": "bear figurine: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "bear figurine: small",
+        "spatial-relations": "bear figurine: in front of woman",
+        "Non-spatial-relations": "woman: smiling; laptop: has Apple logo"
+    },
+    "a man is wearing a suit. the mans shirt is white in color. the jacket is black in color. the tie he is wearing is striped.": {
+        "object": "man; suit; shirt; jacket; tie",
+        "color": "shirt: white; jacket: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "tie: striped"
+    },
+    "A person with a black shirt on is jumping on a skateboard. There is a boy in a red jacket standing in front of him. There is a black fence behind the people.": {
+        "object": "person; skateboard; boy; jacket; fence",
+        "color": "shirt: black; jacket: red; fence: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "boy: in front of person; fence: behind people",
+        "Non-spatial-relations": "person: jumping"
+    },
+    "A man wearing a black shirt and black shorts is barefoot. He is standing on top of a black skateboard that has yellow wheels. There is a tree behind the man.": {
+        "object": "man; shirt; shorts; skateboard; wheels; tree",
+        "color": "shirt: black; shorts: black; skateboard: black; wheels: yellow",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: on top of skateboard; tree: behind man",
+        "Non-spatial-relations": "man: wearing shirt and shorts; man: barefoot"
+    },
+    "A bed with a gray blanket on it sits in a room. There is a fireplace behind the bed. There are windows on both sides of the fireplace with pink curtains on it.": {
+        "object": "bed; blanket; room; fireplace; windows; curtains",
+        "color": "blanket: gray; curtains: pink",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "blanket: on bed; fireplace: behind bed; windows: on both sides of fireplace; curtains: on windows",
+        "Non-spatial-relations": ""
+    },
+    "A person's hand is holding a dark neck tie. On one of the person's fingers is a wedding ring. The person's shirt is gray with collar. There are freckles on the person's neck.": {
+        "object": "hand; neck tie; finger; wedding ring; shirt; collar; freckles; neck",
+        "color": "neck tie: dark; shirt: gray",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hand: holding neck tie; finger: on hand; wedding ring: on finger; collar: on shirt; freckles: on neck",
+        "Non-spatial-relations": ""
+    },
+    "a man is going into the train. the train is very big. the train is grey and metallic in color. the man has jeans on.": {
+        "object": "man; train",
+        "color": "train: grey; train: metallic",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: going into train",
+        "Non-spatial-relations": "train: very big; man: has jeans on"
+    },
+    "Someone is skating on the sidewalk. The person is wearing black and white sneakers. The skateboard is tilted to the side. The person is wearing a white shirt.": {
+        "object": "person; sneakers; skateboard; shirt; sidewalk",
+        "color": "sneakers: black and white; shirt: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "skateboard: tilted to the side",
+        "Non-spatial-relations": "person: skating"
+    },
+    "a plane is flying in the air. the plane is all white in color. the plane is very pointy. the sky is very blue. the clouds are very fluffy.": {
+        "object": "plane; sky; clouds",
+        "color": "plane: white; sky: blue",
+        "shape": "plane: pointy",
+        "texture": "clouds: fluffy",
+        "numeracy": "",
+        "spatial-relations": "plane: in the air",
+        "Non-spatial-relations": "plane: flying"
+    },
+    "A boy is laying on top of a blue surf board. There is a large wave with splashes around it. The boy has dark hair.": {
+        "object": "boy; surf board; wave",
+        "color": "surf board: blue; boy: dark hair",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "boy: on top of surf board",
+        "Non-spatial-relations": "wave: with splashes"
+    },
+    "A square slice of pizza is on a round green plate. There are mushrooms, black olives, and tomatoes on the pizza. There is purple and white cabbage on the plate next to the slice of pizza.": {
+        "object": "slice of pizza; plate; mushrooms; black olives; tomatoes; cabbage",
+        "color": "plate: green; cabbage: purple and white",
+        "shape": "slice of pizza: square; plate: round",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "slice of pizza: on plate; cabbage: on plate next to slice of pizza",
+        "Non-spatial-relations": "mushrooms, black olives, and tomatoes: on pizza"
+    },
+    "A young boy is walking with a horse. The young boy has on a black sweater with a blue shirt tied around his waist. The horse is a dark brown color and looks very friendly.": {
+        "object": "young boy; horse",
+        "color": "sweater: black; shirt: blue; horse: dark brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "shirt: tied around waist",
+        "Non-spatial-relations": "young boy: walking; horse: looks friendly"
+    },
+    "There are women standing in a kitchen wearing white. There is a large sink behind them. There are ovens next to the women. One of the women is holding a basket.": {
+        "object": "women; kitchen; sink; ovens; basket",
+        "color": "women: white",
+        "shape": "sink: large",
+        "texture": "",
+        "numeracy": "women: one",
+        "spatial-relations": "sink: behind women; ovens: next to women",
+        "Non-spatial-relations": "women: standing; woman: holding basket"
+    },
+    "A rooster is standing on the grass. The rooster has a red face and a black and orange body. There is a fence behind the rooster.": {
+        "object": "rooster; grass; fence",
+        "color": "rooster: red face; rooster: black and orange body",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "rooster: on the grass; fence: behind the rooster",
+        "Non-spatial-relations": "rooster: standing"
+    },
+    "A toilet on the wall. There is a black door in front of the toilet. There is a white box on the wall above the toilet.": {
+        "object": "toilet; door; box",
+        "color": "door: black; box: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "door: in front of toilet; box: on the wall above toilet",
+        "Non-spatial-relations": ""
+    },
+    "Two people are playing tennis. They are wearing white uniforms. The woman is wearing a tennis skort. She is swinging her racket. The dirt under her is light brown.": {
+        "object": "people; uniforms; woman; tennis skort; racket; dirt",
+        "color": "uniforms: white; dirt: light brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "people: two",
+        "spatial-relations": "dirt: under woman",
+        "Non-spatial-relations": "woman: swinging racket"
+    },
+    "There are two motorcycles on the grass. The one in front is white and the one behind it is black. There are people standing around the motorcycles.": {
+        "object": "motorcycles; grass; people",
+        "color": "motorcycle: white; motorcycle: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "motorcycles: two",
+        "spatial-relations": "motorcycle: in front; motorcycle: behind; people: around",
+        "Non-spatial-relations": ""
+    },
+    "A man wearing a black jacket and a green tie is standing behind a white table. There is a cake on top of the table. The man is wearing a black hat and holding a knife.": {
+        "object": "man; jacket; tie; table; cake; hat; knife",
+        "color": "jacket: black; tie: green; table: white; hat: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: behind table; cake: on top of table",
+        "Non-spatial-relations": "man: wearing jacket, tie, hat; man: holding knife"
+    },
+    "A plane sitting near a body of water. The plane is vintage and it is white, red, and black. There are a lot of clouds in the sky and there is a little box near the plane.": {
+        "object": "plane; body of water; clouds; box",
+        "color": "plane: white, red, and black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "clouds: a lot; box: little",
+        "spatial-relations": "plane: near body of water; box: near plane",
+        "Non-spatial-relations": "plane: vintage"
+    },
+    "a building is tall and grey. the building is made out of bricks. the building is dirty. there is a big clock on the building.": {
+        "object": "building; clock",
+        "color": "building: grey",
+        "shape": "",
+        "texture": "building: dirty; building: made out of bricks",
+        "numeracy": "",
+        "spatial-relations": "clock: on the building",
+        "Non-spatial-relations": "building: tall"
+    },
+    "A piece of wood is sitting on a counter. There is a knife with a black handle on top of the wood. There is a white plate of food behind the wood.": {
+        "object": "wood; knife; handle; plate; food",
+        "color": "handle: black; plate: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "knife: on top of wood; plate: behind wood",
+        "Non-spatial-relations": "wood: sitting on counter"
+    },
+    "A white plate of food. There is rice under a pile of broccoli. There are onions cut up on top of the broccoli.": {
+        "object": "plate, food, rice, broccoli, onions",
+        "color": "plate: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "rice: under broccoli; onions: on top of broccoli",
+        "Non-spatial-relations": "onions: cut up"
+    },
+    "A woman is holding an umbrella. The woman is coming out of the train station. The picture is in black and white. There are tall buildings in the near distance.": {
+        "object": "woman; umbrella; train station; buildings",
+        "color": "picture: black and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: coming out of train station; buildings: in near distance",
+        "Non-spatial-relations": "woman: holding umbrella"
+    }
+}

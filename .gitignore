@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual Environments
+.env/
+env/
+venv/
+anaconda3/
+miniconda3/
+
+# Large Weight Files
+*.pth
+*.pt
+*.pkl
+*.ckpt
+*.bin
+*.model
+*.h5
+*.onnx
+*.png
+
+# Archives and Docs
+*.zip
+*.pdf
+
+# Specific Weights Directories (redundant but safe)
+T2I-CompBench-main/UniDet_eval/experts/expert_weights/
+
+# Outputs and Logs
+T2I-CompBench-main/examples/
+other_method/outputs
+
+# Specific large test/temp files
+dataset/test.txt
+dataset/test_rein.json
+command.txt
+
+# System
+.DS_Store
+
+# User requested ignores
+artevo/
+
+T2I-CompBench-main/final_eval_results.json
+T2I-CompBench-main/Readme.md
+T2I-CompBench-main/NOTICE.md
+
+covis/
+score/
+ArtisanEvo/DSG_final_images_countbench/
+ArtisanEvo/DSG_final_images_diffusiondb/
+ArtisanEvo/DSG_final_images_drawtext/
+ArtisanEvo/DSG_final_images_localized_narratives/
+ArtisanEvo/DSG_final_images_midjourney/
+ArtisanEvo/DSG_final_images_posescript/
+ArtisanEvo/DSG_final_images_stanford_paragraph/
+ArtisanEvo/DSG_final_images_tifa160/
+ArtisanEvo/DSG_final_images_vrd/
+ArtisanEvo/DSG_final_whoops/
+ArtisanEvo/output/

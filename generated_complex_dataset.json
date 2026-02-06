@@ -1,0 +1,11 @@
+{
+    "A cluster of seven glossy red spheres on the left of a matte blue cube, in front of a tall green bamboo fence; one angular golden metallic robot behind the cube, and a smooth white ceramic vase on top of a rough brown wooden table near a large silver oval mirror on the right of the fence; photorealistic dawn lighting, the robot gently waving.": {
+        "object": "red spheres, blue cube",
+        "color": "red spheres: red; blue cube: blue",
+        "shape": "red spheres: spherical",
+        "texture": "red spheres: glossy",
+        "numeracy": "seven spheres; one robot",
+        "spatial-relations": "spheres on the left of the cube; spheres in front of the fence; robot behind the cube; ceramic vase on top of wooden table; table near oval mirror; mirror on the right of the fence",
+        "Non-spatial-relations": "photorealistic dawn lighting; robot gently waving"
+    }
+}

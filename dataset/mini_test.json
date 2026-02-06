@@ -1,0 +1,47 @@
+{
+    "The red hat was on top of the brown coat rack.": {
+        "object": "hat; coat rack",
+        "color": "hat: red; coat rack: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "hat: on top of coat rack",
+        "Non-spatial-relations": ""
+    },
+    "The blue water bottle was on top of the red backpack.": {
+        "object": "water bottle; backpack",
+        "color": "water bottle: blue; backpack: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "water bottle: on top of: backpack",
+        "Non-spatial-relations": ""
+    },
+    "The black phone was resting on the brown charger.": {
+        "object": "phone; charger",
+        "color": "phone: black; charger: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "phone: on; charger: under",
+        "Non-spatial-relations": "phone: resting"
+    },
+    "The leather wallet was inside the brown purse.": {
+        "object": "wallet; purse",
+        "color": "purse: brown",
+        "shape": "",
+        "texture": "wallet: leather",
+        "numeracy": "",
+        "spatial-relations": "wallet: inside purse",
+        "Non-spatial-relations": ""
+    },
+    "The fluffy cat is on the left of the soft pillow.": {
+        "object": "cat; pillow",
+        "color": "",
+        "shape": "",
+        "texture": "cat: fluffy; pillow: soft",
+        "numeracy": "",
+        "spatial-relations": "cat: on the left of pillow",
+        "Non-spatial-relations": ""
+    }
+}

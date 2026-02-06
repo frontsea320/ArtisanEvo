@@ -1,0 +1,894 @@
+{
+    "Tokyo night life city scene realistic cinematic Tokyo  porcelain dolls realistic": {
+        "object": "Tokyo; night life; city scene; porcelain dolls",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "realistic; cinematic"
+    },
+    "old kowloon walled city hong kong": {
+        "object": "kowloon walled city",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "hong kong"
+    },
+    "colorful paint pour cats, shallow depth of field, glowing, cat masks --ar 16:9": {
+        "object": "paint pour cats; cat masks",
+        "color": "paint pour cats: colorful",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "shallow depth of field; glowing"
+    },
+    "furry caterpillar, pupa, screaming evil face, demon, fangs, red hands, horror, 3 dimensional, delicate, sharp, lifelike, photorealistic, deformed, wet, shiny, slimy": {
+        "object": "caterpillar, pupa, evil face, demon, fangs, hands",
+        "color": "hands: red",
+        "shape": "",
+        "texture": "caterpillar: furry; face: deformed; object: wet; object: shiny; object: slimy",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "face: screaming"
+    },
+    "smurf brutalist cubist sculpture --aspect 9:19": {
+        "object": "smurf brutalist cubist sculpture",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a simulacrum witnessing the original": {
+        "object": "simulacrum; original",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "simulacrum: witnessing"
+    },
+    "tower of white cloth and rope hovering above the tundra, windows, ramparts, voluminous clouds, good dynamic range, Studio Ghibli, Michael Parkes, extremely detailed, photo realistic --aspect 8:13": {
+        "object": "tower; cloth; rope; tundra; windows; ramparts; clouds",
+        "color": "cloth: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tower: hovering above tundra",
+        "Non-spatial-relations": "good dynamic range; Studio Ghibli; Michael Parkes; extremely detailed; photo realistic"
+    },
+    "an album cover, made in 1985, synthwave genre, band called \"BRO\", using blue tones only, about a car exiting a tunnel, art, cinematic, vintage futuristic, film grain, 35mm": {
+        "object": "album cover; car; tunnel",
+        "color": "album cover: blue tones",
+        "shape": "",
+        "texture": "album cover: film grain",
+        "numeracy": "",
+        "spatial-relations": "car: exiting tunnel",
+        "Non-spatial-relations": "album cover: made in 1985; album cover: synthwave genre; album cover: band called 'BRO'; album cover: art; album cover: cinematic; album cover: vintage futuristic; album cover: 35mm"
+    },
+    "a man arguing with a radish --w 1080 --h 720": {
+        "object": "man; radish",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man arguing with radish"
+    },
+    "vikings war, cave troll, viking army, viking fighting in the rain, city on fire, rain, Richard Schmid  art style, matte painting, cinematic, epic \u2014ar 3:1": {
+        "object": "vikings, cave troll, viking army, city, rain",
+        "color": "",
+        "shape": "",
+        "texture": "matte",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "viking fighting, city on fire"
+    },
+    "epic underwater sculpture of Angel with coral wings silhouetted, cinematic look up shot, blade runner 2049 \u2014ar 16:9": {
+        "object": "underwater sculpture; Angel; coral wings",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "silhouetted",
+        "Non-spatial-relations": "cinematic look up shot"
+    },
+    "Voldemort waiting for a coffe at costa coffee hd octane render": {
+        "object": "Voldemort; coffee; Costa Coffee",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Voldemort waiting for coffee"
+    },
+    "cute furry monster in Pixar with star, colorful, volumetric lighting, 4k, photorealistic": {
+        "object": "monster; star",
+        "color": "lighting: colorful",
+        "shape": "",
+        "texture": "monster: furry",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "lighting: volumetric"
+    },
+    "a cow with eyebrows": {
+        "object": "cow",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cow: has eyebrows"
+    },
+    "minimal oil painting realistic blonde haired girl looking and admiring spring forest --ar 16:8": {
+        "object": "blonde haired girl; spring forest",
+        "color": "girl: blonde",
+        "shape": "",
+        "texture": "painting: oil",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "girl: looking and admiring"
+    },
+    "neon 80s babe": {
+        "object": "babe",
+        "color": "babe: neon",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "babe: 80s"
+    },
+    "wolf wearing a shirt and tie on the subway by Wes Anderson and Moebius, New Yorker Magazaine cover, silkscreen print, image transfer, realistic comic illustration, detailed --ar 4:6": {
+        "object": "wolf; shirt; tie; subway",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "wolf wearing shirt and tie"
+    },
+    "Panoramic Shot.  from new West End Show: MAY THE LORD OPEN.": {
+        "object": "West End Show",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "MAY THE LORD OPEN"
+    },
+    "cute anime character Nanachi": {
+        "object": "anime character Nanachi",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cute"
+    },
+    "35mm film still from David Lynch's remake of The Wizard of Oz set in the Pacific Northwest :: --ar 16:9": {
+        "object": "35mm film still; David Lynch's remake; The Wizard of Oz; Pacific Northwest",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "the blues, Retro, Victo Ngai art nouveau,  --ar 9:20": {
+        "object": "art",
+        "color": "None",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "",
+        "Non-spatial-relations": "style: Retro; style: art nouveau; artist: Victo Ngai"
+    },
+    "fleur de lis. marijuana. trichomes. purp. 4:20": {
+        "object": "fleur de lis; marijuana; trichomes",
+        "color": "purp",
+        "shape": "",
+        "texture": "",
+        "numeracy": "4:20",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "magical waves floating, wispy particles, pychedelic, maco photography, realistic, vibrant, twilight, octane --ar 16:9": {
+        "object": "waves; particles",
+        "color": "",
+        "shape": "",
+        "texture": "waves: magical; particles: wispy",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "waves: floating"
+    },
+    "fantasy female Peter Mohrbacher craig mullins ghibli klimt mucha Mignola frazetta Vallejo extreme detailed --w 1088 --h 1664": {
+        "object": "fantasy female",
+        "color": "",
+        "shape": "",
+        "texture": "extreme detailed",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Peter Mohrbacher, Craig Mullins, Ghibli, Klimt, Mucha, Mignola, Frazetta, Vallejo"
+    },
+    "a cubical sphere": {
+        "object": "sphere",
+        "color": "",
+        "shape": "sphere: cubical",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "gritty world war II normandy invasion in style ofAlbert Bierstadt craig Mullins Edward Hopper --ar 16:8": {
+        "object": "world war II normandy invasion",
+        "color": "",
+        "shape": "",
+        "texture": "gritty",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "in style of Albert Bierstadt, Craig Mullins, Edward Hopper"
+    },
+    "hyper realistic crazed zealot": {
+        "object": "zealot",
+        "color": "",
+        "shape": "",
+        "texture": "hyper realistic",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "crazed"
+    },
+    "Blighted Icarus conjoined starving skeletal humanoids falling through the moonlit sky with multiple outstretched bird wings high detail render Tintype by Ansel Adams 1800s --ar 3:4": {
+        "object": "Icarus; humanoids; bird wings; sky",
+        "color": "None",
+        "shape": "bird wings: outstretched",
+        "texture": "None",
+        "numeracy": "humanoids: multiple",
+        "spatial-relations": "humanoids: falling through sky",
+        "Non-spatial-relations": "Icarus: conjoined; humanoids: starving"
+    },
+    "at worlds end by Miyazaki Nausicaa Ghibli, breath of the wild style, epic composition.  --w 4096 --h 2160 --no people": {
+        "object": "world's end",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Miyazaki Nausicaa Ghibli style; breath of the wild style; epic composition"
+    },
+    "a simulacrum witnessing itself": {
+        "object": "simulacrum",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "witnessing itself"
+    },
+    "upside down castle, dystopian disneyland": {
+        "object": "castle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "castle: upside down",
+        "Non-spatial-relations": "dystopian disneyland"
+    },
+    "airship docked at the port of a city in the sky by Ivan shishkin, artstation, bioshock infinite, 35mm, cinematic, --ar 2:1": {
+        "object": "airship; port; city",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airship: docked at the port; city: in the sky",
+        "Non-spatial-relations": "",
+        "": ""
+    },
+    "--ar 4:5 octane render 3d infinity star shield": {
+        "object": "infinity star shield",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "octane render; 3d"
+    },
+    "a fisherman village in indonesia by Ralph Steadman, dark velvet, yellow and teal, coconut tree, island, jetty, fishing boat  --ar 3:5": {
+        "object": "fisherman village; coconut tree; island; jetty; fishing boat",
+        "color": "village: yellow and teal; velvet: dark",
+        "shape": "",
+        "texture": "velvet: dark",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "The Chapel of Bones in \u00c9vora, hyperealistic --uplight": {
+        "object": "Chapel of Bones",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "hyperealistic; uplight"
+    },
+    "trailcam footage livestream video of the minions playing in a cursed crop circle glitch grain noise datamosh corrupted horror deformed scary": {
+        "object": "minions; crop circle",
+        "color": "",
+        "shape": "",
+        "texture": "grain noise; datamosh; corrupted",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "playing; cursed; glitch; deformed; scary"
+    },
+    "acid meat eater, artstation,horror --ar 9:16": {
+        "object": "acid meat eater",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "artstation, horror"
+    },
+    "a sup board with cyberpunk pattern, top view": {
+        "object": "sup board",
+        "color": "",
+        "shape": "",
+        "texture": "sup board: cyberpunk pattern",
+        "numeracy": "",
+        "spatial-relations": "top view",
+        "Non-spatial-relations": ""
+    },
+    "Holding the Universe in my Hands": {
+        "object": "Universe; Hands",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "Universe: in Hands",
+        "Non-spatial-relations": "Holding"
+    },
+    "[Melbourne Southern Cross] by [makoto shinkai] style, top view, 8K, ultra-detail, sharp look, high detail, epic lighting, vivid light refractions, photorealistic, ultra uplight, \u2014ar 16:9": {
+        "object": "Melbourne Southern Cross",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "top view",
+        "Non-spatial-relations": "style by makoto shinkai; ultra-detail; sharp look; high detail; epic lighting; vivid light refractions; photorealistic; ultra uplight"
+    },
+    "stage with oriental laboratory silver panes glass ,fearther carpet wood stone steel Porcelain raw concrete salvia patens roof sand lake water oval mirror steel, screen transparent": {
+        "object": "stage, oriental laboratory, panes, glass, carpet, wood, stone, steel, porcelain, concrete, roof, sand, lake, water, mirror, screen",
+        "color": "None",
+        "shape": "mirror: oval",
+        "texture": "carpet: feather, screen: transparent",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "None"
+    },
+    "Disney graveyard photo": {
+        "object": "Disney graveyard",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "Lightsaber Keyblade Ultima Weapon": {
+        "object": "Lightsaber; Keyblade; Ultima Weapon",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "your spine contains a dimensional tunnel": {
+        "object": "spine; tunnel",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "spine contains tunnel",
+        "Non-spatial-relations": ""
+    },
+    "Mario brothers by Gustav Klimt": {
+        "object": "Mario brothers",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "by Gustav Klimt"
+    },
+    "a huge muted blue library in a large Victorian style living room :: vray render, hyperrealistic --ar 16:9": {
+        "object": "library; living room",
+        "color": "library: muted blue",
+        "shape": "living room: Victorian style",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "captcha I am not a robot, hell, robot proof, total recall, simulated scanlines --ar 16:9": {
+        "object": "captcha; robot; hell; scanlines",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "proof; recall; simulated"
+    },
+    "an iron robot with childlike proportions cute ears big eyes show entire body": {
+        "object": "iron robot",
+        "color": "",
+        "shape": "",
+        "texture": "iron",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "childlike proportions; cute ears; big eyes; show entire body"
+    },
+    "gray paper, full page scan of 1800s detailed schematic of a VR headset, precise lineart, symmetry --ar 16:9": {
+        "object": "VR headset schematic",
+        "color": "paper: gray",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "schematic: detailed; lineart: precise; schematic: symmetrical"
+    },
+    "Celtic temple :: unreal engine 5, high detail render, photorealistic, octane --w 7680 --h 4320 --uplight": {
+        "object": "Celtic temple",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "unreal engine 5; high detail render; photorealistic; octane"
+    },
+    "Monalisa taking a selfie, hyper-realistic, 8k, realistic, cinematic lighting, ultra-detailed, octane render, depth of field": {
+        "object": "Monalisa",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Monalisa taking a selfie"
+    },
+    "underground fantasy village dark 8k cinematic --ar 21:9 --hd": {
+        "object": "underground fantasy village",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "generative, abstract, oil painting made with a palette knife, trending colours": {
+        "object": "oil painting",
+        "color": "trending colours",
+        "shape": "",
+        "texture": "palette knife",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "generative; abstract"
+    },
+    "serif capital letter Q, Q --style gothic --no cursive --seed 21414": {
+        "object": "serif capital letter Q",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "style: gothic; no: cursive"
+    },
+    "a humanoid robot performing maintenance on itself by Frazetta": {
+        "object": "humanoid robot",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "performing maintenance on itself"
+    },
+    "c3po --no humans": {
+        "object": "c3po",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "no humans"
+    },
+    "black paper:: zodiac tarot::2 moon hanging over a mountain::2 white streaks::3 --ar 9:16": {
+        "object": "black paper, zodiac tarot, moon, mountain, white streaks",
+        "color": "paper: black; streaks: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "moon: 2; streaks: 2",
+        "spatial-relations": "moon: hanging over mountain",
+        "Non-spatial-relations": ""
+    },
+    "painting of surreal cityscape with buildings replaced by libraey bookshelves": {
+        "object": "cityscape; buildings; bookshelves",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "buildings replaced by bookshelves"
+    },
+    "Marlene Dietrich by Ilya Repin": {
+        "object": "Marlene Dietrich; Ilya Repin",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Marlene Dietrich by Ilya Repin"
+    },
+    "the words \"OXYDE NOIR\" in a morbid typography poster": {
+        "object": "words; poster",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "typography: morbid"
+    },
+    "colorful glowing swirling whisps, occult inspired, a deep dark void, shallow depth of field, sparkling chaos magic": {
+        "object": "whisps; void",
+        "color": "whisps: colorful",
+        "shape": "",
+        "texture": "whisps: glowing; void: deep dark",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "whisps: swirling; magic: sparkling chaos"
+    },
+    "Agora made from Sabal palm columns and oyster shell concrete in a dense palm farm. --ar 11:17": {
+        "object": "Agora; Sabal palm columns; oyster shell concrete; palm farm",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "made from"
+    },
+    "perfectly symmetrical design, dog face, screenprint, Art nouveau :: extreme detail, centered :: --ar 2:3 --uplight": {
+        "object": "dog face",
+        "color": "",
+        "shape": "design: symmetrical",
+        "texture": "screenprint",
+        "numeracy": "",
+        "spatial-relations": "design: centered",
+        "Non-spatial-relations": "design: extreme detail"
+    },
+    "Blind Ambition concept art realistic character concept art 4K symmetrical portrait, character --ar 16:8": {
+        "object": "character; portrait",
+        "color": "",
+        "shape": "symmetrical",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "concept art; realistic"
+    },
+    "plushe ing\u00e9nue, hyper realistic, octane render, 8k": {
+        "object": "plushe ing\u00e9nue",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "hyper realistic; octane render; 8k"
+    },
+    "space trek Castle in the Sky future sense adventure Delicate 300px . --w 8988 --h 6024": {
+        "object": "Castle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "in the Sky",
+        "Non-spatial-relations": "space trek; future sense adventure"
+    },
+    "statue of liberty covered in graffiti, spray paint, 2d, matte, illustration": {
+        "object": "statue of liberty",
+        "color": "",
+        "shape": "",
+        "texture": "graffiti: matte",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "graffiti: covered; spray paint: illustration"
+    },
+    "a futuristic simulacrum witnessing itself in a white laboratory --ar 3:1": {
+        "object": "futuristic simulacrum; laboratory",
+        "color": "laboratory: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "simulacrum: witnessing itself"
+    },
+    "hudson river school ice cream landscape chocolate river ice cream mountains cotton candy trees": {
+        "object": "ice cream landscape, chocolate river, ice cream mountains, cotton candy trees",
+        "color": "river: chocolate",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "vintage japanese poster with word AXX": {
+        "object": "vintage japanese poster",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "word AXX"
+    },
+    "pepe the frog james jean art style": {
+        "object": "pepe the frog",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "james jean art style"
+    },
+    "taxidermy sheet cloth detailed diorama model figurine": {
+        "object": "taxidermy sheet, cloth, diorama model, figurine",
+        "color": "",
+        "shape": "",
+        "texture": "taxidermy sheet: detailed",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "Senna from league of legend, realistic, photoshoot, portrait, ultrarealistic": {
+        "object": "Senna",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "photoshoot, portrait"
+    },
+    "expressionist painting of rich men murdering women": {
+        "object": "rich men; women",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "rich men murdering women"
+    },
+    "Diana the Hunter goddess in the forest craig mullins mucha watercolor --w 1024 --h 1792": {
+        "object": "Diana the Hunter goddess; forest",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "chernobyl station at spring, Wes Anderson style, aerial shot, noon, symmetry, Cumulonimbus clouds --ar 16:9": {
+        "object": "Chernobyl station; Cumulonimbus clouds",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "aerial shot",
+        "Non-spatial-relations": "Wes Anderson style; symmetry; spring; noon"
+    },
+    "james jean may queen": {
+        "object": "queen",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "death metal logo Ritual Disembowlment": {
+        "object": "death metal logo",
+        "color": null,
+        "shape": null,
+        "texture": null,
+        "numeracy": null,
+        "spatial-relations": null,
+        "Non-spatial-relations": "Ritual Disembowlment"
+    },
+    "a stunning rendition": {
+        "object": "rendition",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "cyberpunk starship troopers cinematic 4d": {
+        "object": "cyberpunk starship troopers",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cinematic 4d"
+    },
+    "the eternal september": {
+        "object": "september",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "eternal"
+    },
+    "Electric Poltergeist --uplight": {
+        "object": "Electric Poltergeist",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "--uplight"
+    },
+    "Kandinsky and Jackson Pollock\u2019s": {
+        "object": "Kandinsky; Jackson Pollock",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "Sierpi\u0144ski triangle pyramids of Egypt": {
+        "object": "Sierpi\u0144ski triangle pyramids",
+        "color": "",
+        "shape": "triangle",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "of Egypt"
+    },
+    "mystical cat shrouded in colorful smoke whisps, glowing eyes, glowing chaos magic, occult, twisted, all seeing eye, shallow depth of field": {
+        "object": "cat; smoke whisps; eyes; chaos magic; eye",
+        "color": "smoke whisps: colorful",
+        "shape": "None",
+        "texture": "None",
+        "numeracy": "None",
+        "spatial-relations": "None",
+        "Non-spatial-relations": "eyes: glowing; chaos magic: glowing; cat: mystical; eye: all seeing; depth of field: shallow"
+    },
+    "Rubber latex maid at the store, chic hat, hip skirt, groceries in the air, Kodak, Fuji film, redshift, IMAX, photoreal, --ar 10:18": {
+        "object": "Rubber latex maid; chic hat; hip skirt; groceries; Kodak; Fuji film",
+        "color": "",
+        "shape": "",
+        "texture": "Rubber latex maid: rubber",
+        "numeracy": "",
+        "spatial-relations": "groceries: in the air",
+        "Non-spatial-relations": ""
+    },
+    "painted rocks laid out in a perfect grid equally spaced and organized by color of the spectrum starting in the top right and ending in the lower left \u2014ar 12:41 \u2014vibe \u2014uplight": {
+        "object": "painted rocks",
+        "color": "rocks: color of the spectrum",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "rocks: starting in the top right and ending in the lower left; rocks: equally spaced",
+        "Non-spatial-relations": "rocks: organized by color of the spectrum"
+    },
+    "a futuristic white laboratory in the style of matt mahurin and tsutomu nihei dark cinematic": {
+        "object": "laboratory",
+        "color": "laboratory: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "style: matt mahurin; style: tsutomu nihei; style: dark cinematic"
+    },
+    "a beautiful portrait of a woman by Greg Land, synthwave, noir": {
+        "object": "portrait; woman",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "by Greg Land; synthwave; noir"
+    },
+    "kaszubian table cloth linen": {
+        "object": "table cloth",
+        "color": "",
+        "shape": "",
+        "texture": "linen",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "kaszubian"
+    },
+    "a  human skeleton and skull with aged bones and white skin hanging with red drapery holding a golden spear of power whilst stood in a dirty empty swimming pool with dust": {
+        "object": "human skeleton, skull, bones, skin, drapery, spear, swimming pool, dust",
+        "color": "skin: white; drapery: red; spear: golden",
+        "shape": "",
+        "texture": "bones: aged; swimming pool: dirty",
+        "numeracy": "",
+        "spatial-relations": "skeleton: hanging; skeleton: stood in swimming pool",
+        "Non-spatial-relations": "skeleton: holding spear"
+    },
+    "aliens praying inside alien church, atmospheric, highly detailed and intricate, hyper realistic, yellow and blue, sci fi, artstation, octane render, 8k --ar 7:5 --uplight": {
+        "object": "aliens; alien church",
+        "color": "aliens: yellow and blue",
+        "shape": "",
+        "texture": "aliens: highly detailed and intricate",
+        "numeracy": "",
+        "spatial-relations": "aliens: inside alien church",
+        "Non-spatial-relations": "aliens: praying"
+    },
+    "the windy wanakkas --aspect 16:9": {
+        "object": "wanakkas",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "windy"
+    },
+    "roman soldier punk": {
+        "object": "roman soldier; punk",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "90s playstation sport summer video game box art": {
+        "object": "playstation; video game; box art",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sport; summer"
+    },
+    "huge skyscraper + power station by Peter Elson, Chris Moore, Jim Burns : : 4k, extremely detailed --w 512 --h 2560": {
+        "object": "skyscraper; power station",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "the palace of Slime living,fantasy,a field of lovecraftian color flowers under the bright sun. --w 512 --h 768": {
+        "object": "palace; field; flowers; sun",
+        "color": "flowers: lovecraftian",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "flowers: under the sun",
+        "Non-spatial-relations": "palace: living; field: fantasy"
+    },
+    "Under The Dreaming Tree concept art realistic character concept art 4K symmetrical portrait, character --ar 16:8": {
+        "object": "character",
+        "color": "",
+        "shape": "portrait: symmetrical",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "concept art: realistic"
+    },
+    "marvel character Ghost Rider, Human skull on fire, Vengeance,  full head image,  detailed character concept art, --h 350": {
+        "object": "Ghost Rider; Human skull",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "skull on fire; Vengeance"
+    }
+}

@@ -1,0 +1,1442 @@
+{
+    "A Christmas tree with lights and teddy bear": {
+        "object": "Christmas tree; lights; teddy bear",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A group of planes near a large wall of windows.": {
+        "object": "planes; wall; windows",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "group",
+        "spatial-relations": "planes: near wall of windows",
+        "Non-spatial-relations": ""
+    },
+    "A brown bear walking across a forest surrounded by trees..": {
+        "object": "bear; forest; trees",
+        "color": "bear: brown",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bear: across forest; forest: surrounded by trees",
+        "Non-spatial-relations": "bear: walking"
+    },
+    "A large motorcycle that is sitting outside of a building.": {
+        "object": "motorcycle; building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "motorcycle: outside of building",
+        "Non-spatial-relations": "motorcycle: sitting"
+    },
+    "A male skateboarder is trying to pull off a trick on the ramp.": {
+        "object": "male skateboarder; ramp",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "skateboarder: trying to pull off a trick"
+    },
+    "A woman is showing a watermelon slice to a woman on a scooter.": {
+        "object": "woman; watermelon slice; woman; scooter",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "showing"
+    },
+    "A man in a green suiit leaning over a laptop": {
+        "object": "man; laptop",
+        "color": "suit: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: leaning over laptop",
+        "Non-spatial-relations": ""
+    },
+    "A woman holding a racquet on top of a tennis court.": {
+        "object": "woman; racquet; tennis court",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: on top of tennis court",
+        "Non-spatial-relations": "woman: holding racquet"
+    },
+    "two laptops a mouse cords wires and a monitor": {
+        "object": "laptops, mouse, cords, wires, monitor",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "two laptops",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A young man in a suit and tie with a beer in his hand.": {
+        "object": "young man; suit; tie; beer; hand",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "young man: has suit and tie; young man: holding beer"
+    },
+    "A man is eating a loaded hot dog with people around him in a line.": {
+        "object": "man; hot dog; people",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "people: around man",
+        "Non-spatial-relations": "man: eating hot dog"
+    },
+    "A man in a wet suit is surfing.": {
+        "object": "man; wet suit",
+        "color": "",
+        "shape": "",
+        "texture": "wet suit: wet",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: surfing"
+    },
+    "A red motorcycle parked by paint chipped doors.": {
+        "object": "motorcycle; doors",
+        "color": "motorcycle: red",
+        "shape": "",
+        "texture": "doors: paint chipped",
+        "numeracy": "",
+        "spatial-relations": "motorcycle: parked by doors",
+        "Non-spatial-relations": ""
+    },
+    "A man in a black shirt plays on an ocean wave.": {
+        "object": "man; shirt; ocean wave",
+        "color": "shirt: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: plays on ocean wave"
+    },
+    "The people are flying the kites in the sky.": {
+        "object": "people; kites; sky",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "people: flying kites"
+    },
+    "a large clock hangs from a building and reads 12:43": {
+        "object": "clock; building",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "12:43",
+        "spatial-relations": "clock: hangs from building",
+        "Non-spatial-relations": ""
+    },
+    "A sheep with short hair stands under a fence.": {
+        "object": "sheep; fence",
+        "color": "",
+        "shape": "",
+        "texture": "sheep: short hair",
+        "numeracy": "",
+        "spatial-relations": "sheep: under fence",
+        "Non-spatial-relations": "sheep: stands"
+    },
+    "A midsized horse in a field with her rider standing": {
+        "object": "horse; rider; field",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "horse: in field; rider: standing",
+        "Non-spatial-relations": "horse: with rider"
+    },
+    "Black and white photograph of a bed with a laptop on it.": {
+        "object": "bed; laptop",
+        "color": "photograph: black and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "laptop: on bed",
+        "Non-spatial-relations": ""
+    },
+    "A boy standing in the door of a bus.": {
+        "object": "boy; door; bus",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "boy: in the door of bus",
+        "Non-spatial-relations": "standing"
+    },
+    "a photo of blue bear": {
+        "object": "bear",
+        "color": "bear: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "Portrait of a gecko wearing a train conductor\u2019s hat and holding a flag that has a yin-yang symbol on it. Comic.": {
+        "object": "gecko; hat; flag; symbol",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "gecko wearing hat; gecko holding flag"
+    },
+    "a dolphin in an astronaut suit on saturn": {
+        "object": "dolphin; astronaut suit; Saturn",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dolphin: on Saturn",
+        "Non-spatial-relations": "dolphin: in astronaut suit"
+    },
+    "the word 'START' on a blue t-shirt": {
+        "object": "word 'START'; t-shirt",
+        "color": "t-shirt: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "word 'START': on t-shirt",
+        "Non-spatial-relations": ""
+    },
+    "the word 'START' written in chalk on a sidewalk": {
+        "object": "word 'START'; chalk; sidewalk",
+        "color": "",
+        "shape": "",
+        "texture": "chalk: rough",
+        "numeracy": "",
+        "spatial-relations": "word 'START': on sidewalk",
+        "Non-spatial-relations": "word 'START': written"
+    },
+    "A vehicle composed of two wheels held in a frame one behind the other, propelled by pedals and steered with handlebars attached to the front wheel.": {
+        "object": "vehicle; wheels; frame; pedals; handlebars; front wheel",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "two wheels",
+        "spatial-relations": "wheels: one behind the other; handlebars: attached to the front wheel",
+        "Non-spatial-relations": "vehicle: propelled by pedals; vehicle: steered with handlebars"
+    },
+    "a sketch of a horse": {
+        "object": "horse",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "sketch"
+    },
+    "A section of the Great Wall in the mountains. detailed charcoal sketch.": {
+        "object": "section of the Great Wall; mountains",
+        "color": "",
+        "shape": "",
+        "texture": "charcoal sketch",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a photo of bike and skateboard; skateboard is left to bike": {
+        "object": "bike; skateboard",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "skateboard: left to bike",
+        "Non-spatial-relations": ""
+    },
+    "a photo of dog and stop sign; stop sign is left to dog": {
+        "object": "dog; stop sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stop sign: left to dog",
+        "Non-spatial-relations": ""
+    },
+    "A dignified beaver wearing glasses, a vest, and colorful neck tie. He stands next to a tall stack of books in a library.": {
+        "object": "beaver; glasses; vest; neck tie; stack of books; library",
+        "color": "neck tie: colorful",
+        "shape": "",
+        "texture": "",
+        "numeracy": "stack of books: tall",
+        "spatial-relations": "beaver: next to stack of books",
+        "Non-spatial-relations": "beaver: wearing glasses, vest, neck tie"
+    },
+    "a map of Italy": {
+        "object": "map; Italy",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a pair of glasses under a computer monitor": {
+        "object": "glasses; computer monitor",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "pair",
+        "spatial-relations": "glasses: under: computer monitor",
+        "Non-spatial-relations": ""
+    },
+    "an ostrich standing on a couch": {
+        "object": "ostrich; couch",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "ostrich: standing on couch",
+        "Non-spatial-relations": ""
+    },
+    "a photo of bed and human; human is right to bed": {
+        "object": "bed; human",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "human: right to bed",
+        "Non-spatial-relations": ""
+    },
+    "A car playing soccer, digital art.": {
+        "object": "car, soccer ball",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "car playing soccer"
+    },
+    "A penguin wearing aviator goggles and flying confidently next to a bemused eagle.": {
+        "object": "penguin; eagle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "penguin: next to eagle",
+        "Non-spatial-relations": "penguin: wearing aviator goggles; penguin: flying confidently; eagle: bemused"
+    },
+    "an espresso machine that makes coffee from human souls": {
+        "object": "espresso machine",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "makes coffee from human souls"
+    },
+    "A tornado made of tigers crashing into a skyscraper. painting in the style of Hokusai.": {
+        "object": "tornado, tigers, skyscraper",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "tornado crashing into skyscraper",
+        "Non-spatial-relations": "painting in the style of Hokusai"
+    },
+    "square red apples on a tree with circular green leaves": {
+        "object": "apples; tree; leaves",
+        "color": "apples: red; leaves: green",
+        "shape": "apples: square; leaves: circular",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "apples: on a tree",
+        "Non-spatial-relations": ""
+    },
+    "An assortment of fruits and vegetable all set together": {
+        "object": "fruits; vegetable",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "all set together",
+        "Non-spatial-relations": ""
+    },
+    "People walking down a city sidewalk showing one with headphones.": {
+        "object": "people; headphones; sidewalk",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "one",
+        "spatial-relations": "",
+        "Non-spatial-relations": "people: walking; one: with headphones"
+    },
+    "A little boy grips a soccer ball in his arms surrounded by other youth soccer players.": {
+        "object": "little boy; soccer ball; youth soccer players",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "soccer ball: in his arms; little boy: surrounded by other youth soccer players",
+        "Non-spatial-relations": "little boy: grips"
+    },
+    "man with a tennis racket waits for the ball": {
+        "object": "man; tennis racket; ball",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: waits for the ball"
+    },
+    "A baseball player running to a base during a game at night.": {
+        "object": "baseball player; base",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "to a base",
+        "Non-spatial-relations": "running; during a game at night"
+    },
+    "a group of beginner snow skiers having class": {
+        "object": "snow skiers; class",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "group",
+        "spatial-relations": "",
+        "Non-spatial-relations": "beginner"
+    },
+    "A group of surfers are carrying their surf boards into the ocean.": {
+        "object": "surfers; surf boards; ocean",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "group",
+        "spatial-relations": "into",
+        "Non-spatial-relations": "carrying"
+    },
+    "Three zebras eat hay in black and white.": {
+        "object": "zebras; hay",
+        "color": "zebras: black and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "zebras: three",
+        "spatial-relations": "",
+        "Non-spatial-relations": "zebras: eat hay"
+    },
+    "a woman in a black jacket and a pizza": {
+        "object": "woman; pizza",
+        "color": "jacket: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a dog is laying with a remote controller": {
+        "object": "dog; remote controller",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dog: with remote controller",
+        "Non-spatial-relations": "dog: laying"
+    },
+    "A red plate topped with broccoli, meat and veggies.": {
+        "object": "plate; broccoli; meat; veggies",
+        "color": "plate: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "plate: topped with broccoli, meat and veggies",
+        "Non-spatial-relations": ""
+    },
+    "The woman is on the court playing a game of tennis.": {
+        "object": "woman; court; tennis",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: on the court",
+        "Non-spatial-relations": "woman: playing a game of tennis"
+    },
+    "A row of motorcycles parked on the side of a road.": {
+        "object": "motorcycles; road",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "row",
+        "spatial-relations": "motorcycles: on the side of road",
+        "Non-spatial-relations": "motorcycles: parked"
+    },
+    "Young kitten along windowpane watching the rain tap on the glass.": {
+        "object": "kitten; windowpane; rain; glass",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "kitten: along windowpane",
+        "Non-spatial-relations": "rain: tap on glass"
+    },
+    "A woman sitting on a couch in front of a laptop.": {
+        "object": "woman; couch; laptop",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: on a couch; couch: in front of a laptop",
+        "Non-spatial-relations": "woman: sitting"
+    },
+    "Small white toilet with seashells sitting on top of it.": {
+        "object": "toilet; seashells",
+        "color": "toilet: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "seashells: on top of toilet",
+        "Non-spatial-relations": ""
+    },
+    "A teddy bear store is decorated with signs and bears.": {
+        "object": "teddy bear store; signs; bears",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "store: decorated with signs and bears"
+    },
+    "Guy sitting down and using his cell during the party": {
+        "object": "guy; cell; party",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "guy: sitting down",
+        "Non-spatial-relations": "guy: using cell"
+    },
+    "a skateboarder in a blue jacket is doing a trick": {
+        "object": "skateboarder; jacket",
+        "color": "jacket: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "skateboarder: doing a trick"
+    },
+    "A group of children sitting in the grass with two of them holding a Frisbee .": {
+        "object": "children; Frisbee; grass",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "two",
+        "spatial-relations": "in the grass",
+        "Non-spatial-relations": "children holding Frisbee"
+    },
+    "A grey motorcycle on dirt road next to a building.": {
+        "object": "motorcycle; road; building",
+        "color": "motorcycle: grey",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "motorcycle: on road; motorcycle: next to building",
+        "Non-spatial-relations": ""
+    },
+    "A red bike with white handles is locked to a black pole on a sidewalk.": {
+        "object": "bike; handles; pole; sidewalk",
+        "color": "bike: red; handles: white; pole: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bike: locked to pole; pole: on sidewalk",
+        "Non-spatial-relations": ""
+    },
+    "A table topped with bags of luggage and purses.": {
+        "object": "table, bags of luggage, purses",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "table topped with bags of luggage and purses",
+        "Non-spatial-relations": ""
+    },
+    "A traffic light and a signpost at a crossroads intersection near a waterway.": {
+        "object": "traffic light; signpost; crossroads intersection; waterway",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "traffic light and signpost at crossroads intersection; crossroads intersection near waterway",
+        "Non-spatial-relations": ""
+    },
+    "A large giraffe looks at a smaller giraffe looking over a fence.": {
+        "object": "large giraffe; smaller giraffe; fence",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "smaller giraffe: over fence",
+        "Non-spatial-relations": "large giraffe: looks at smaller giraffe"
+    },
+    "A group of stuffed animals sitting next to each other in bed.": {
+        "object": "stuffed animals; bed",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "group",
+        "spatial-relations": "stuffed animals: next to each other; stuffed animals: in bed",
+        "Non-spatial-relations": "stuffed animals: sitting"
+    },
+    "The caramel-colored kitten is  lying on the small blanket on top of the unmade bed.": {
+        "object": "kitten; blanket; bed",
+        "color": "kitten: caramel-colored",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "kitten: on the blanket; blanket: on top of the bed",
+        "Non-spatial-relations": "bed: unmade"
+    },
+    "A barefoot woman eating food outside from a plate on her lap.": {
+        "object": "woman; food; plate",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "plate: on her lap",
+        "Non-spatial-relations": "woman: barefoot; woman: eating food"
+    },
+    "a train on a track near many trees": {
+        "object": "train; track; trees",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "trees: many",
+        "spatial-relations": "train: on track; track: near trees",
+        "Non-spatial-relations": ""
+    },
+    "A young woman is playing a video game on a couch.": {
+        "object": "young woman; video game; couch",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "video game: on couch",
+        "Non-spatial-relations": "young woman: playing"
+    },
+    "Multiple skiers travelling across a vast expanse of snow covered land towards a mountain.": {
+        "object": "skiers; land; mountain",
+        "color": "snow: white",
+        "shape": "",
+        "texture": "snow: covered",
+        "numeracy": "skiers: multiple",
+        "spatial-relations": "skiers: across land; skiers: towards mountain",
+        "Non-spatial-relations": "skiers: travelling"
+    },
+    "The beach is crowded red and white beach umbrellas.": {
+        "object": "beach umbrellas",
+        "color": "beach umbrellas: red and white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "beach: crowded"
+    },
+    "A lady wearing red playing tennis on a blue and green court.": {
+        "object": "lady; tennis court",
+        "color": "lady: red; tennis court: blue and green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "lady: on tennis court",
+        "Non-spatial-relations": "lady: playing tennis"
+    },
+    "A sign laying on a lush green field near a body of water.": {
+        "object": "sign; field; body of water",
+        "color": "field: lush green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "sign: laying on field; field: near body of water",
+        "Non-spatial-relations": ""
+    },
+    "A cat lying a top on the desk on a laptop.": {
+        "object": "cat; desk; laptop",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cat: on top of desk; cat: on laptop",
+        "Non-spatial-relations": "cat: lying"
+    },
+    "Some very big furry brown bears in a big grass field.": {
+        "object": "bears; field",
+        "color": "bears: brown",
+        "shape": "",
+        "texture": "bears: furry",
+        "numeracy": "bears: some",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "Shot of a person in a wooden boat on the shore of a beach.": {
+        "object": "person; boat; beach",
+        "color": "",
+        "shape": "",
+        "texture": "boat: wooden",
+        "numeracy": "",
+        "spatial-relations": "person: in boat; boat: on shore; shore: of beach",
+        "Non-spatial-relations": ""
+    },
+    "A woman is bent over next to a small refrigerator.": {
+        "object": "woman; refrigerator",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: next to refrigerator",
+        "Non-spatial-relations": "woman: bent over"
+    },
+    "Woman with blue dress sitting in modern chair next to vase in empty room.": {
+        "object": "woman; dress; chair; vase; room",
+        "color": "dress: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "woman: sitting in chair; chair: next to vase",
+        "Non-spatial-relations": ""
+    },
+    "Three people standing next to an elephant along a river.": {
+        "object": "people; elephant; river",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "people: three",
+        "spatial-relations": "people: next to elephant; elephant: along river",
+        "Non-spatial-relations": ""
+    },
+    "A group of giraffes are gathered together in their enclosure": {
+        "object": "giraffes; enclosure",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "group",
+        "spatial-relations": "giraffes: in enclosure",
+        "Non-spatial-relations": "giraffes: gathered together"
+    },
+    "A house where you can see the bedroom and relaxing room.": {
+        "object": "house; bedroom; relaxing room",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "house: contains bedroom; house: contains relaxing room",
+        "Non-spatial-relations": ""
+    },
+    "A boy wearing a green shirt posing with some fruit.": {
+        "object": "boy; fruit",
+        "color": "shirt: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "fruit: some",
+        "spatial-relations": "",
+        "Non-spatial-relations": "boy: posing"
+    },
+    "Some people posting in front of a camera for a picture.": {
+        "object": "people; camera",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "some",
+        "spatial-relations": "in front of",
+        "Non-spatial-relations": "posting for a picture"
+    },
+    "Woman dressed in black, smiling and brushing her teeth": {
+        "object": "woman; teeth",
+        "color": "woman: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "woman: smiling; woman: brushing"
+    },
+    "GUY WITH UMBRELLA HAT SITTING A TABLE WITH ANOTHER PERSON": {
+        "object": "guy; umbrella hat; table; person",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "guy: sitting at table; table: with another person",
+        "Non-spatial-relations": ""
+    },
+    "Two men in neon yellow safety jackets sharing a meal next to a food car.": {
+        "object": "men; safety jackets; meal; food car",
+        "color": "safety jackets: neon yellow",
+        "shape": "",
+        "texture": "",
+        "numeracy": "men: two",
+        "spatial-relations": "men: next to food car",
+        "Non-spatial-relations": "men: sharing a meal"
+    },
+    "Closeup picture of the front of a clean motorcycle.": {
+        "object": "motorcycle",
+        "color": "",
+        "shape": "",
+        "texture": "motorcycle: clean",
+        "numeracy": "",
+        "spatial-relations": "front of",
+        "Non-spatial-relations": ""
+    },
+    "A commercial airplane with propellers flying through the air.": {
+        "object": "commercial airplane; propellers",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airplane: flying through the air",
+        "Non-spatial-relations": ""
+    },
+    "An elevated subway train in a major city on a sunny day.": {
+        "object": "subway train; city",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "elevated",
+        "Non-spatial-relations": "sunny day"
+    },
+    "A pear, orange, and two bananas in a wooden bowl.": {
+        "object": "pear, orange, bananas, bowl",
+        "color": "",
+        "shape": "",
+        "texture": "bowl: wooden",
+        "numeracy": "bananas: two",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "A chair in the corner on a boat.": {
+        "object": "chair; boat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "chair: in the corner; chair: on a boat",
+        "Non-spatial-relations": ""
+    },
+    "A man sitting on a motorcycle smoking a cigarette.": {
+        "object": "man; motorcycle; cigarette",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: sitting on motorcycle",
+        "Non-spatial-relations": "man: smoking cigarette"
+    },
+    "A car and a truck sitting a red light.": {
+        "object": "car; truck; red light",
+        "color": "light: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "car and truck: sitting"
+    },
+    "A man at a food truck viewing the menu.": {
+        "object": "man; food truck; menu",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: at food truck",
+        "Non-spatial-relations": "man: viewing menu"
+    },
+    "A man and a woman posing in front of a motorcycle.": {
+        "object": "man; woman; motorcycle",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man and woman: in front of motorcycle",
+        "Non-spatial-relations": "man and woman: posing"
+    },
+    "A man in a black suit surfing a large wave": {
+        "object": "man; suit; wave",
+        "color": "suit: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: surfing wave"
+    },
+    "A man standing by an oven with the door open.": {
+        "object": "man; oven",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "man: by oven; oven: with door open",
+        "Non-spatial-relations": ""
+    },
+    "A white slope covers the background, while the foreground features a grassy slope with several rams grazing and one measly and underdeveloped evergreen in the foreground.": {
+        "object": "slope; rams; evergreen",
+        "color": "slope: white; slope: grassy",
+        "shape": "",
+        "texture": "slope: grassy",
+        "numeracy": "rams: several; evergreen: one",
+        "spatial-relations": "background: slope; foreground: grassy slope; foreground: evergreen",
+        "Non-spatial-relations": "rams: grazing; evergreen: measly and underdeveloped"
+    },
+    "People are wearing helmets standing next to bikes in the woods.": {
+        "object": "people; helmets; bikes; woods",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "people: next to bikes",
+        "Non-spatial-relations": "people: wearing helmets"
+    },
+    "A teddy bear under some furniture that appears to be turned on it's side.": {
+        "object": "teddy bear; furniture",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "teddy bear: under furniture",
+        "Non-spatial-relations": "furniture: turned on its side"
+    },
+    "three men riding horses through a grassy field": {
+        "object": "men; horses; field",
+        "color": "",
+        "shape": "",
+        "texture": "field: grassy",
+        "numeracy": "men: three",
+        "spatial-relations": "",
+        "Non-spatial-relations": "men: riding"
+    },
+    "A laptop with external keyboard, mouse, phone and photo on a desk.": {
+        "object": "laptop, external keyboard, mouse, phone, photo, desk",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "on a desk",
+        "Non-spatial-relations": ""
+    },
+    "A young woman with green eyes and piercings all over her face.": {
+        "object": "young woman",
+        "color": "eyes: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "face: piercings"
+    },
+    "Greek statue of a man tripping over a cat.": {
+        "object": "statue; man; cat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man tripping over cat"
+    },
+    "a flock of geese in front of The Alamo": {
+        "object": "flock of geese; The Alamo",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "geese: in front of The Alamo",
+        "Non-spatial-relations": ""
+    },
+    "a photo of blue fire hydrant": {
+        "object": "fire hydrant",
+        "color": "fire hydrant: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "an abstract painting of three squares in blue, yellow and red": {
+        "object": "abstract painting; squares",
+        "color": "squares: blue; squares: yellow; squares: red",
+        "shape": "squares: square",
+        "texture": "",
+        "numeracy": "squares: three",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a stained glass window depicting a calm tyrannosaurus rex": {
+        "object": "stained glass window; tyrannosaurus rex",
+        "color": "",
+        "shape": "",
+        "texture": "stained glass window: stained",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "stained glass window: depicting"
+    },
+    "a photo of suitcase and bench; bench is left to suitcase": {
+        "object": "suitcase; bench",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bench: left to suitcase",
+        "Non-spatial-relations": ""
+    },
+    "A photo of an Athenian vase with a painting of toucans playing tennis in the style of Egyptian hieroglyphics": {
+        "object": "Athenian vase; toucans",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "toucans playing tennis; painting in the style of Egyptian hieroglyphics"
+    },
+    "Photo of a mega Lego space station inside a kid's bedroom.": {
+        "object": "Lego space station; kid's bedroom",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "inside",
+        "Non-spatial-relations": ""
+    },
+    "the skyline of New York City": {
+        "object": "skyline; New York City",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a photo of chair and dining table; dining table is left to chair": {
+        "object": "chair; dining table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dining table: left to chair",
+        "Non-spatial-relations": ""
+    },
+    "a zebra with alternating blue and red stripes": {
+        "object": "zebra",
+        "color": "zebra: blue; zebra: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "zebra: alternating stripes"
+    },
+    "a photo of bed and stop sign; stop sign is above bed": {
+        "object": "bed; stop sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stop sign: above bed",
+        "Non-spatial-relations": ""
+    },
+    "view of a clock tower on a cloudy day": {
+        "object": "clock tower",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "cloudy day"
+    },
+    "A stack of 3 books. A green book is on the top, sitting on a red book. The red book is in the middle, sitting on a blue book. The blue book is on the bottom.": {
+        "object": "books",
+        "color": "book: green; book: red; book: blue",
+        "shape": "",
+        "texture": "",
+        "numeracy": "3",
+        "spatial-relations": "green book: on top; red book: in the middle; blue book: on the bottom",
+        "Non-spatial-relations": "green book: sitting on red book; red book: sitting on blue book"
+    },
+    "Times Square during the day": {
+        "object": "Times Square",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "during the day"
+    },
+    "Aerial view of downtown Manhattan, but with Millennium Wheel next to the Statue of Liberty. The Great Pyramid is on a sandy island near the buildings.": {
+        "object": "downtown Manhattan; Millennium Wheel; Statue of Liberty; Great Pyramid; sandy island; buildings",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "Millennium Wheel next to the Statue of Liberty; Great Pyramid on a sandy island; sandy island near the buildings",
+        "Non-spatial-relations": "Aerial view"
+    },
+    "a photo of bear and dining table; dining table is below bear": {
+        "object": "bear; dining table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dining table: below bear",
+        "Non-spatial-relations": ""
+    },
+    "an aerial photo of a sandy island in the ocean": {
+        "object": "sandy island; ocean",
+        "color": "",
+        "shape": "",
+        "texture": "island: sandy",
+        "numeracy": "",
+        "spatial-relations": "island: in the ocean",
+        "Non-spatial-relations": "photo: aerial"
+    },
+    "a panda bear with aviator glasses on its head": {
+        "object": "panda bear; aviator glasses",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "aviator glasses: on its head",
+        "Non-spatial-relations": ""
+    },
+    "An umbrella on top of a spoon.": {
+        "object": "umbrella; spoon",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "umbrella on top of spoon",
+        "Non-spatial-relations": ""
+    },
+    "a photo of backpack and airplane; airplane is left to backpack": {
+        "object": "backpack; airplane",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "airplane: left of backpack",
+        "Non-spatial-relations": ""
+    },
+    "A Mesoamerican pyramid surrounded by jungle. detailed charcoal sketch.": {
+        "object": "Mesoamerican pyramid; jungle",
+        "color": "",
+        "shape": "",
+        "texture": "detailed; charcoal",
+        "numeracy": "",
+        "spatial-relations": "pyramid: surrounded by jungle",
+        "Non-spatial-relations": ""
+    },
+    "A cube made of denim. A cube with the texture of denim.": {
+        "object": "cube",
+        "color": "",
+        "shape": "cube",
+        "texture": "cube: denim",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a photo of bike and stop sign; stop sign is below bike": {
+        "object": "bike; stop sign",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "stop sign is below bike",
+        "Non-spatial-relations": ""
+    },
+    "two red flowers and three white flowers": {
+        "object": "flowers",
+        "color": "flowers: red; flowers: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "red flowers: 2; white flowers: 3",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a photo of dining table and traffic light; traffic light is below dining table": {
+        "object": "dining table; traffic light",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "traffic light is below dining table",
+        "Non-spatial-relations": ""
+    },
+    "a dolphin jumping over a rowboat": {
+        "object": "dolphin; rowboat",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "dolphin: jumping over rowboat",
+        "Non-spatial-relations": "dolphin: jumping"
+    },
+    "an owl family": {
+        "object": "owl family",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a four-piece band on a stage in front of a small crowd": {
+        "object": "band; stage; crowd",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "band: four-piece",
+        "spatial-relations": "band: on stage; crowd: in front of stage",
+        "Non-spatial-relations": ""
+    },
+    "A zebra to the right of a fire hydrant.": {
+        "object": "zebra; fire hydrant",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "zebra: to the right of fire hydrant",
+        "Non-spatial-relations": ""
+    },
+    "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pigs. All of the pigs are wearing crowns.": {
+        "object": "emoji icons; faces: happy, angry, surprised, sobbing; pigs; crowns",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "set of 2x2",
+        "spatial-relations": "",
+        "Non-spatial-relations": "pigs: wearing crowns"
+    },
+    "a basketball to the left of two soccer balls on a gravel driveway": {
+        "object": "basketball; soccer balls; driveway",
+        "color": "",
+        "shape": "",
+        "texture": "driveway: gravel",
+        "numeracy": "soccer balls: two",
+        "spatial-relations": "basketball: left of soccer balls",
+        "Non-spatial-relations": ""
+    },
+    "a piano tumbling down a hill": {
+        "object": "piano; hill",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "piano: down hill",
+        "Non-spatial-relations": "piano: tumbling"
+    },
+    "A photo of an Athenian vase with a painting of pangolins playing soccer in the style of Egyptian hieroglyphics": {
+        "object": "Athenian vase; pangolins; soccer",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "pangolins: playing soccer; painting: in the style of Egyptian hieroglyphics"
+    },
+    "A high resolution photo of a chicken working out in a gym.": {
+        "object": "chicken; gym",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "chicken: working out"
+    },
+    "A punk rock squirrel in a studded leather jacket shouting into a microphone while standing on a lily pad": {
+        "object": "squirrel; jacket; microphone; lily pad",
+        "color": "",
+        "shape": "",
+        "texture": "jacket: studded leather",
+        "numeracy": "",
+        "spatial-relations": "squirrel: standing on lily pad",
+        "Non-spatial-relations": "squirrel: shouting into microphone"
+    },
+    "a white cat with black ears and markings": {
+        "object": "cat",
+        "color": "cat: white; ears: black; markings: black",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a mountain with a cloud hanging over it": {
+        "object": "mountain; cloud",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cloud: over mountain",
+        "Non-spatial-relations": ""
+    },
+    "A realistic photo of a Pomeranian dressed up like a 1980s professional wrestler with neon green and neon orange face paint and bright green wrestling tights with bright orange boots.": {
+        "object": "Pomeranian",
+        "color": "face paint: neon green; face paint: neon orange; wrestling tights: bright green; boots: bright orange",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "Pomeranian: dressed up like a 1980s professional wrestler"
+    },
+    "a hot air balloon landing in a corn field": {
+        "object": "hot air balloon; corn field",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "landing in",
+        "Non-spatial-relations": ""
+    },
+    "a drop-top sports car coming around a bend in the road": {
+        "object": "drop-top sports car; bend; road",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "car: coming around; bend: in the road",
+        "Non-spatial-relations": ""
+    },
+    "a cat jumping in the air to get onto a table": {
+        "object": "cat; table",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "cat: in the air; cat: onto table",
+        "Non-spatial-relations": "cat: jumping"
+    },
+    "A map of the United States made out sushi. It is on a table next to a glass of red wine.": {
+        "object": "map of the United States; sushi; table; glass of red wine",
+        "color": "wine: red",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "map: on table; glass of red wine: next to map",
+        "Non-spatial-relations": "map: made out of sushi"
+    },
+    "a grand piano with a white bench": {
+        "object": "grand piano; bench",
+        "color": "bench: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": ""
+    },
+    "a photo of bed and bench; bench is below bed": {
+        "object": "bed; bench",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bench: below bed",
+        "Non-spatial-relations": ""
+    },
+    "a pumpkin on a man's head": {
+        "object": "pumpkin; man",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "pumpkin: on man's head",
+        "Non-spatial-relations": ""
+    },
+    "a sad man with green hair": {
+        "object": "man",
+        "color": "hair: green",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "man: sad"
+    },
+    "a photo of bear and bus; bus is above bear": {
+        "object": "bear; bus",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "bus is above bear",
+        "Non-spatial-relations": ""
+    },
+    "a white country home with a wrap-around porch": {
+        "object": "country home; porch",
+        "color": "country home: white",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "porch: wrap-around",
+        "Non-spatial-relations": ""
+    },
+    "a wood treehouse in an oak tree": {
+        "object": "treehouse; oak tree",
+        "color": "",
+        "shape": "",
+        "texture": "treehouse: wood",
+        "numeracy": "",
+        "spatial-relations": "treehouse: in oak tree",
+        "Non-spatial-relations": ""
+    },
+    "a rusty fire hydrant surrounded by dirt": {
+        "object": "fire hydrant",
+        "color": "",
+        "shape": "",
+        "texture": "fire hydrant: rusty",
+        "numeracy": "",
+        "spatial-relations": "fire hydrant: surrounded by dirt",
+        "Non-spatial-relations": ""
+    },
+    "a library filled with kids reading books": {
+        "object": "library; kids; books",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "kids: reading books"
+    },
+    "an aerial photo of a baseball stadium": {
+        "object": "baseball stadium",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "",
+        "Non-spatial-relations": "aerial photo"
+    },
+    "a photo of bird and skateboard; skateboard is right to bird": {
+        "object": "bird; skateboard",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "",
+        "spatial-relations": "skateboard: right to bird",
+        "Non-spatial-relations": ""
+    },
+    "Two dogs on the street.": {
+        "object": "dogs; street",
+        "color": "",
+        "shape": "",
+        "texture": "",
+        "numeracy": "dogs: two",
+        "spatial-relations": "dogs: on the street",
+        "Non-spatial-relations": ""
+    },
+    "a snake curled around a wooden post": {
+        "object": "snake; wooden post",
+        "color": "",
+        "shape": "",
+        "texture": "post: wooden",
+        "numeracy": "",
+        "spatial-relations": "snake: curled around post",
+        "Non-spatial-relations": ""
+    }
+}

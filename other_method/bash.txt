@@ -1,0 +1,2 @@
+cd /gemini/space/yifq/zhaozy/sunyuyang/Reinf_t2i/other_method
+python generate_images.py --dataset "../dataset/complexdata_part_00.json"
